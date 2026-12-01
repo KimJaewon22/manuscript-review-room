@@ -1,0 +1,16 @@
+runs/
+literature_library/
+private_submissions/
+*.pdf
+*.docx
+.env
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+*.pyc
+eval/results/_runs/
+
+# 개발 환경(에이전트 스킬·로컬 설정): 저장소와 배포에 포함하지 않는다
+.agents/
+.claude/

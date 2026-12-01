@@ -1,0 +1,493 @@
+{
+ "schema_version": 1,
+ "kind": "reporting_standards",
+ "license_note": "항목 문구는 각 출처를 한국어로 요약·재서술한 것이며 원문 인용이 아님. 출처별 이용 조건은 SOURCES.md 참조.",
+ "items": [
+  {
+   "id": "RS-QUANT-01",
+   "text": "표본 크기의 근거(검정력 분석 또는 정밀도 기준)와 표본 크기 결정 방법을 밝혔는가.",
+   "applies_to": [
+    "survey",
+    "experiment"
+   ],
+   "source_url": "https://doi.org/10.1037/amp0000191",
+   "accessed": "2026-10-22",
+   "verification": "paraphrase-of-literature",
+   "category": "JARS-Quant"
+  },
+  {
+   "id": "RS-QUANT-02",
+   "text": "참가자 모집 방법, 표집 절차, 포함·제외 기준, 탈락·결측 처리를 보고했는가.",
+   "applies_to": [
+    "survey",
+    "experiment",
+    "qualitative"
+   ],
+   "source_url": "https://doi.org/10.1037/amp0000191",
+   "accessed": "2026-10-22",
+   "verification": "paraphrase-of-literature",
+   "category": "JARS-Quant"
+  },
+  {
+   "id": "RS-QUANT-03",
+   "text": "각 척도의 출처, 문항 수, 응답 범위, 해당 표본에서의 신뢰도 추정치를 보고했는가.",
+   "applies_to": [
+    "survey",
+    "experiment"
+   ],
+   "source_url": "https://doi.org/10.1037/amp0000191",
+   "accessed": "2026-10-22",
+   "verification": "paraphrase-of-literature",
+   "category": "JARS-Quant"
+  },
+  {
+   "id": "RS-QUANT-04",
+   "text": "주요 결과마다 효과크기와 신뢰구간(또는 정밀도 지표)을 p값과 함께 제시했는가.",
+   "applies_to": [
+    "survey",
+    "experiment"
+   ],
+   "source_url": "https://doi.org/10.1037/amp0000191",
+   "accessed": "2026-10-22",
+   "verification": "paraphrase-of-literature",
+   "category": "JARS-Quant"
+  },
+  {
+   "id": "RS-QUANT-05",
+   "text": "결측치의 양과 처리 방식(삭제·대체 등), 이상치 처리, 가정 점검 결과를 밝혔는가.",
+   "applies_to": [
+    "survey",
+    "experiment",
+    "platform_data"
+   ],
+   "source_url": "https://doi.org/10.1037/amp0000191",
+   "accessed": "2026-10-22",
+   "verification": "paraphrase-of-literature",
+   "category": "JARS-Quant"
+  },
+  {
+   "id": "RS-QUANT-06",
+   "text": "탐색적 분석과 사전 계획된 분석을 구분하고, 수행한 모든 가설 검정과 다중비교 보정 여부를 보고했는가.",
+   "applies_to": [
+    "survey",
+    "experiment"
+   ],
+   "source_url": "https://doi.org/10.1037/amp0000191",
+   "accessed": "2026-10-22",
+   "verification": "paraphrase-of-literature",
+   "category": "JARS-Quant"
+  },
+  {
+   "id": "RS-QUANT-07",
+   "text": "연구 한계와 일반화 범위(표본·맥락)를 결과의 근거 수준에 맞게 서술했는가.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://doi.org/10.1037/amp0000191",
+   "accessed": "2026-10-22",
+   "verification": "paraphrase-of-literature",
+   "category": "JARS-Quant"
+  },
+  {
+   "id": "RS-QUAL-01",
+   "text": "연구자의 배경·입장과 이것이 자료 수집·해석에 미쳤을 영향(성찰성)을 서술했는가.",
+   "applies_to": [
+    "qualitative"
+   ],
+   "source_url": "https://doi.org/10.1037/amp0000151",
+   "accessed": "2026-10-22",
+   "verification": "paraphrase-of-literature",
+   "category": "JARS-Qual"
+  },
+  {
+   "id": "RS-QUAL-02",
+   "text": "참여자 선정 전략과 표본 규모의 근거(예: 포화 판단 기준)를 밝혔는가.",
+   "applies_to": [
+    "qualitative"
+   ],
+   "source_url": "https://doi.org/10.1037/amp0000151",
+   "accessed": "2026-10-22",
+   "verification": "paraphrase-of-literature",
+   "category": "JARS-Qual"
+  },
+  {
+   "id": "RS-QUAL-03",
+   "text": "자료 수집 방식(면담 지침, 기간, 장소, 녹음·전사 방법)을 재현 가능한 수준으로 보고했는가.",
+   "applies_to": [
+    "qualitative"
+   ],
+   "source_url": "https://doi.org/10.1037/amp0000151",
+   "accessed": "2026-10-22",
+   "verification": "paraphrase-of-literature",
+   "category": "JARS-Qual"
+  },
+  {
+   "id": "RS-QUAL-04",
+   "text": "분석 절차(코딩 단계, 범주·주제 도출 과정)와 분석에 쓴 도구를 밝혔는가.",
+   "applies_to": [
+    "qualitative"
+   ],
+   "source_url": "https://doi.org/10.1037/amp0000151",
+   "accessed": "2026-10-22",
+   "verification": "paraphrase-of-literature",
+   "category": "JARS-Qual"
+  },
+  {
+   "id": "RS-QUAL-05",
+   "text": "연구의 엄밀성 확보 장치(참여자 확인, 동료 검토, 감사 추적, 반증 사례 검토 등)를 제시했는가.",
+   "applies_to": [
+    "qualitative"
+   ],
+   "source_url": "https://doi.org/10.1037/amp0000151",
+   "accessed": "2026-10-22",
+   "verification": "paraphrase-of-literature",
+   "category": "JARS-Qual"
+  },
+  {
+   "id": "RS-QUAL-06",
+   "text": "주장마다 원자료 인용 등 근거 예시를 제시하고 연구 질문과 연결했는가.",
+   "applies_to": [
+    "qualitative"
+   ],
+   "source_url": "https://doi.org/10.1037/amp0000151",
+   "accessed": "2026-10-22",
+   "verification": "paraphrase-of-literature",
+   "category": "JARS-Qual"
+  },
+  {
+   "id": "RS-MIXED-01",
+   "text": "질적·양적 요소를 결합한 이유와 설계 유형(병렬·순차 등), 두 자료의 통합 시점과 방법을 밝혔는가.",
+   "applies_to": [
+    "mixed"
+   ],
+   "source_url": "https://www.apa.org/pubs/journals/resources/publishing-resources-jars",
+   "accessed": "2026-10-22",
+   "verification": "landing-page",
+   "category": "JARS-Mixed"
+  },
+  {
+   "id": "RS-EXP-01",
+   "text": "무작위 배정의 방법(순서 생성, 은폐 여부)과 조건별 인원을 보고했는가.",
+   "applies_to": [
+    "experiment"
+   ],
+   "source_url": "https://www.consort-spirit.org/",
+   "accessed": "2026-10-22",
+   "verification": "fetched",
+   "category": "실험 보고"
+  },
+  {
+   "id": "RS-EXP-02",
+   "text": "참가자 흐름(모집·배정·탈락·분석 포함 인원)을 조건별로 제시했는가.",
+   "applies_to": [
+    "experiment"
+   ],
+   "source_url": "https://www.consort-spirit.org/",
+   "accessed": "2026-10-22",
+   "verification": "fetched",
+   "category": "실험 보고"
+  },
+  {
+   "id": "RS-EXP-03",
+   "text": "처치의 내용과 조작 점검 결과, 실험 자극물의 구체적 제시 방식을 보고했는가.",
+   "applies_to": [
+    "experiment"
+   ],
+   "source_url": "https://www.consort-spirit.org/",
+   "accessed": "2026-10-22",
+   "verification": "fetched",
+   "category": "실험 보고"
+  },
+  {
+   "id": "RS-EXP-04",
+   "text": "사전 지정한 주 결과 변수와 분석 계획을 밝히고, 사후 분석은 구분해 표시했는가.",
+   "applies_to": [
+    "experiment"
+   ],
+   "source_url": "https://www.consort-spirit.org/",
+   "accessed": "2026-10-22",
+   "verification": "fetched",
+   "category": "실험 보고"
+  },
+  {
+   "id": "RS-CA-01",
+   "text": "코더 수, 연구자 본인의 코더 참여 여부, 코더 훈련 시간을 밝혔는가.",
+   "applies_to": [
+    "content_analysis"
+   ],
+   "source_url": "https://matthewlombard.com/reliability/",
+   "accessed": "2026-10-22",
+   "verification": "fetched",
+   "category": "내용분석 신뢰도"
+  },
+  {
+   "id": "RS-CA-02",
+   "text": "신뢰도 검증용 표본의 크기(대략 50개 또는 전체의 10% 이상)와 추출 방법·근거를 밝혔는가.",
+   "applies_to": [
+    "content_analysis"
+   ],
+   "source_url": "https://matthewlombard.com/reliability/",
+   "accessed": "2026-10-22",
+   "verification": "fetched",
+   "category": "내용분석 신뢰도"
+  },
+  {
+   "id": "RS-CA-03",
+   "text": "퍼센트 일치도만 쓰지 않고 우연 보정 지수(Krippendorff α, Cohen κ, Scott π 등)를 변수별로 보고했는가.",
+   "applies_to": [
+    "content_analysis"
+   ],
+   "source_url": "https://matthewlombard.com/reliability/",
+   "accessed": "2026-10-22",
+   "verification": "fetched",
+   "category": "내용분석 신뢰도"
+  },
+  {
+   "id": "RS-CA-04",
+   "text": "신뢰도 해석 기준(대체로 .80 이상 수용, .70은 탐색적 연구에 한함)과 선택한 지수의 근거를 밝혔는가.",
+   "applies_to": [
+    "content_analysis"
+   ],
+   "source_url": "https://matthewlombard.com/reliability/",
+   "accessed": "2026-10-22",
+   "verification": "fetched",
+   "category": "내용분석 신뢰도"
+  },
+  {
+   "id": "RS-CA-05",
+   "text": "사전 시험 코딩과 코더 훈련 후 재검증 과정, 불일치 해결 방식, 코딩북 접근 방법을 밝혔는가.",
+   "applies_to": [
+    "content_analysis"
+   ],
+   "source_url": "https://matthewlombard.com/reliability/",
+   "accessed": "2026-10-22",
+   "verification": "fetched",
+   "category": "내용분석 신뢰도"
+  },
+  {
+   "id": "RS-SVY-01",
+   "text": "표집틀, 모집단 정의, 확률·비확률 표집 여부와 모집 방식·사례품을 밝혔는가.",
+   "applies_to": [
+    "survey"
+   ],
+   "source_url": "https://aapor.org/standards-and-ethics/disclosure-standards/",
+   "accessed": "2026-10-22",
+   "verification": "fetched",
+   "category": "조사 보고"
+  },
+  {
+   "id": "RS-SVY-02",
+   "text": "조사 방식(모드), 조사 기간, 사용 언어, 표본 크기를 밝혔는가.",
+   "applies_to": [
+    "survey"
+   ],
+   "source_url": "https://aapor.org/standards-and-ethics/disclosure-standards/",
+   "accessed": "2026-10-22",
+   "verification": "fetched",
+   "category": "조사 보고"
+  },
+  {
+   "id": "RS-SVY-03",
+   "text": "핵심 문항의 실제 문구와 제시 순서·보기 구성을 보고했는가.",
+   "applies_to": [
+    "survey"
+   ],
+   "source_url": "https://aapor.org/standards-and-ethics/disclosure-standards/",
+   "accessed": "2026-10-22",
+   "verification": "fetched",
+   "category": "조사 보고"
+  },
+  {
+   "id": "RS-SVY-04",
+   "text": "가중치 산출 방법과 사용 변수, 확률표본이면 오차범위, 응답률(또는 비확률표본의 한계)을 밝혔는가.",
+   "applies_to": [
+    "survey"
+   ],
+   "source_url": "https://aapor.org/standards-and-ethics/disclosure-standards/",
+   "accessed": "2026-10-22",
+   "verification": "fetched",
+   "category": "조사 보고"
+  },
+  {
+   "id": "RS-SVY-05",
+   "text": "자료 품질 점검(불성실 응답 제거, 제외 기준, 대체)과 측정되지 않은 오차의 한계를 서술했는가.",
+   "applies_to": [
+    "survey"
+   ],
+   "source_url": "https://aapor.org/standards-and-ethics/disclosure-standards/",
+   "accessed": "2026-10-22",
+   "verification": "fetched",
+   "category": "조사 보고"
+  },
+  {
+   "id": "RS-CSS-01",
+   "text": "자료 수집 경로(API·크롤링·제공 데이터), 수집 기간, 검색어·표집 규칙, 플랫폼 정책 변화 여부를 밝혔는가.",
+   "applies_to": [
+    "platform_data"
+   ],
+   "source_url": "https://doi.org/10.1080/10584609.2018.1477506",
+   "accessed": "2026-10-22",
+   "verification": "paraphrase-of-literature",
+   "category": "계산사회과학"
+  },
+  {
+   "id": "RS-CSS-02",
+   "text": "수집 표본의 편향(플랫폼 접근 제한, 삭제·비공개 게시물, 봇·중복)과 일반화 한계를 논의했는가.",
+   "applies_to": [
+    "platform_data"
+   ],
+   "source_url": "https://doi.org/10.1080/10584609.2018.1477506",
+   "accessed": "2026-10-22",
+   "verification": "paraphrase-of-literature",
+   "category": "계산사회과학"
+  },
+  {
+   "id": "RS-CSS-03",
+   "text": "자동 분류·텍스트 분석 모델은 인간 코딩과의 타당화(정확도·재현율·신뢰도 지수)를 보고했는가.",
+   "applies_to": [
+    "platform_data",
+    "content_analysis"
+   ],
+   "source_url": "https://doi.org/10.1080/10584609.2018.1477506",
+   "accessed": "2026-10-22",
+   "verification": "paraphrase-of-literature",
+   "category": "계산사회과학"
+  },
+  {
+   "id": "RS-CSS-04",
+   "text": "개인정보·이용약관·연구윤리(익명화, 식별 가능 인용 처리, 자료 공유 범위)를 다뤘는가.",
+   "applies_to": [
+    "platform_data"
+   ],
+   "source_url": "https://doi.org/10.1080/10584609.2018.1477506",
+   "accessed": "2026-10-22",
+   "verification": "paraphrase-of-literature",
+   "category": "계산사회과학"
+  },
+  {
+   "id": "RS-AUD-01",
+   "text": "알고리즘 감사에서 감사 방식(코드·스크레이핑·가상 이용자·협력 이용자), 계정·기기 설정, 질의 시점을 구체적으로 밝혔는가.",
+   "applies_to": [
+    "platform_data"
+   ],
+   "source_url": "https://doi.org/10.1561/1100000083",
+   "accessed": "2026-10-22",
+   "verification": "paraphrase-of-literature",
+   "category": "알고리즘 감사"
+  },
+  {
+   "id": "RS-AUD-02",
+   "text": "개인화·위치·시간에 따른 결과 변동을 통제하거나 반복 측정으로 평가했고, 감사 대상 시스템의 버전·기간을 명시했는가.",
+   "applies_to": [
+    "platform_data"
+   ],
+   "source_url": "https://doi.org/10.1561/1100000083",
+   "accessed": "2026-10-22",
+   "verification": "paraphrase-of-literature",
+   "category": "알고리즘 감사"
+  },
+  {
+   "id": "RS-MED-01",
+   "text": "간접효과는 부트스트랩 신뢰구간(표본 재추출 횟수 포함)으로 보고하고, 정규성에 의존한 Sobel 검정만으로 결론내지 않았는가.",
+   "applies_to": [
+    "survey",
+    "experiment"
+   ],
+   "source_url": "https://doi.org/10.3758/BRM.40.3.879",
+   "accessed": "2026-10-22",
+   "verification": "paraphrase-of-literature",
+   "category": "매개·조절"
+  },
+  {
+   "id": "RS-MED-02",
+   "text": "매개효과를 말하려면 총효과·직접효과·간접효과와 각 경로 계수를 함께 제시했는가.",
+   "applies_to": [
+    "survey",
+    "experiment"
+   ],
+   "source_url": "https://doi.org/10.3758/BRM.40.3.879",
+   "accessed": "2026-10-22",
+   "verification": "paraphrase-of-literature",
+   "category": "매개·조절"
+  },
+  {
+   "id": "RS-MED-03",
+   "text": "횡단 자료에서 매개 경로를 인과로 서술하지 않고, 시간 순서·설계 근거를 밝혔는가.",
+   "applies_to": [
+    "survey"
+   ],
+   "source_url": "https://doi.org/10.3758/BRM.40.3.879",
+   "accessed": "2026-10-22",
+   "verification": "paraphrase-of-literature",
+   "category": "매개·조절"
+  },
+  {
+   "id": "RS-MED-04",
+   "text": "조절된 매개를 주장하면 조절된 매개 지수(index of moderated mediation)와 그 신뢰구간을 보고했는가.",
+   "applies_to": [
+    "survey",
+    "experiment"
+   ],
+   "source_url": "https://doi.org/10.1080/00273171.2014.962683",
+   "accessed": "2026-10-22",
+   "verification": "paraphrase-of-literature",
+   "category": "매개·조절"
+  },
+  {
+   "id": "RS-MED-05",
+   "text": "조절효과는 상호작용항 계수와 단순기울기(조건부 효과)를 구간(예: ±1SD)과 함께 제시하고, 변수 중심화 여부를 밝혔는가.",
+   "applies_to": [
+    "survey",
+    "experiment"
+   ],
+   "source_url": "https://doi.org/10.1080/00273171.2014.962683",
+   "accessed": "2026-10-22",
+   "verification": "paraphrase-of-literature",
+   "category": "매개·조절"
+  },
+  {
+   "id": "RS-MEAS-01",
+   "text": "확인적 요인분석에서 χ², 자유도, RMSEA, CFI/TLI, SRMR을 모두 보고했는가.",
+   "applies_to": [
+    "survey"
+   ],
+   "source_url": "https://doi.org/10.1080/10705519909540118",
+   "accessed": "2026-10-22",
+   "verification": "paraphrase-of-literature",
+   "category": "측정 타당도"
+  },
+  {
+   "id": "RS-MEAS-02",
+   "text": "적합도 기준(예: CFI·TLI ≥ .95, SRMR ≤ .08, RMSEA ≤ .06 근방)을 인용하되 절대 기준이 아니라 지침임을 감안해 해석했는가.",
+   "applies_to": [
+    "survey"
+   ],
+   "source_url": "https://doi.org/10.1080/10705519909540118",
+   "accessed": "2026-10-22",
+   "verification": "paraphrase-of-literature",
+   "category": "측정 타당도"
+  },
+  {
+   "id": "RS-MEAS-03",
+   "text": "집중타당도(요인적재량, AVE)와 판별타당도(Fornell-Larcker 기준 등) 근거를 제시했는가.",
+   "applies_to": [
+    "survey"
+   ],
+   "source_url": "https://doi.org/10.1177/002224378101800104",
+   "accessed": "2026-10-22",
+   "verification": "paraphrase-of-literature",
+   "category": "측정 타당도"
+  },
+  {
+   "id": "RS-MEAS-04",
+   "text": "동일 응답자 단일 시점 자료이면 공통방법편의 점검 방법과 결과를 보고했는가.",
+   "applies_to": [
+    "survey"
+   ],
+   "source_url": "https://doi.org/10.1037/0021-9010.88.5.879",
+   "accessed": "2026-10-22",
+   "verification": "paraphrase-of-literature",
+   "category": "측정 타당도"
+  }
+ ]
+}

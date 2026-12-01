@@ -1,0 +1,859 @@
+{
+ "schema_version": 1,
+ "kind": "terminology_en_ko",
+ "license_note": "번역어는 국내 커뮤니케이션 학술지에서 통용되는 관례를 정리한 참고용이며 단일 공식 용어집이 아님. source_url은 '고유명사는 국문 표기 후 원어 병기' 지침 출처.",
+ "items": [
+  {
+   "id": "TM-001",
+   "en": "mediation",
+   "ko": "매개효과(매개)",
+   "text": "mediation: 국내 학술지에서는 '매개효과(매개)'로 옮기는 것이 일반적이며, 첫 등장 시 영문을 병기한다.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://kabs.or.kr/homepage/custom/journal",
+   "accessed": "2026-10-22",
+   "verification": "editorial-convention"
+  },
+  {
+   "id": "TM-002",
+   "en": "indirect effect",
+   "ko": "간접효과",
+   "text": "indirect effect: 국내 학술지에서는 '간접효과'로 옮기는 것이 일반적이며, 첫 등장 시 영문을 병기한다.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://kabs.or.kr/homepage/custom/journal",
+   "accessed": "2026-10-22",
+   "verification": "editorial-convention"
+  },
+  {
+   "id": "TM-003",
+   "en": "moderation",
+   "ko": "조절효과(조절)",
+   "text": "moderation: 국내 학술지에서는 '조절효과(조절)'로 옮기는 것이 일반적이며, 첫 등장 시 영문을 병기한다.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://kabs.or.kr/homepage/custom/journal",
+   "accessed": "2026-10-22",
+   "verification": "editorial-convention"
+  },
+  {
+   "id": "TM-004",
+   "en": "moderated mediation",
+   "ko": "조절된 매개",
+   "text": "moderated mediation: 국내 학술지에서는 '조절된 매개'로 옮기는 것이 일반적이며, 첫 등장 시 영문을 병기한다.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://kabs.or.kr/homepage/custom/journal",
+   "accessed": "2026-10-22",
+   "verification": "editorial-convention"
+  },
+  {
+   "id": "TM-005",
+   "en": "common method bias",
+   "ko": "공통방법편의",
+   "text": "common method bias: 국내 학술지에서는 '공통방법편의'로 옮기는 것이 일반적이며, 첫 등장 시 영문을 병기한다.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://kabs.or.kr/homepage/custom/journal",
+   "accessed": "2026-10-22",
+   "verification": "editorial-convention"
+  },
+  {
+   "id": "TM-006",
+   "en": "confirmatory factor analysis",
+   "ko": "확인적 요인분석",
+   "text": "confirmatory factor analysis: 국내 학술지에서는 '확인적 요인분석'로 옮기는 것이 일반적이며, 첫 등장 시 영문을 병기한다.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://kabs.or.kr/homepage/custom/journal",
+   "accessed": "2026-10-22",
+   "verification": "editorial-convention"
+  },
+  {
+   "id": "TM-007",
+   "en": "exploratory factor analysis",
+   "ko": "탐색적 요인분석",
+   "text": "exploratory factor analysis: 국내 학술지에서는 '탐색적 요인분석'로 옮기는 것이 일반적이며, 첫 등장 시 영문을 병기한다.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://kabs.or.kr/homepage/custom/journal",
+   "accessed": "2026-10-22",
+   "verification": "editorial-convention"
+  },
+  {
+   "id": "TM-008",
+   "en": "convergent validity",
+   "ko": "집중타당도",
+   "text": "convergent validity: 국내 학술지에서는 '집중타당도'로 옮기는 것이 일반적이며, 첫 등장 시 영문을 병기한다.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://kabs.or.kr/homepage/custom/journal",
+   "accessed": "2026-10-22",
+   "verification": "editorial-convention"
+  },
+  {
+   "id": "TM-009",
+   "en": "discriminant validity",
+   "ko": "판별타당도",
+   "text": "discriminant validity: 국내 학술지에서는 '판별타당도'로 옮기는 것이 일반적이며, 첫 등장 시 영문을 병기한다.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://kabs.or.kr/homepage/custom/journal",
+   "accessed": "2026-10-22",
+   "verification": "editorial-convention"
+  },
+  {
+   "id": "TM-010",
+   "en": "construct validity",
+   "ko": "구성개념 타당도",
+   "text": "construct validity: 국내 학술지에서는 '구성개념 타당도'로 옮기는 것이 일반적이며, 첫 등장 시 영문을 병기한다.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://kabs.or.kr/homepage/custom/journal",
+   "accessed": "2026-10-22",
+   "verification": "editorial-convention"
+  },
+  {
+   "id": "TM-011",
+   "en": "content validity",
+   "ko": "내용타당도",
+   "text": "content validity: 국내 학술지에서는 '내용타당도'로 옮기는 것이 일반적이며, 첫 등장 시 영문을 병기한다.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://kabs.or.kr/homepage/custom/journal",
+   "accessed": "2026-10-22",
+   "verification": "editorial-convention"
+  },
+  {
+   "id": "TM-012",
+   "en": "internal consistency",
+   "ko": "내적 일관성",
+   "text": "internal consistency: 국내 학술지에서는 '내적 일관성'로 옮기는 것이 일반적이며, 첫 등장 시 영문을 병기한다.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://kabs.or.kr/homepage/custom/journal",
+   "accessed": "2026-10-22",
+   "verification": "editorial-convention"
+  },
+  {
+   "id": "TM-013",
+   "en": "test-retest reliability",
+   "ko": "검사-재검사 신뢰도",
+   "text": "test-retest reliability: 국내 학술지에서는 '검사-재검사 신뢰도'로 옮기는 것이 일반적이며, 첫 등장 시 영문을 병기한다.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://kabs.or.kr/homepage/custom/journal",
+   "accessed": "2026-10-22",
+   "verification": "editorial-convention"
+  },
+  {
+   "id": "TM-014",
+   "en": "intercoder reliability",
+   "ko": "코더 간 신뢰도",
+   "text": "intercoder reliability: 국내 학술지에서는 '코더 간 신뢰도'로 옮기는 것이 일반적이며, 첫 등장 시 영문을 병기한다.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://kabs.or.kr/homepage/custom/journal",
+   "accessed": "2026-10-22",
+   "verification": "editorial-convention"
+  },
+  {
+   "id": "TM-015",
+   "en": "codebook",
+   "ko": "코딩북(코딩 지침)",
+   "text": "codebook: 국내 학술지에서는 '코딩북(코딩 지침)'로 옮기는 것이 일반적이며, 첫 등장 시 영문을 병기한다.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://kabs.or.kr/homepage/custom/journal",
+   "accessed": "2026-10-22",
+   "verification": "editorial-convention"
+  },
+  {
+   "id": "TM-016",
+   "en": "manipulation check",
+   "ko": "조작 점검",
+   "text": "manipulation check: 국내 학술지에서는 '조작 점검'로 옮기는 것이 일반적이며, 첫 등장 시 영문을 병기한다.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://kabs.or.kr/homepage/custom/journal",
+   "accessed": "2026-10-22",
+   "verification": "editorial-convention"
+  },
+  {
+   "id": "TM-017",
+   "en": "attention check",
+   "ko": "주의 점검",
+   "text": "attention check: 국내 학술지에서는 '주의 점검'로 옮기는 것이 일반적이며, 첫 등장 시 영문을 병기한다.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://kabs.or.kr/homepage/custom/journal",
+   "accessed": "2026-10-22",
+   "verification": "editorial-convention"
+  },
+  {
+   "id": "TM-018",
+   "en": "random assignment",
+   "ko": "무작위 배정",
+   "text": "random assignment: 국내 학술지에서는 '무작위 배정'로 옮기는 것이 일반적이며, 첫 등장 시 영문을 병기한다.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://kabs.or.kr/homepage/custom/journal",
+   "accessed": "2026-10-22",
+   "verification": "editorial-convention"
+  },
+  {
+   "id": "TM-019",
+   "en": "between-subjects design",
+   "ko": "집단 간 설계(피험자 간 설계)",
+   "text": "between-subjects design: 국내 학술지에서는 '집단 간 설계(피험자 간 설계)'로 옮기는 것이 일반적이며, 첫 등장 시 영문을 병기한다.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://kabs.or.kr/homepage/custom/journal",
+   "accessed": "2026-10-22",
+   "verification": "editorial-convention"
+  },
+  {
+   "id": "TM-020",
+   "en": "within-subjects design",
+   "ko": "집단 내 설계(피험자 내 설계)",
+   "text": "within-subjects design: 국내 학술지에서는 '집단 내 설계(피험자 내 설계)'로 옮기는 것이 일반적이며, 첫 등장 시 영문을 병기한다.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://kabs.or.kr/homepage/custom/journal",
+   "accessed": "2026-10-22",
+   "verification": "editorial-convention"
+  },
+  {
+   "id": "TM-021",
+   "en": "stimulus",
+   "ko": "자극물",
+   "text": "stimulus: 국내 학술지에서는 '자극물'로 옮기는 것이 일반적이며, 첫 등장 시 영문을 병기한다.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://kabs.or.kr/homepage/custom/journal",
+   "accessed": "2026-10-22",
+   "verification": "editorial-convention"
+  },
+  {
+   "id": "TM-022",
+   "en": "covariate",
+   "ko": "공변인",
+   "text": "covariate: 국내 학술지에서는 '공변인'로 옮기는 것이 일반적이며, 첫 등장 시 영문을 병기한다.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://kabs.or.kr/homepage/custom/journal",
+   "accessed": "2026-10-22",
+   "verification": "editorial-convention"
+  },
+  {
+   "id": "TM-023",
+   "en": "control variable",
+   "ko": "통제변인",
+   "text": "control variable: 국내 학술지에서는 '통제변인'로 옮기는 것이 일반적이며, 첫 등장 시 영문을 병기한다.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://kabs.or.kr/homepage/custom/journal",
+   "accessed": "2026-10-22",
+   "verification": "editorial-convention"
+  },
+  {
+   "id": "TM-024",
+   "en": "effect size",
+   "ko": "효과크기",
+   "text": "effect size: 국내 학술지에서는 '효과크기'로 옮기는 것이 일반적이며, 첫 등장 시 영문을 병기한다.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://kabs.or.kr/homepage/custom/journal",
+   "accessed": "2026-10-22",
+   "verification": "editorial-convention"
+  },
+  {
+   "id": "TM-025",
+   "en": "confidence interval",
+   "ko": "신뢰구간",
+   "text": "confidence interval: 국내 학술지에서는 '신뢰구간'로 옮기는 것이 일반적이며, 첫 등장 시 영문을 병기한다.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://kabs.or.kr/homepage/custom/journal",
+   "accessed": "2026-10-22",
+   "verification": "editorial-convention"
+  },
+  {
+   "id": "TM-026",
+   "en": "statistical power",
+   "ko": "검정력",
+   "text": "statistical power: 국내 학술지에서는 '검정력'로 옮기는 것이 일반적이며, 첫 등장 시 영문을 병기한다.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://kabs.or.kr/homepage/custom/journal",
+   "accessed": "2026-10-22",
+   "verification": "editorial-convention"
+  },
+  {
+   "id": "TM-027",
+   "en": "sample size",
+   "ko": "표본 크기",
+   "text": "sample size: 국내 학술지에서는 '표본 크기'로 옮기는 것이 일반적이며, 첫 등장 시 영문을 병기한다.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://kabs.or.kr/homepage/custom/journal",
+   "accessed": "2026-10-22",
+   "verification": "editorial-convention"
+  },
+  {
+   "id": "TM-028",
+   "en": "convenience sample",
+   "ko": "편의표집",
+   "text": "convenience sample: 국내 학술지에서는 '편의표집'로 옮기는 것이 일반적이며, 첫 등장 시 영문을 병기한다.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://kabs.or.kr/homepage/custom/journal",
+   "accessed": "2026-10-22",
+   "verification": "editorial-convention"
+  },
+  {
+   "id": "TM-029",
+   "en": "probability sample",
+   "ko": "확률표집",
+   "text": "probability sample: 국내 학술지에서는 '확률표집'로 옮기는 것이 일반적이며, 첫 등장 시 영문을 병기한다.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://kabs.or.kr/homepage/custom/journal",
+   "accessed": "2026-10-22",
+   "verification": "editorial-convention"
+  },
+  {
+   "id": "TM-030",
+   "en": "quota sampling",
+   "ko": "할당표집",
+   "text": "quota sampling: 국내 학술지에서는 '할당표집'로 옮기는 것이 일반적이며, 첫 등장 시 영문을 병기한다.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://kabs.or.kr/homepage/custom/journal",
+   "accessed": "2026-10-22",
+   "verification": "editorial-convention"
+  },
+  {
+   "id": "TM-031",
+   "en": "response rate",
+   "ko": "응답률",
+   "text": "response rate: 국내 학술지에서는 '응답률'로 옮기는 것이 일반적이며, 첫 등장 시 영문을 병기한다.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://kabs.or.kr/homepage/custom/journal",
+   "accessed": "2026-10-22",
+   "verification": "editorial-convention"
+  },
+  {
+   "id": "TM-032",
+   "en": "cross-sectional",
+   "ko": "횡단(횡단 설계)",
+   "text": "cross-sectional: 국내 학술지에서는 '횡단(횡단 설계)'로 옮기는 것이 일반적이며, 첫 등장 시 영문을 병기한다.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://kabs.or.kr/homepage/custom/journal",
+   "accessed": "2026-10-22",
+   "verification": "editorial-convention"
+  },
+  {
+   "id": "TM-033",
+   "en": "longitudinal",
+   "ko": "종단(종단 설계)",
+   "text": "longitudinal: 국내 학술지에서는 '종단(종단 설계)'로 옮기는 것이 일반적이며, 첫 등장 시 영문을 병기한다.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://kabs.or.kr/homepage/custom/journal",
+   "accessed": "2026-10-22",
+   "verification": "editorial-convention"
+  },
+  {
+   "id": "TM-034",
+   "en": "panel data",
+   "ko": "패널 자료",
+   "text": "panel data: 국내 학술지에서는 '패널 자료'로 옮기는 것이 일반적이며, 첫 등장 시 영문을 병기한다.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://kabs.or.kr/homepage/custom/journal",
+   "accessed": "2026-10-22",
+   "verification": "editorial-convention"
+  },
+  {
+   "id": "TM-035",
+   "en": "structural equation modeling",
+   "ko": "구조방정식모형",
+   "text": "structural equation modeling: 국내 학술지에서는 '구조방정식모형'로 옮기는 것이 일반적이며, 첫 등장 시 영문을 병기한다.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://kabs.or.kr/homepage/custom/journal",
+   "accessed": "2026-10-22",
+   "verification": "editorial-convention"
+  },
+  {
+   "id": "TM-036",
+   "en": "goodness of fit",
+   "ko": "적합도",
+   "text": "goodness of fit: 국내 학술지에서는 '적합도'로 옮기는 것이 일반적이며, 첫 등장 시 영문을 병기한다.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://kabs.or.kr/homepage/custom/journal",
+   "accessed": "2026-10-22",
+   "verification": "editorial-convention"
+  },
+  {
+   "id": "TM-037",
+   "en": "bootstrapping",
+   "ko": "부트스트랩(표본 재추출)",
+   "text": "bootstrapping: 국내 학술지에서는 '부트스트랩(표본 재추출)'로 옮기는 것이 일반적이며, 첫 등장 시 영문을 병기한다.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://kabs.or.kr/homepage/custom/journal",
+   "accessed": "2026-10-22",
+   "verification": "editorial-convention"
+  },
+  {
+   "id": "TM-038",
+   "en": "thematic analysis",
+   "ko": "주제 분석",
+   "text": "thematic analysis: 국내 학술지에서는 '주제 분석'로 옮기는 것이 일반적이며, 첫 등장 시 영문을 병기한다.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://kabs.or.kr/homepage/custom/journal",
+   "accessed": "2026-10-22",
+   "verification": "editorial-convention"
+  },
+  {
+   "id": "TM-039",
+   "en": "grounded theory",
+   "ko": "근거이론",
+   "text": "grounded theory: 국내 학술지에서는 '근거이론'로 옮기는 것이 일반적이며, 첫 등장 시 영문을 병기한다.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://kabs.or.kr/homepage/custom/journal",
+   "accessed": "2026-10-22",
+   "verification": "editorial-convention"
+  },
+  {
+   "id": "TM-040",
+   "en": "in-depth interview",
+   "ko": "심층면접",
+   "text": "in-depth interview: 국내 학술지에서는 '심층면접'로 옮기는 것이 일반적이며, 첫 등장 시 영문을 병기한다.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://kabs.or.kr/homepage/custom/journal",
+   "accessed": "2026-10-22",
+   "verification": "editorial-convention"
+  },
+  {
+   "id": "TM-041",
+   "en": "focus group",
+   "ko": "포커스 그룹(집단 면접)",
+   "text": "focus group: 국내 학술지에서는 '포커스 그룹(집단 면접)'로 옮기는 것이 일반적이며, 첫 등장 시 영문을 병기한다.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://kabs.or.kr/homepage/custom/journal",
+   "accessed": "2026-10-22",
+   "verification": "editorial-convention"
+  },
+  {
+   "id": "TM-042",
+   "en": "theoretical saturation",
+   "ko": "이론적 포화",
+   "text": "theoretical saturation: 국내 학술지에서는 '이론적 포화'로 옮기는 것이 일반적이며, 첫 등장 시 영문을 병기한다.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://kabs.or.kr/homepage/custom/journal",
+   "accessed": "2026-10-22",
+   "verification": "editorial-convention"
+  },
+  {
+   "id": "TM-043",
+   "en": "member checking",
+   "ko": "참여자 확인",
+   "text": "member checking: 국내 학술지에서는 '참여자 확인'로 옮기는 것이 일반적이며, 첫 등장 시 영문을 병기한다.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://kabs.or.kr/homepage/custom/journal",
+   "accessed": "2026-10-22",
+   "verification": "editorial-convention"
+  },
+  {
+   "id": "TM-044",
+   "en": "reflexivity",
+   "ko": "성찰성",
+   "text": "reflexivity: 국내 학술지에서는 '성찰성'로 옮기는 것이 일반적이며, 첫 등장 시 영문을 병기한다.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://kabs.or.kr/homepage/custom/journal",
+   "accessed": "2026-10-22",
+   "verification": "editorial-convention"
+  },
+  {
+   "id": "TM-045",
+   "en": "content analysis",
+   "ko": "내용분석",
+   "text": "content analysis: 국내 학술지에서는 '내용분석'로 옮기는 것이 일반적이며, 첫 등장 시 영문을 병기한다.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://kabs.or.kr/homepage/custom/journal",
+   "accessed": "2026-10-22",
+   "verification": "editorial-convention"
+  },
+  {
+   "id": "TM-046",
+   "en": "computational text analysis",
+   "ko": "계산적 텍스트 분석",
+   "text": "computational text analysis: 국내 학술지에서는 '계산적 텍스트 분석'로 옮기는 것이 일반적이며, 첫 등장 시 영문을 병기한다.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://kabs.or.kr/homepage/custom/journal",
+   "accessed": "2026-10-22",
+   "verification": "editorial-convention"
+  },
+  {
+   "id": "TM-047",
+   "en": "topic modeling",
+   "ko": "토픽 모델링",
+   "text": "topic modeling: 국내 학술지에서는 '토픽 모델링'로 옮기는 것이 일반적이며, 첫 등장 시 영문을 병기한다.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://kabs.or.kr/homepage/custom/journal",
+   "accessed": "2026-10-22",
+   "verification": "editorial-convention"
+  },
+  {
+   "id": "TM-048",
+   "en": "web crawling",
+   "ko": "웹 크롤링",
+   "text": "web crawling: 국내 학술지에서는 '웹 크롤링'로 옮기는 것이 일반적이며, 첫 등장 시 영문을 병기한다.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://kabs.or.kr/homepage/custom/journal",
+   "accessed": "2026-10-22",
+   "verification": "editorial-convention"
+  },
+  {
+   "id": "TM-049",
+   "en": "algorithm audit",
+   "ko": "알고리즘 감사",
+   "text": "algorithm audit: 국내 학술지에서는 '알고리즘 감사'로 옮기는 것이 일반적이며, 첫 등장 시 영문을 병기한다.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://kabs.or.kr/homepage/custom/journal",
+   "accessed": "2026-10-22",
+   "verification": "editorial-convention"
+  },
+  {
+   "id": "TM-050",
+   "en": "selective exposure",
+   "ko": "선택적 노출",
+   "text": "selective exposure: 국내 학술지에서는 '선택적 노출'로 옮기는 것이 일반적이며, 첫 등장 시 영문을 병기한다.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://kabs.or.kr/homepage/custom/journal",
+   "accessed": "2026-10-22",
+   "verification": "editorial-convention"
+  },
+  {
+   "id": "TM-051",
+   "en": "agenda setting",
+   "ko": "의제설정",
+   "text": "agenda setting: 국내 학술지에서는 '의제설정'로 옮기는 것이 일반적이며, 첫 등장 시 영문을 병기한다.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://kabs.or.kr/homepage/custom/journal",
+   "accessed": "2026-10-22",
+   "verification": "editorial-convention"
+  },
+  {
+   "id": "TM-052",
+   "en": "framing",
+   "ko": "프레이밍",
+   "text": "framing: 국내 학술지에서는 '프레이밍'로 옮기는 것이 일반적이며, 첫 등장 시 영문을 병기한다.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://kabs.or.kr/homepage/custom/journal",
+   "accessed": "2026-10-22",
+   "verification": "editorial-convention"
+  },
+  {
+   "id": "TM-053",
+   "en": "priming",
+   "ko": "점화(프라이밍)",
+   "text": "priming: 국내 학술지에서는 '점화(프라이밍)'로 옮기는 것이 일반적이며, 첫 등장 시 영문을 병기한다.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://kabs.or.kr/homepage/custom/journal",
+   "accessed": "2026-10-22",
+   "verification": "editorial-convention"
+  },
+  {
+   "id": "TM-054",
+   "en": "cultivation",
+   "ko": "배양(문화계발)",
+   "text": "cultivation: 국내 학술지에서는 '배양(문화계발)'로 옮기는 것이 일반적이며, 첫 등장 시 영문을 병기한다.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://kabs.or.kr/homepage/custom/journal",
+   "accessed": "2026-10-22",
+   "verification": "editorial-convention"
+  },
+  {
+   "id": "TM-055",
+   "en": "third-person effect",
+   "ko": "제3자 효과",
+   "text": "third-person effect: 국내 학술지에서는 '제3자 효과'로 옮기는 것이 일반적이며, 첫 등장 시 영문을 병기한다.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://kabs.or.kr/homepage/custom/journal",
+   "accessed": "2026-10-22",
+   "verification": "editorial-convention"
+  },
+  {
+   "id": "TM-056",
+   "en": "uses and gratifications",
+   "ko": "이용과 충족",
+   "text": "uses and gratifications: 국내 학술지에서는 '이용과 충족'로 옮기는 것이 일반적이며, 첫 등장 시 영문을 병기한다.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://kabs.or.kr/homepage/custom/journal",
+   "accessed": "2026-10-22",
+   "verification": "editorial-convention"
+  },
+  {
+   "id": "TM-057",
+   "en": "media literacy",
+   "ko": "미디어 리터러시",
+   "text": "media literacy: 국내 학술지에서는 '미디어 리터러시'로 옮기는 것이 일반적이며, 첫 등장 시 영문을 병기한다.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://kabs.or.kr/homepage/custom/journal",
+   "accessed": "2026-10-22",
+   "verification": "editorial-convention"
+  },
+  {
+   "id": "TM-058",
+   "en": "filter bubble",
+   "ko": "필터 버블",
+   "text": "filter bubble: 국내 학술지에서는 '필터 버블'로 옮기는 것이 일반적이며, 첫 등장 시 영문을 병기한다.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://kabs.or.kr/homepage/custom/journal",
+   "accessed": "2026-10-22",
+   "verification": "editorial-convention"
+  },
+  {
+   "id": "TM-059",
+   "en": "echo chamber",
+   "ko": "에코 챔버",
+   "text": "echo chamber: 국내 학술지에서는 '에코 챔버'로 옮기는 것이 일반적이며, 첫 등장 시 영문을 병기한다.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://kabs.or.kr/homepage/custom/journal",
+   "accessed": "2026-10-22",
+   "verification": "editorial-convention"
+  },
+  {
+   "id": "TM-060",
+   "en": "brand attitude",
+   "ko": "브랜드 태도",
+   "text": "brand attitude: 국내 학술지에서는 '브랜드 태도'로 옮기는 것이 일반적이며, 첫 등장 시 영문을 병기한다.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://kabs.or.kr/homepage/custom/journal",
+   "accessed": "2026-10-22",
+   "verification": "editorial-convention"
+  },
+  {
+   "id": "TM-061",
+   "en": "purchase intention",
+   "ko": "구매 의도",
+   "text": "purchase intention: 국내 학술지에서는 '구매 의도'로 옮기는 것이 일반적이며, 첫 등장 시 영문을 병기한다.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://kabs.or.kr/homepage/custom/journal",
+   "accessed": "2026-10-22",
+   "verification": "editorial-convention"
+  },
+  {
+   "id": "TM-062",
+   "en": "advertising skepticism",
+   "ko": "광고 회의주의",
+   "text": "advertising skepticism: 국내 학술지에서는 '광고 회의주의'로 옮기는 것이 일반적이며, 첫 등장 시 영문을 병기한다.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://kabs.or.kr/homepage/custom/journal",
+   "accessed": "2026-10-22",
+   "verification": "editorial-convention"
+  },
+  {
+   "id": "TM-063",
+   "en": "source credibility",
+   "ko": "정보원 신뢰성",
+   "text": "source credibility: 국내 학술지에서는 '정보원 신뢰성'로 옮기는 것이 일반적이며, 첫 등장 시 영문을 병기한다.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://kabs.or.kr/homepage/custom/journal",
+   "accessed": "2026-10-22",
+   "verification": "editorial-convention"
+  },
+  {
+   "id": "TM-064",
+   "en": "elaboration likelihood model",
+   "ko": "정교화 가능성 모형",
+   "text": "elaboration likelihood model: 국내 학술지에서는 '정교화 가능성 모형'로 옮기는 것이 일반적이며, 첫 등장 시 영문을 병기한다.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://kabs.or.kr/homepage/custom/journal",
+   "accessed": "2026-10-22",
+   "verification": "editorial-convention"
+  },
+  {
+   "id": "TM-065",
+   "en": "persuasion knowledge",
+   "ko": "설득 지식",
+   "text": "persuasion knowledge: 국내 학술지에서는 '설득 지식'로 옮기는 것이 일반적이며, 첫 등장 시 영문을 병기한다.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://kabs.or.kr/homepage/custom/journal",
+   "accessed": "2026-10-22",
+   "verification": "editorial-convention"
+  },
+  {
+   "id": "TM-066",
+   "en": "ad attitude",
+   "ko": "광고 태도",
+   "text": "ad attitude: 국내 학술지에서는 '광고 태도'로 옮기는 것이 일반적이며, 첫 등장 시 영문을 병기한다.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://kabs.or.kr/homepage/custom/journal",
+   "accessed": "2026-10-22",
+   "verification": "editorial-convention"
+  },
+  {
+   "id": "TM-067",
+   "en": "engagement",
+   "ko": "참여(인게이지먼트)",
+   "text": "engagement: 국내 학술지에서는 '참여(인게이지먼트)'로 옮기는 것이 일반적이며, 첫 등장 시 영문을 병기한다.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://kabs.or.kr/homepage/custom/journal",
+   "accessed": "2026-10-22",
+   "verification": "editorial-convention"
+  },
+  {
+   "id": "TM-068",
+   "en": "misinformation",
+   "ko": "허위정보(오정보)",
+   "text": "misinformation: 국내 학술지에서는 '허위정보(오정보)'로 옮기는 것이 일반적이며, 첫 등장 시 영문을 병기한다.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://kabs.or.kr/homepage/custom/journal",
+   "accessed": "2026-10-22",
+   "verification": "editorial-convention"
+  },
+  {
+   "id": "TM-069",
+   "en": "disinformation",
+   "ko": "허위조작정보",
+   "text": "disinformation: 국내 학술지에서는 '허위조작정보'로 옮기는 것이 일반적이며, 첫 등장 시 영문을 병기한다.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://kabs.or.kr/homepage/custom/journal",
+   "accessed": "2026-10-22",
+   "verification": "editorial-convention"
+  },
+  {
+   "id": "TM-070",
+   "en": "news avoidance",
+   "ko": "뉴스 회피",
+   "text": "news avoidance: 국내 학술지에서는 '뉴스 회피'로 옮기는 것이 일반적이며, 첫 등장 시 영문을 병기한다.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://kabs.or.kr/homepage/custom/journal",
+   "accessed": "2026-10-22",
+   "verification": "editorial-convention"
+  },
+  {
+   "id": "TM-071",
+   "en": "news credibility",
+   "ko": "뉴스 신뢰도",
+   "text": "news credibility: 국내 학술지에서는 '뉴스 신뢰도'로 옮기는 것이 일반적이며, 첫 등장 시 영문을 병기한다.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://kabs.or.kr/homepage/custom/journal",
+   "accessed": "2026-10-22",
+   "verification": "editorial-convention"
+  }
+ ]
+}

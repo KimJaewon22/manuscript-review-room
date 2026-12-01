@@ -1,0 +1,554 @@
+{
+ "schema_version": 1,
+ "kind": "journal_requirements",
+ "license_note": "각 학회 공개 페이지를 한국어로 요약. 수치(분량·초록 글자수)는 확인일 기준이며 개정될 수 있음. 학술지 지표는 포함하지 않음.",
+ "items": [
+  {
+   "id": "JR-KJJCS",
+   "journal_id": "kjjcs",
+   "name": "한국언론학보",
+   "source_url": "https://comm.or.kr/academic/journal/1/8.do",
+   "accessed": "2026-10-22",
+   "verification": "fetched",
+   "applies_to": [
+    "all"
+   ],
+   "text": "투고 규정 요약(한국언론학회 페이지 기준). 세부 참고문헌·키워드 양식은 별도 논문작성규정에 있음.",
+   "items": [
+    {
+     "id": "JR-KJJCS-01",
+     "text": "초록은 필수이며 영문 초록 등 세부는 논문작성규정을 따른다."
+    },
+    {
+     "id": "JR-KJJCS-02",
+     "text": "제목에 '연구'라는 표현은 꼭 필요한 경우가 아니면 피하도록 권고한다."
+    },
+    {
+     "id": "JR-KJJCS-03",
+     "text": "원고에서 저자 식별 정보(문서 속성의 지은이·마지막 저장자 포함)를 삭제해야 한다."
+    },
+    {
+     "id": "JR-KJJCS-04",
+     "text": "KCI 문헌유사도검사 결과 확인서와 저작권이양동의서를 초심 투고 때 함께 제출한다."
+    },
+    {
+     "id": "JR-KJJCS-05",
+     "text": "원고지 환산 150매 초과분에 추가 게재료가 붙으며, 이 페이지에는 별도의 최대 분량이 없다."
+    }
+   ]
+  },
+  {
+   "id": "JR-KJBTS",
+   "journal_id": "kjbts",
+   "name": "한국방송학보",
+   "source_url": "https://kabs.or.kr/homepage/custom/journal1",
+   "accessed": "2026-10-22",
+   "verification": "fetched",
+   "applies_to": [
+    "all"
+   ],
+   "text": "투고·심사 규정 요약(한국방송학회 페이지 기준).",
+   "items": [
+    {
+     "id": "JR-KJBTS-01",
+     "text": "초심·수정 투고 모두 원고지 약 200매 이하(국·영문 초록, 표·그림 제외)이며 초과 시 편집위원회가 심사 진행 여부를 결정한다."
+    },
+    {
+     "id": "JR-KJBTS-02",
+     "text": "원고는 '미디어 관련 학술지 논문 작성 지침(2014)'을 따른다."
+    },
+    {
+     "id": "JR-KJBTS-03",
+     "text": "초록·본문·파일명·파일 속성에서 저자 정보를 제거해야 하고, 투고 당일자 유사도 검사 확인서를 낸다."
+    },
+    {
+     "id": "JR-KJBTS-04",
+     "text": "심사는 3인이며, 판정은 게재, 수정 후 게재, 수정 후 재심, 게재 불가 네 가지이고 '수정 후 재심'이 연속 2회면 게재 불가가 된다."
+    },
+    {
+     "id": "JR-KJBTS-05",
+     "text": "심사 기준 항목: 연구 목적·의의, 개념·이론의 명확성, 연구 방법의 타당도·신뢰도, 논리 구성, 선행연구 처리, 결과 논의의 깊이, 독창성·학문적 기여, 제목과 내용의 부합."
+    }
+   ]
+  },
+  {
+   "id": "JR-MEDIA_SOCIETY",
+   "journal_id": "media-society",
+   "name": "언론과 사회",
+   "source_url": "https://mediasociety.or.kr/homepage/custom/tips",
+   "accessed": "2026-10-22",
+   "verification": "fetched",
+   "applies_to": [
+    "all"
+   ],
+   "text": "투고 요령 요약(언론과사회 페이지 기준).",
+   "items": [
+    {
+     "id": "JR-MEDIA_SOCIETY-01",
+     "text": "일반 논문은 200자 원고지 약 120~180매, 주제 논문은 80~120매 내외이며 크게 벗어나면 수정 요청 또는 예외 허용될 수 있다."
+    },
+    {
+     "id": "JR-MEDIA_SOCIETY-02",
+     "text": "한글 파일로 작성하며 한국 커뮤니케이션 관련 학회 공통 규정을 따른다."
+    },
+    {
+     "id": "JR-MEDIA_SOCIETY-03",
+     "text": "국문 초록은 약 400자, 영문 초록은 약 400단어이며 모두 첨부한다."
+    },
+    {
+     "id": "JR-MEDIA_SOCIETY-04",
+     "text": "연구윤리서약서, 저작권동의서, KCI 문헌유사도검사 결과를 제출한다."
+    },
+    {
+     "id": "JR-MEDIA_SOCIETY-05",
+     "text": "사람·인체유래물·동물 대상 연구는 소속 기관 IRB 심의를 권고하며, 게재 확정 후 연구윤리교육 이수증을 낸다."
+    }
+   ]
+  },
+  {
+   "id": "JR-KJCI",
+   "journal_id": "kjci",
+   "name": "한국언론정보학보",
+   "source_url": "https://kacis.or.kr/homepage/custom/ThesisSubmission",
+   "accessed": "2026-10-22",
+   "verification": "fetched",
+   "applies_to": [
+    "all"
+   ],
+   "text": "투고 안내 요약(한국언론정보학회 페이지 기준). 참고문헌·윤리는 별도 페이지.",
+   "items": [
+    {
+     "id": "JR-KJCI-01",
+     "text": "고정 분량 제한은 없으나 심사에서 분량의 적절성을 평가하며, 참고문헌·표·그림 포함 180쪽 초과 시 추가 제작비가 든다."
+    },
+    {
+     "id": "JR-KJCI-02",
+     "text": "국문 초록은 약 500~600자, 영문 초록은 약 150~200단어이다."
+    },
+    {
+     "id": "JR-KJCI-03",
+     "text": "심사용 파일에서 이름·소속·연락처·서명 등 개인정보를 제거해야 한다."
+    },
+    {
+     "id": "JR-KJCI-04",
+     "text": "투고는 JAMS 시스템으로 하며 마감 후 접수분은 다음 호로 넘어간다."
+    }
+   ]
+  },
+  {
+   "id": "JR-KJA",
+   "journal_id": "kja",
+   "name": "광고학연구",
+   "source_url": "https://www.koads.or.kr/html/content.html?cID=8",
+   "accessed": "2026-10-22",
+   "verification": "fetched",
+   "applies_to": [
+    "all"
+   ],
+   "text": "투고 규정 요약(한국광고학회 페이지 기준).",
+   "items": [
+    {
+     "id": "JR-KJA-01",
+     "text": "국문은 A4 약 25쪽 또는 약 6,000단어(국·영문 공통) 분량이다."
+    },
+    {
+     "id": "JR-KJA-02",
+     "text": "국문 논문은 국문·영문 초록을 모두 싣고, 영문 논문은 영문 초록만 둔다. 국문 초록은 150단어 이내이다."
+    },
+    {
+     "id": "JR-KJA-03",
+     "text": "핵심어(키워드)는 3~5개를 초록 아래 한 줄에 둔다."
+    },
+    {
+     "id": "JR-KJA-04",
+     "text": "참고문헌은 APA 6판을 따르고 본문에 인용한 문헌만 싣는다. 국내 문헌 가나다순 뒤에 외국 문헌 알파벳순이다."
+    },
+    {
+     "id": "JR-KJA-05",
+     "text": "표는 가로선만 쓰고 소수점은 두 자리까지, 정확한 p값·자유도·효과크기를 보고하며 상관·p값은 앞의 0을 생략한다."
+    },
+    {
+     "id": "JR-KJA-06",
+     "text": "이중 맹검 심사이며 투고 지침을 따르지 않은 원고는 반려될 수 있다."
+    }
+   ]
+  },
+  {
+   "id": "JR-KJAPR",
+   "journal_id": "kjapr",
+   "name": "한국광고홍보학보",
+   "source_url": "https://kadpr.or.kr/homepage/custom/promotion",
+   "accessed": "2026-10-22",
+   "verification": "fetched",
+   "applies_to": [
+    "all"
+   ],
+   "text": "투고 규정 요약(한국광고홍보학회 페이지 기준).",
+   "items": [
+    {
+     "id": "JR-KJAPR-01",
+     "text": "A4 25쪽 이내(200자 원고지 약 150매)이며 HWP 파일을 온라인 시스템으로 제출한다."
+    },
+    {
+     "id": "JR-KJAPR-02",
+     "text": "구성 순서: 제목, 저자 정보, 국문 초록·핵심어, 본문, 참고문헌, 부록, 영문 초록."
+    },
+    {
+     "id": "JR-KJAPR-03",
+     "text": "국문 초록은 150단어(약 600자) 내외 한 문단, 핵심어는 3~5개이다."
+    },
+    {
+     "id": "JR-KJAPR-04",
+     "text": "인용은 APA 양식을 따르고 각주는 보충 설명에만 쓰며 출처 표기에는 쓰지 않는다."
+    },
+    {
+     "id": "JR-KJAPR-05",
+     "text": "이중 맹검 심사, 심사위원 3인, 같은 소속 심사자 배제. 이중 게재·영리 기관 지원 연구·동시 심사 중 논문은 제외된다."
+    },
+    {
+     "id": "JR-KJAPR-06",
+     "text": "표절·중복게재 등 연구부정 시 게재 취소와 일정 기간 투고 제한 조치가 가능하다."
+    }
+   ]
+  },
+  {
+   "id": "JR-ADVERTISING_RESEARCH",
+   "journal_id": "advertising-research",
+   "name": "광고연구",
+   "source_url": "https://kadpr.or.kr/homepage/custom/ad_research",
+   "accessed": "2026-10-22",
+   "verification": "fetched",
+   "applies_to": [
+    "all"
+   ],
+   "text": "투고·심사 규정 요약(한국광고홍보학회 광고연구 페이지 기준).",
+   "items": [
+    {
+     "id": "JR-ADVERTISING_RESEARCH-01",
+     "text": "A4 25쪽 이내(약 150매), HWP 파일을 JAMS로 제출한다."
+    },
+    {
+     "id": "JR-ADVERTISING_RESEARCH-02",
+     "text": "국문 초록 약 150단어(600자), 핵심어 3~5개, 영문 초록은 참고문헌·부록 뒤 별도 쪽에 둔다."
+    },
+    {
+     "id": "JR-ADVERTISING_RESEARCH-03",
+     "text": "이중 맹검, 심사위원 3인, 심사 결과는 게재·수정 후 게재·대폭 수정 후 재심·게재 불가이다."
+    },
+    {
+     "id": "JR-ADVERTISING_RESEARCH-04",
+     "text": "대폭 수정은 12개월 안에 제출해야 하며 재심은 다른 심사자가 맡는다."
+    },
+    {
+     "id": "JR-ADVERTISING_RESEARCH-05",
+     "text": "APA 양식을 따르며 각주는 보충 설명용으로만 쓴다."
+    }
+   ]
+  },
+  {
+   "id": "JR-KJBTR",
+   "journal_id": "kjbtr",
+   "name": "방송통신연구",
+   "source_url": "https://kabs.or.kr/homepage/custom/journal",
+   "accessed": "2026-10-22",
+   "verification": "fetched",
+   "applies_to": [
+    "all"
+   ],
+   "text": "한국방송학회 논문 작성·윤리 규정 요약(규정 페이지 기준). 한국방송학보와 같은 학회 규정.",
+   "items": [
+    {
+     "id": "JR-KJBTR-01",
+     "text": "참고문헌은 APA 6판 기반 2014 지침을 따르며, 국내 문헌, 동양 문헌, 서양 문헌 순으로 가나다·알파벳순 정렬한다."
+    },
+    {
+     "id": "JR-KJBTR-02",
+     "text": "국문 초록은 150단어(600자) 내외 한 문단이며 핵심어 3~5개를 초록 아래에 둔다."
+    },
+    {
+     "id": "JR-KJBTR-03",
+     "text": "본문 인용에서 6인 이상 저자는 첫 인용부터 '등/et al.'을 쓴다."
+    },
+    {
+     "id": "JR-KJBTR-04",
+     "text": "약 40단어 미만 직접 인용은 따옴표와 쪽수, 그보다 길면 들여쓴 블록 인용을 쓴다."
+    },
+    {
+     "id": "JR-KJBTR-05",
+     "text": "저자는 표절·이중 투고를 하지 않고 참여자 동의·개인정보 보호·자료와 방법의 정확한 보고를 해야 한다."
+    },
+    {
+     "id": "JR-KJBTR-06",
+     "text": "각주는 보충 설명용이며 출처 표기에는 쓰지 않는다."
+    }
+   ]
+  },
+  {
+   "id": "JR-COMM-THEORIES",
+   "journal_id": "comm-theories",
+   "name": "커뮤니케이션 이론",
+   "source_url": "https://comm.or.kr/academic/journal/2/3.do",
+   "rules_url": "https://comm.or.kr/academic/journal/2/3.do",
+   "accessed": "2026-11-27",
+   "verification": "fetched",
+   "applies_to": [
+    "all"
+   ],
+   "text": "투고 규정 요약",
+   "items": [
+    {
+     "id": "JR-COMM-THEORIES-01",
+     "text": "KCI 문헌 유사도 검사 결과와 연구윤리 준수 서약서를 함께 제출한다."
+    }
+   ]
+  },
+  {
+   "id": "JR-COMMUNICATION-SCIENCE",
+   "journal_id": "communication-science",
+   "name": "언론과학연구",
+   "source_url": "https://krcra.jams.or.kr/co/com/EgovMenu.kci?s_url=/sj/config/soceHomePgConf/guide/sjGuidEssiontialView.kci?guidDivCd=02&s_MenuId=MENU-000000000011000&s_tabId=1",
+   "rules_url": "https://krcra.jams.or.kr/co/com/EgovMenu.kci?s_url=/sj/config/soceHomePgConf/guide/sjGuidEssiontialView.kci?guidDivCd=02&s_MenuId=MENU-000000000011000&s_tabId=1",
+   "accessed": "2026-11-27",
+   "verification": "fetched",
+   "applies_to": [
+    "all"
+   ],
+   "text": "투고 규정 요약",
+   "items": [
+    {
+     "id": "JR-COMMUNICATION-SCIENCE-01",
+     "text": "투고 전에 소속기관 검사 도구나 공개 서비스를 이용하여 원고 유사도를 확인하도록 권한다."
+    }
+   ]
+  },
+  {
+   "id": "JR-SPEECH-MEDIA",
+   "journal_id": "speech-media",
+   "name": "한국소통학보",
+   "source_url": "https://ksmca.or.kr/homepage/custom/rules3",
+   "rules_url": "https://ksmca.or.kr/homepage/custom/rules3",
+   "accessed": "2026-11-27",
+   "verification": "fetched",
+   "applies_to": [
+    "all"
+   ],
+   "text": "투고 규정 요약",
+   "items": [
+    {
+     "id": "JR-SPEECH-MEDIA-01",
+     "text": "본문과 초록뿐 아니라 파일 이름과 문서 속성에서도 저자를 식별할 정보를 지운다."
+    },
+    {
+     "id": "JR-SPEECH-MEDIA-02",
+     "text": "투고일에 실시한 문헌 유사도 검사의 확인서를 원고와 함께 낸다."
+    }
+   ]
+  },
+  {
+   "id": "JR-TELECOM-POLICY",
+   "journal_id": "telecom-policy",
+   "name": "정보통신정책연구",
+   "source_url": "https://itpr.jams.or.kr/co/com/EgovMenu.kci?s_url=/sj/config/soceHomePgConf/guide/sjGuidEssiontialView.kci?guidDivCd=02&s_MenuId=MENU-000000000011000&s_tabId=1",
+   "rules_url": "https://itpr.jams.or.kr/co/com/EgovMenu.kci?s_url=/sj/config/soceHomePgConf/guide/sjGuidEssiontialView.kci?guidDivCd=02&s_MenuId=MENU-000000000011000&s_tabId=1",
+   "accessed": "2026-11-27",
+   "verification": "fetched",
+   "applies_to": [
+    "all"
+   ],
+   "text": "투고 규정 요약",
+   "items": [
+    {
+     "id": "JR-TELECOM-POLICY-01",
+     "text": "국문과 영문 초록을 원고 서두에 덧붙인다."
+    },
+    {
+     "id": "JR-TELECOM-POLICY-02",
+     "text": "KCI 유사도 검사 결과와 저작권 이전 동의서를 원고와 함께 낸다."
+    }
+   ]
+  },
+  {
+   "id": "JR-MEDIA-GENDER-CULTURE",
+   "journal_id": "media-gender-culture",
+   "name": "미디어, 젠더 & 문화",
+   "source_url": "https://kwacs.jams.or.kr/co/com/EgovMenu.kci?s_url=/sj/config/soceHomePgConf/guide/sjGuidEssiontialView.kci?guidDivCd=02&s_MenuId=MENU-000000000011000&s_tabId=1",
+   "rules_url": "https://kwacs.jams.or.kr/co/com/EgovMenu.kci?s_url=/sj/config/soceHomePgConf/guide/sjGuidEssiontialView.kci?guidDivCd=02&s_MenuId=MENU-000000000011000&s_tabId=1",
+   "accessed": "2026-11-27",
+   "verification": "fetched",
+   "applies_to": [
+    "all"
+   ],
+   "text": "투고 규정 요약",
+   "items": [
+    {
+     "id": "JR-MEDIA-GENDER-CULTURE-01",
+     "text": "국문 약 600자와 영문 약 200단어로 초록을 따로 작성해 제출한다."
+    },
+    {
+     "id": "JR-MEDIA-GENDER-CULTURE-02",
+     "text": "유사도 검사 결과서와 연구윤리 준수 서약서를 원고에 첨부한다."
+    }
+   ]
+  },
+  {
+   "id": "JR-PRACTICAL-AD-PR",
+   "journal_id": "practical-ad-pr",
+   "name": "광고PR실학연구",
+   "source_url": "https://adpr.jams.or.kr/co/com/EgovMenu.kci?s_url=/sj/config/soceHomePgConf/guide/sjGuidEssiontialView.kci?guidDivCd=02&s_MenuId=MENU-000000000011000&s_tabId=1",
+   "rules_url": "https://adpr.jams.or.kr/co/com/EgovMenu.kci?s_url=/sj/config/soceHomePgConf/guide/sjGuidEssiontialView.kci?guidDivCd=02&s_MenuId=MENU-000000000011000&s_tabId=1",
+   "accessed": "2026-11-27",
+   "verification": "fetched",
+   "applies_to": [
+    "all"
+   ],
+   "text": "투고 규정 요약",
+   "items": [
+    {
+     "id": "JR-PRACTICAL-AD-PR-01",
+     "text": "논문작성 규정에 별도 설명이 없는 사항은 APA 제7판의 지침을 따른다."
+    }
+   ]
+  },
+  {
+   "id": "JR-CULTURE-CONTENTS",
+   "journal_id": "culture-contents",
+   "name": "문화콘텐츠연구",
+   "source_url": "https://www.journalricc.org/journal-information/instructions-for-authors/",
+   "rules_url": "https://www.journalricc.org/journal-information/instructions-for-authors/",
+   "accessed": "2026-11-27",
+   "verification": "fetched",
+   "applies_to": [
+    "all"
+   ],
+   "text": "투고 규정 요약",
+   "items": [
+    {
+     "id": "JR-CULTURE-CONTENTS-01",
+     "text": "한국어와 영어 초록 각각에 주제어를 다섯 개 이상 단다."
+    },
+    {
+     "id": "JR-CULTURE-CONTENTS-02",
+     "text": "원고와 함께 저작권 이전 동의서와 유사도 검사 결과를 제출한다."
+    }
+   ]
+  },
+  {
+   "id": "JR-GLOBAL-CULTURAL-CONTENTS",
+   "journal_id": "global-cultural-contents",
+   "name": "글로벌문화콘텐츠",
+   "source_url": "https://www.aagcc.or.kr/subList/32000000658",
+   "rules_url": "https://www.aagcc.or.kr/subList/32000000658",
+   "accessed": "2026-11-27",
+   "verification": "fetched",
+   "applies_to": [
+    "all"
+   ],
+   "text": "투고 규정 요약",
+   "items": [
+    {
+     "id": "JR-GLOBAL-CULTURAL-CONTENTS-01",
+     "text": "원고에서 저자를 알아볼 수 있는 정보를 지우고 저자 정보는 별도 파일로 제출한다."
+    },
+    {
+     "id": "JR-GLOBAL-CULTURAL-CONTENTS-02",
+     "text": "KCI 문헌 유사도 검사 확인서를 첨부한다."
+    }
+   ]
+  },
+  {
+   "id": "JR-MEDIA-ECONOMICS",
+   "journal_id": "media-economics",
+   "name": "미디어 경제와 문화",
+   "source_url": "https://programs.sbs.co.kr/special/jomec/basicinfo/66897",
+   "rules_url": "https://programs.sbs.co.kr/special/jomec/basicinfo/66897",
+   "accessed": "2026-11-27",
+   "verification": "fetched",
+   "applies_to": [
+    "all"
+   ],
+   "text": "투고 규정 요약",
+   "items": [
+    {
+     "id": "JR-MEDIA-ECONOMICS-01",
+     "text": "학술지 작성 양식에 맞춘 전자 원고를 접수 이메일로 보낸다. 한글 파일을 권장한다."
+    }
+   ]
+  },
+  {
+   "id": "JR-INFORMATION-SOCIETY-MEDIA",
+   "journal_id": "information-society-media",
+   "name": "정보사회와 미디어",
+   "source_url": "https://infoso.org/homepage/custom/rules2",
+   "rules_url": "https://infoso.org/homepage/custom/rules2",
+   "accessed": "2026-11-27",
+   "verification": "fetched",
+   "applies_to": [
+    "all"
+   ],
+   "text": "투고 규정 요약",
+   "items": [
+    {
+     "id": "JR-INFORMATION-SOCIETY-MEDIA-01",
+     "text": "원고에 생성형 AI를 활용했다면 도구 이름과 사용 목적 및 내역을 공개한다. 단순한 문법 교정은 예외다."
+    }
+   ]
+  },
+  {
+   "id": "JR-KOREA-CONTENTS",
+   "journal_id": "korea-contents",
+   "name": "한국콘텐츠학회 논문지",
+   "source_url": "https://kocona.or.kr/pages/journal-rule",
+   "rules_url": "https://kocona.or.kr/pages/journal-rule",
+   "accessed": "2026-11-27",
+   "verification": "fetched",
+   "applies_to": [
+    "all"
+   ],
+   "text": "투고 규정 요약",
+   "items": [
+    {
+     "id": "JR-KOREA-CONTENTS-01",
+     "text": "국문과 영문으로 제목을 작성하며 두 제목의 의미는 서로 일치해야 한다."
+    }
+   ]
+  },
+  {
+   "id": "JR-DIGITAL-CONTENTS",
+   "journal_id": "digital-contents",
+   "name": "디지털콘텐츠학회논문지",
+   "source_url": "https://dcs.or.kr/homepage/custom/rule",
+   "rules_url": "https://dcs.or.kr/homepage/custom/rule",
+   "accessed": "2026-11-27",
+   "verification": "fetched",
+   "applies_to": [
+    "all"
+   ],
+   "text": "투고 규정 요약",
+   "items": [
+    {
+     "id": "JR-DIGITAL-CONTENTS-01",
+     "text": "다른 학술지에서 심사 중이거나 게재가 결정된 원고는 투고할 수 없다."
+    }
+   ]
+  },
+  {
+   "id": "JR-ANIMATION-STUDIES",
+   "journal_id": "animation-studies",
+   "name": "애니메이션연구",
+   "source_url": "https://koreananimation.org/homepage/custom/paperPolicy",
+   "rules_url": "https://koreananimation.org/homepage/custom/paperPolicy",
+   "accessed": "2026-11-27",
+   "verification": "fetched",
+   "applies_to": [
+    "all"
+   ],
+   "text": "투고 규정 요약",
+   "items": [
+    {
+     "id": "JR-ANIMATION-STUDIES-01",
+     "text": "제목, 국문 요약, 본문, 영문 초록을 하나의 파일로 제출하고 심사용 파일에서 저자 정보를 지운다."
+    }
+   ]
+  }
+ ]
+}

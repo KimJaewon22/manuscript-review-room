@@ -1,0 +1,4807 @@
+{
+ "schema_version": 1,
+ "kind": "review_exemplars",
+ "license_note": "비평 문구는 공개 심사 보고서를 한국어로 요약·일반화한 것이며 원문 인용이 아님. 출처 보고서는 CC BY 4.0(F1000Research).",
+ "items": [
+  {
+   "id": "RX-001",
+   "design": "mixed",
+   "category": "method",
+   "severity": "major",
+   "critique": "3단계 질적 정련 단계의 표본 크기(18명)를 사전에 정했는지 이론적 포화 등 다른 기준을 썼는지 밝히지 않았다.",
+   "suggested_fix": "표본 크기 결정 기준 명시",
+   "paper_topic": "알코올 감량 앱 개선 혼합방법 연구",
+   "applies_to": [
+    "mixed"
+   ],
+   "source_url": "https://f1000research.com/articles/10-511/v1#referee-response-92034",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-002",
+   "design": "mixed",
+   "category": "theory",
+   "severity": "minor",
+   "critique": "앱 개선 항목을 선택한 기준(접근성, 이론적 중요성, 사용자 요청 빈도)과 예산 때문에 포기한 변경이 결과에 미치는 영향을 논의에 명시해야 한다.",
+   "suggested_fix": "변경 선정 기준과 제외된 변경의 영향을 논의",
+   "paper_topic": "알코올 감량 앱 개선 혼합방법 연구",
+   "applies_to": [
+    "mixed"
+   ],
+   "source_url": "https://f1000research.com/articles/10-511/v1#referee-response-92034",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-003",
+   "design": "mixed",
+   "category": "method",
+   "severity": "minor",
+   "critique": "예비 버전과 개선 버전 사용률(순응) 자료가 있다면 비교해 논의에 포함해야 한다.",
+   "suggested_fix": "버전별 사용률 비교 제시",
+   "paper_topic": "알코올 감량 앱 개선 혼합방법 연구",
+   "applies_to": [
+    "mixed"
+   ],
+   "source_url": "https://f1000research.com/articles/10-511/v1#referee-response-92034",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-004",
+   "design": "mixed",
+   "category": "reporting",
+   "severity": "minor",
+   "critique": "요인 무작위 시험의 추가 자료 수집 후 결과가 보고되는지 불분명하고, 결과를 다른 연구와 견주는 전형적 토론 절이 없다.",
+   "suggested_fix": "추가 자료 후 결과와 선행연구 비교 토론 보강",
+   "paper_topic": "알코올 감량 앱 개선 혼합방법 연구",
+   "applies_to": [
+    "mixed"
+   ],
+   "source_url": "https://f1000research.com/articles/10-511/v1#referee-response-88560",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-005",
+   "design": "experiment",
+   "category": "method",
+   "severity": "major",
+   "critique": "중재를 배정하고 단순 무작위 배정(제비뽑기)을 했는데 '횡단 연구'라고 부르고 RCT 흐름도도 보여줘 설계 명칭이 혼란스럽다. 설계 유형과 배정 방식을 일치시켜야 한다.",
+   "suggested_fix": "설계 명칭을 실험 설계에 맞게 정정",
+   "paper_topic": "모바일 건강교육 메시지 대 대면 상담 비교",
+   "applies_to": [
+    "experiment"
+   ],
+   "source_url": "https://f1000research.com/articles/10-635/v1#referee-response-150532",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-006",
+   "design": "experiment",
+   "category": "stats",
+   "severity": "major",
+   "critique": "표본 크기 산정에 쓴 사전·사후 상관 0.5의 근거가 없고 산식이 연구 질문과 어떻게 연결되는지 불명확하다.",
+   "suggested_fix": "산정 가정의 출처와 연구 질문과의 연결 제시",
+   "paper_topic": "모바일 건강교육 메시지 대 대면 상담 비교",
+   "applies_to": [
+    "experiment"
+   ],
+   "source_url": "https://f1000research.com/articles/10-635/v1#referee-response-150532",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-007",
+   "design": "experiment",
+   "category": "method",
+   "severity": "major",
+   "critique": "포함 기준이 불명확하고 페이스북을 자주 쓰는 집단이 이미 체중 감량 정보에 더 노출되는 선택 편향 가능성이 논의되지 않았다. 중재 내용과 설문의 타당도 정보도 없다.",
+   "suggested_fix": "선정 기준, 노출 편향 한계, 도구 타당도 제시",
+   "paper_topic": "모바일 건강교육 메시지 대 대면 상담 비교",
+   "applies_to": [
+    "experiment"
+   ],
+   "source_url": "https://f1000research.com/articles/10-635/v1#referee-response-150532",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-008",
+   "design": "experiment",
+   "category": "reporting",
+   "severity": "minor",
+   "critique": "표·그림이 단독으로 이해되지 않고 약어와 제목이 불명확하다. 통계 전문가의 검토가 필요하다.",
+   "suggested_fix": "독립적으로 읽히는 표·그림 구성",
+   "paper_topic": "모바일 건강교육 메시지 대 대면 상담 비교",
+   "applies_to": [
+    "experiment"
+   ],
+   "source_url": "https://f1000research.com/articles/10-635/v1#referee-response-150532",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-009",
+   "design": "experiment",
+   "category": "method",
+   "severity": "minor",
+   "critique": "중재를 직접 시행했는데 실험 연구로 계획하지 않은 이유가 설명되지 않았고 결과는 한 대학 여학생에게만 해당해 외적 타당도가 제한된다.",
+   "suggested_fix": "설계 선택의 이유와 일반화 한계 명시",
+   "paper_topic": "모바일 건강교육 메시지 대 대면 상담 비교",
+   "applies_to": [
+    "experiment"
+   ],
+   "source_url": "https://f1000research.com/articles/10-635/v1#referee-response-90391",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-010",
+   "design": "experiment",
+   "category": "reporting",
+   "severity": "major",
+   "critique": "연구 목적은 설문 완료이지 모시험 유지(retention)가 아닌데 초록과 결론에서 이를 혼용해 결론이 자료로 지지되지 않는다. 사전 등록된 성과 정의와 일치시켜야 한다.",
+   "suggested_fix": "결과 지표 용어를 정의대로 사용하고 결론 정정",
+   "paper_topic": "사전 문자 안내 시점·개인화 요인설계 SWAT",
+   "applies_to": [
+    "experiment"
+   ],
+   "source_url": "https://f1000research.com/articles/10-637/v1#referee-response-90184",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-011",
+   "design": "experiment",
+   "category": "theory",
+   "severity": "minor",
+   "critique": "결과가 연구 모집단(17~41세 여성)에 한정됨을 명시해야 하고, 개인화 문자가 응답을 줄였다는 결과는 해석에 신중해야 한다.",
+   "suggested_fix": "일반화 범위와 예상 밖 결과 해석을 신중히",
+   "paper_topic": "사전 문자 안내 시점·개인화 요인설계 SWAT",
+   "applies_to": [
+    "experiment"
+   ],
+   "source_url": "https://f1000research.com/articles/10-637/v1#referee-response-90364",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-012",
+   "design": "qualitative",
+   "category": "reporting",
+   "severity": "minor",
+   "critique": "아동 대상 예술 기반 참여 연구가 행동 변화와 보건 수칙 준수에 미친 구체적 영향과 장기 결과에 대한 근거가 부족하다.",
+   "suggested_fix": "행동 변화·장기 결과에 대한 자료를 제시하거나 주장 제한",
+   "paper_topic": "아동 예술 참여 코로나 보건 수칙 연구",
+   "applies_to": [
+    "qualitative"
+   ],
+   "source_url": "https://f1000research.com/articles/11-1051/v1#referee-response-305075",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-013",
+   "design": "qualitative",
+   "category": "method",
+   "severity": "major",
+   "critique": "방법을 실행연구, 사회교육학적 방법, 예술 기반 연구로 섞어 설명한다. 실제 적용한 틀을 하나로 정하고 해당 방법론의 근거를 대야 한다.",
+   "suggested_fix": "연구 방법론을 정확히 명명하고 관련 틀과 연구 인용",
+   "paper_topic": "아동 예술 참여 코로나 보건 수칙 연구",
+   "applies_to": [
+    "qualitative"
+   ],
+   "source_url": "https://f1000research.com/articles/11-1051/v1#referee-response-253986",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-014",
+   "design": "qualitative",
+   "category": "theory",
+   "severity": "minor",
+   "critique": "서론의 목적이 '준수 정도 보여주기'와 '아동의 지식 탐색'으로 서로 달라 연구 목적이 일관되지 않다.",
+   "suggested_fix": "연구 목적을 일관되게 서술",
+   "paper_topic": "아동 예술 참여 코로나 보건 수칙 연구",
+   "applies_to": [
+    "qualitative"
+   ],
+   "source_url": "https://f1000research.com/articles/11-1051/v1#referee-response-253986",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-015",
+   "design": "experiment",
+   "category": "reporting",
+   "severity": "major",
+   "critique": "시험 내 시험(SWAT)과 모시험(host trial), 상위 프로그램(TRECA)의 용어를 섞어 쓰고 초록의 설문·유지율이 어느 시험을 가리키는지 불분명하다.",
+   "suggested_fix": "대상 시험·프로그램 용어를 일관되게 정의",
+   "paper_topic": "아동 임상시험 멀티미디어 정보 효과 SWAT",
+   "applies_to": [
+    "experiment"
+   ],
+   "source_url": "https://f1000research.com/articles/11-340/v1#referee-response-309639",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-016",
+   "design": "experiment",
+   "category": "method",
+   "severity": "minor",
+   "critique": "참가자가 설문을 언제 어떻게 안내받았고 응답률이 낮은 이유가 무엇인지, 자료 제공과 동의 사이의 시간 간격이 효과에 영향을 줬는지 설명이 부족하다. 중재물에 접근하는 링크도 작동하지 않는다.",
+   "suggested_fix": "응답률·시간 간격 영향 논의, 중재 자료 공개",
+   "paper_topic": "아동 임상시험 멀티미디어 정보 효과 SWAT",
+   "applies_to": [
+    "experiment"
+   ],
+   "source_url": "https://f1000research.com/articles/11-340/v1#referee-response-309639",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-017",
+   "design": "experiment",
+   "category": "reporting",
+   "severity": "major",
+   "critique": "연구 대상(부모인지 미성년자인지), 측정 변수와 평가한 동의 자료가 불명확하고 표에 중앙값만 제시해 표본 구성을 알 수 없다.",
+   "suggested_fix": "대상과 측정을 명확히 하고 표에 분포 정보 포함",
+   "paper_topic": "아동 임상시험 멀티미디어 정보 효과 SWAT",
+   "applies_to": [
+    "experiment"
+   ],
+   "source_url": "https://f1000research.com/articles/11-340/v1#referee-response-180444",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-018",
+   "design": "experiment",
+   "category": "reporting",
+   "severity": "minor",
+   "critique": "서술적 몰입, 서사 참여, 정서적 몰입이 본문과 표에서 혼용되어 측정 개념이 불분명하다. 결론이 결과와 어떻게 연결되는지 찾기 어렵다.",
+   "suggested_fix": "측정 개념 용어를 통일하고 결론과 결과를 연결",
+   "paper_topic": "비디오게임 기반 정신건강 중재 파일럿 RCT",
+   "applies_to": [
+    "experiment"
+   ],
+   "source_url": "https://f1000research.com/articles/11-574/v1#referee-response-251519",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-019",
+   "design": "experiment",
+   "category": "stats",
+   "severity": "major",
+   "critique": "t검정과 ANCOVA(공변량으로 집단과 정서적 몰입 사용)를 병용한 분석 선택의 근거가 불명확하다.",
+   "suggested_fix": "분석 모델 선택의 근거와 공변량 정당화",
+   "paper_topic": "비디오게임 기반 정신건강 중재 파일럿 RCT",
+   "applies_to": [
+    "experiment"
+   ],
+   "source_url": "https://f1000research.com/articles/11-574/v1#referee-response-251519",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-020",
+   "design": "experiment",
+   "category": "method",
+   "severity": "major",
+   "critique": "파일럿 시험이라면서 타당성보다 효과를 주로 보고하고 사전 검정력 계산, 목표 표본 67명의 근거가 없다. 파일럿의 목적과 성과 지표를 정의해야 한다.",
+   "suggested_fix": "파일럿 연구의 목적·표본 산정 근거 명시",
+   "paper_topic": "비디오게임 기반 정신건강 중재 파일럿 RCT",
+   "applies_to": [
+    "experiment"
+   ],
+   "source_url": "https://f1000research.com/articles/11-574/v1#referee-response-140523",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-021",
+   "design": "experiment",
+   "category": "reporting",
+   "severity": "major",
+   "critique": "제목은 청소년인데 참가자는 모두 20세 이상이며 평균 35세다. 무작위 배정 인원(61명)과 완료자(40명)를 구분하지 않았고 무작위화 절차도 불명확하다.",
+   "suggested_fix": "대상 연령과 흐름 인원을 정확히 보고",
+   "paper_topic": "비디오게임 기반 정신건강 중재 파일럿 RCT",
+   "applies_to": [
+    "experiment"
+   ],
+   "source_url": "https://f1000research.com/articles/11-574/v1#referee-response-140523",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-022",
+   "design": "experiment",
+   "category": "method",
+   "severity": "major",
+   "critique": "페이스북으로 제공한 에듀테인먼트 중재에서 참여자가 모든 구성물에 노출됐는지, 중재를 완료하지 않은 비율이 얼마인지 확인하는 방법이 없다. 순응도 정보가 필요하다.",
+   "suggested_fix": "노출·순응 확인 방법과 미완료 비율 보고",
+   "paper_topic": "페이스북 성건강 교육 중재 실험",
+   "applies_to": [
+    "experiment"
+   ],
+   "source_url": "https://f1000research.com/articles/11-929/v1#referee-response-256747",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-023",
+   "design": "experiment",
+   "category": "method",
+   "severity": "major",
+   "critique": "같은 주제의 정보를 페이스북 밖에서도 얻을 수 있어 효과를 중재 덕분이라고 단정하기 어렵다. 외부 노출을 어떻게 통제했는지 설명해야 한다.",
+   "suggested_fix": "외부 노출 통제 방안과 한계 논의",
+   "paper_topic": "페이스북 성건강 교육 중재 실험",
+   "applies_to": [
+    "experiment"
+   ],
+   "source_url": "https://f1000research.com/articles/11-929/v1#referee-response-147524",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-024",
+   "design": "experiment",
+   "category": "method",
+   "severity": "minor",
+   "critique": "임신 예방 성과를 보면서 동성애자 참가자를 포함한 이유가 모호해 성과 정의와 대상 선정이 일치하지 않는다.",
+   "suggested_fix": "성과 변수에 맞는 표본 선정 기준 제시",
+   "paper_topic": "페이스북 성건강 교육 중재 실험",
+   "applies_to": [
+    "experiment"
+   ],
+   "source_url": "https://f1000research.com/articles/11-929/v1#referee-response-147524",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-025",
+   "design": "experiment",
+   "category": "theory",
+   "severity": "major",
+   "critique": "20주 시점에 집단 간 행동 점수 차이가 없었던 이유와 대조군 점수 증가, 중재군 감소의 원인을 논의해야 하고 소표본을 한계에 추가해야 한다.",
+   "suggested_fix": "영결과·역방향 변화의 해석과 한계 논의",
+   "paper_topic": "페이스북 성건강 교육 중재 실험",
+   "applies_to": [
+    "experiment"
+   ],
+   "source_url": "https://f1000research.com/articles/11-929/v1#referee-response-256747",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-026",
+   "design": "protocol",
+   "category": "method",
+   "severity": "major",
+   "critique": "모든 언어를 포함하고 대형언어모델로 연구를 해석하겠다면서 검색 데이터베이스, 선별, 검색어에서 이를 어떻게 반영할지와 번역 도구 사용을 사전 등록할지가 불분명하다. 팀이 모르는 문화·언어권 결론의 위험을 논의해야 한다.",
+   "suggested_fix": "언어 처리·번역 도구 사용 방식과 한계를 프로토콜에 명시",
+   "paper_topic": "청소년 디지털 웰빙 체계적 문헌고찰 프로토콜",
+   "applies_to": [
+    "protocol"
+   ],
+   "source_url": "https://f1000research.com/articles/13-774/v1#referee-response-304359",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-027",
+   "design": "protocol",
+   "category": "reporting",
+   "severity": "minor",
+   "critique": "연구 질문이 프로토콜 끝부분에 나와 앞의 포함·제외 기준이 왜 그렇게 정해졌는지 이해하기 어렵다. 연구 질문을 방법 앞에 두어야 한다.",
+   "suggested_fix": "연구 질문을 방법 앞에 배치",
+   "paper_topic": "청소년 디지털 웰빙 체계적 문헌고찰 프로토콜",
+   "applies_to": [
+    "protocol"
+   ],
+   "source_url": "https://f1000research.com/articles/13-774/v1#referee-response-304359",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-028",
+   "design": "experiment",
+   "category": "stats",
+   "severity": "major",
+   "critique": "무작위 시험에서 추적 소실 처리를 의도 치료(ITT)로 했는지 계획서 순응(PP)로 했는지 정당화가 없고, 산정한 표본이 작아 결과의 결정성이 제한된다.",
+   "suggested_fix": "분석 집단(ITT/PP) 선택의 근거와 소표본 한계를 명시",
+   "paper_topic": "메신저 앱·동기면담 임산부 구강건강 RCT",
+   "applies_to": [
+    "experiment"
+   ],
+   "source_url": "https://f1000research.com/articles/13-871/v1#referee-response-319433",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-029",
+   "design": "experiment",
+   "category": "method",
+   "severity": "minor",
+   "critique": "의료 접근성과 거주지(도시/농촌) 자료가 있으면 효과 해석에 도움이 된다. 방법의 서론과 포함 기준 서술에 중복이 있다.",
+   "suggested_fix": "맥락 변수를 보고하고 중복 서술 정리",
+   "paper_topic": "메신저 앱·동기면담 임산부 구강건강 RCT",
+   "applies_to": [
+    "experiment"
+   ],
+   "source_url": "https://f1000research.com/articles/13-871/v1#referee-response-319433",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-030",
+   "design": "qualitative",
+   "category": "method",
+   "severity": "major",
+   "critique": "목적표집으로 40명을 모집했다는데 공개 모집인지 특정 공동체인지 등 모집 방법이 설명되지 않았다.",
+   "suggested_fix": "참가자 모집 경로와 표집 절차 상세 기술",
+   "paper_topic": "운동 영상 선호 질적 연구",
+   "applies_to": [
+    "qualitative"
+   ],
+   "source_url": "https://f1000research.com/articles/13-998/v1#referee-response-343442",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-031",
+   "design": "qualitative",
+   "category": "method",
+   "severity": "major",
+   "critique": "자료 삼각검증 수행 여부와 팀 내 코딩 불일치를 어떻게 해결했는지 설명이 없다.",
+   "suggested_fix": "삼각검증과 코딩 합의 절차 기술",
+   "paper_topic": "운동 영상 선호 질적 연구",
+   "applies_to": [
+    "qualitative"
+   ],
+   "source_url": "https://f1000research.com/articles/13-998/v2#referee-response-374517",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-032",
+   "design": "qualitative",
+   "category": "reporting",
+   "severity": "minor",
+   "critique": "질적 연구 보고 지침(SRQR)에 맞춰 작성하고, 한계가 타당도·일반화에 미치는 영향을 논의해야 한다.",
+   "suggested_fix": "보고 지침 체크리스트 적용과 한계 영향 논의",
+   "paper_topic": "운동 영상 선호 질적 연구",
+   "applies_to": [
+    "qualitative"
+   ],
+   "source_url": "https://f1000research.com/articles/13-998/v3#referee-response-378056",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-033",
+   "design": "qualitative",
+   "category": "theory",
+   "severity": "minor",
+   "critique": "서론의 핵심 주장(인도인 절반 이상 운동 부족)에 구체적 수치와 권고 기준이 없고 연령별 선호에 대한 근거 보강이 필요하다.",
+   "suggested_fix": "수치와 근거 인용 보강",
+   "paper_topic": "운동 영상 선호 질적 연구",
+   "applies_to": [
+    "qualitative"
+   ],
+   "source_url": "https://f1000research.com/articles/13-998/v1#referee-response-343442",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-034",
+   "design": "content_analysis",
+   "category": "method",
+   "severity": "major",
+   "critique": "공개 영상 100건 분석에서 같은 기기를 쓰는 두 사람의 자료를 하나로 합친 이유가 불명확해 개인차 처리가 문제다. 분석 단위를 명확히 해야 한다.",
+   "suggested_fix": "분석 단위와 개인차 처리 정당화",
+   "paper_topic": "영상 기반 사용 행동 관찰 분석",
+   "applies_to": [
+    "content_analysis"
+   ],
+   "source_url": "https://f1000research.com/articles/14-1325/v1#referee-response-440304",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-035",
+   "design": "content_analysis",
+   "category": "stats",
+   "severity": "minor",
+   "critique": "표에서 25번째 백분위 두 값을 비교하는 분석 방법을 쓴 이유와 통계적 근거가 설명되지 않았다.",
+   "suggested_fix": "통계 방법의 선택 근거 제시",
+   "paper_topic": "영상 기반 사용 행동 관찰 분석",
+   "applies_to": [
+    "content_analysis"
+   ],
+   "source_url": "https://f1000research.com/articles/14-1325/v1#referee-response-440304",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-036",
+   "design": "content_analysis",
+   "category": "reporting",
+   "severity": "minor",
+   "critique": "서론이 연구 근거를 충분히 제시하지 않고 결과가 매우 빈약하며 토론에 결과에 들어갈 내용이 섞여 있다. 제목이 시사하는 만큼의 실증 자료가 없다.",
+   "suggested_fix": "서론 배경 보강, 결과와 토론 분리, 제목 조정",
+   "paper_topic": "영상 기반 사용 행동 관찰 분석",
+   "applies_to": [
+    "content_analysis"
+   ],
+   "source_url": "https://f1000research.com/articles/14-1325/v1#referee-response-440304",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-037",
+   "design": "protocol",
+   "category": "reporting",
+   "severity": "major",
+   "critique": "체계적 문헌고찰 프로토콜의 초록이 검색 데이터베이스, 포함·제외 연구 유형, PRISMA 준수 여부를 밝히지 않아 목적과 방법을 파악하기 어렵다. 문장 대신 목록을 쓴 서술도 일관성을 해친다.",
+   "suggested_fix": "초록에 데이터베이스·포함 기준·보고 지침 명시",
+   "paper_topic": "HPV 백신 부모 중심 중재 문헌고찰 프로토콜",
+   "applies_to": [
+    "protocol"
+   ],
+   "source_url": "https://f1000research.com/articles/14-56/v1#referee-response-393982",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-038",
+   "design": "protocol",
+   "category": "theory",
+   "severity": "major",
+   "critique": "이 고찰이 지금 왜 필요한지에 대한 문헌 현황과 근거를 서론에서 충분히 제시하지 않았다.",
+   "suggested_fix": "연구 필요성에 대한 근거 보강",
+   "paper_topic": "HPV 백신 부모 중심 중재 문헌고찰 프로토콜",
+   "applies_to": [
+    "protocol"
+   ],
+   "source_url": "https://f1000research.com/articles/14-56/v1#referee-response-393982",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-039",
+   "design": "protocol",
+   "category": "method",
+   "severity": "major",
+   "critique": "여성 참가자만 포함하는 기준의 근거가 없어 남성 아동·청소년을 배제한다. 공개 등록소(PROSPERO 등)에 프로토콜을 등록한 정보도 없다.",
+   "suggested_fix": "포함 기준을 정당화하고 프로토콜 사전 등록 정보 제시",
+   "paper_topic": "HPV 백신 부모 중심 중재 문헌고찰 프로토콜",
+   "applies_to": [
+    "protocol"
+   ],
+   "source_url": "https://f1000research.com/articles/14-56/v1#referee-response-393982",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-040",
+   "design": "experiment",
+   "category": "method",
+   "severity": "major",
+   "critique": "인과 주장을 하면서 표본 정보가 없고 방법이 모호하며 나이, 성별, 학년, 페이스북 사용 기간, 정신건강 이력 같은 공변량을 분석에 넣지 않았다.",
+   "suggested_fix": "표본 기술과 공변량 통제를 포함한 분석 설계",
+   "paper_topic": "페이스북 사용과 정신 건강 교차설계 실험",
+   "applies_to": [
+    "experiment"
+   ],
+   "source_url": "https://f1000research.com/articles/5-1311/v1#referee-response-17497",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-041",
+   "design": "experiment",
+   "category": "theory",
+   "severity": "minor",
+   "critique": "선행연구 요약이 거의 없어 이 연구의 위치가 보이지 않는다.",
+   "suggested_fix": "관련 문헌의 현황 요약 추가",
+   "paper_topic": "페이스북 사용과 정신 건강 교차설계 실험",
+   "applies_to": [
+    "experiment"
+   ],
+   "source_url": "https://f1000research.com/articles/5-1311/v1#referee-response-14288",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-042",
+   "design": "experiment",
+   "category": "theory",
+   "severity": "major",
+   "critique": "연구가 검증하려는 효과('유전 보간 효과')가 왜 중요한지, 누가 어떤 근거로 제안했고 얼마나 강하고 흔한지 인용 없이 자기 선행연구에만 의존해 설명해 효과의 존재 근거가 불분명하다.",
+   "suggested_fix": "효과의 정의·강도·선행 근거를 독립 문헌으로 제시",
+   "paper_topic": "유전 정보 뉴스 노출 실험",
+   "applies_to": [
+    "experiment"
+   ],
+   "source_url": "https://f1000research.com/articles/5-2744/v1#referee-response-17905",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-043",
+   "design": "experiment",
+   "category": "theory",
+   "severity": "minor",
+   "critique": "관련 연구 흐름(유전 뉴스 해석 연구자들)을 다루지 않아 이 연구의 기여가 드러나지 않는다. 가설에 쓰인 닻내림-조정 휴리스틱도 충분히 설명되지 않았다.",
+   "suggested_fix": "핵심 선행연구와 연결해 기여를 명시하고 이론 개념 설명",
+   "paper_topic": "유전 정보 뉴스 노출 실험",
+   "applies_to": [
+    "experiment"
+   ],
+   "source_url": "https://f1000research.com/articles/5-2744/v1#referee-response-17905",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-044",
+   "design": "experiment",
+   "category": "stats",
+   "severity": "major",
+   "critique": "확증적 가설과 탐색적 가설을 구분하지 않고 검정력 분석 없이 영결과를 '의미 있다'고 해석했다. 사전/사후 검정력으로 시험이 충분히 검출력이 있었음을 보여야 영결과가 유용하다.",
+   "suggested_fix": "가설을 확증/탐색으로 구분하고 검정력 분석 보고",
+   "paper_topic": "유전 정보 뉴스 노출 실험",
+   "applies_to": [
+    "experiment"
+   ],
+   "source_url": "https://f1000research.com/articles/5-2744/v1#referee-response-18117",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-045",
+   "design": "experiment",
+   "category": "stats",
+   "severity": "major",
+   "critique": "무응답 패턴(일렬 응답)이 영효과의 6~10%만 설명하므로 영결과의 다른 설명이 필요하다. 영결과는 후속 연구가 피할 경로와 이유를 알려줘야 한다.",
+   "suggested_fix": "영결과의 대안 설명과 이론적 시사점 제시",
+   "paper_topic": "유전 정보 뉴스 노출 실험",
+   "applies_to": [
+    "experiment"
+   ],
+   "source_url": "https://f1000research.com/articles/5-2744/v1#referee-response-18117",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-046",
+   "design": "experiment",
+   "category": "stats",
+   "severity": "major",
+   "critique": "유의한 효과가 d=0.16인데 검출 가능한 최소 효과가 d=0.2라면 영결과는 2종 오류일 수 있고 유의 결과는 1종 오류일 수 있다. 계획·사후 검정력을 보고하고 대비별로 해석해야 한다.",
+   "suggested_fix": "대비별 달성 검정력 보고와 오류 가능성 논의",
+   "paper_topic": "유전 정보 뉴스 노출 실험",
+   "applies_to": [
+    "experiment"
+   ],
+   "source_url": "https://f1000research.com/articles/5-2744/v2#referee-response-30359",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-047",
+   "design": "experiment",
+   "category": "theory",
+   "severity": "major",
+   "critique": "이론 논문과 실증 논문이 한 편에 합쳐져 영결과가 제시한 이론 틀을 지지하지 못한다. 틀을 실험을 정당화하는 핵심 논지(경계 조건)로 줄여야 한다.",
+   "suggested_fix": "이론 틀을 실험에 필요한 핵심 논지로 압축",
+   "paper_topic": "유전 정보 뉴스 노출 실험",
+   "applies_to": [
+    "experiment"
+   ],
+   "source_url": "https://f1000research.com/articles/5-2744/v2#referee-response-30359",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-048",
+   "design": "experiment",
+   "category": "theory",
+   "severity": "major",
+   "critique": "문헌 검토가 길지만 미디어가 과학 태도에 미치는 일반 문헌(프레이밍 등)을 누락했고, 연구 결과가 제안한 틀을 반증하는데 틀 전개에 분량을 쓴 목적이 불분명하다.",
+   "suggested_fix": "일반 미디어 효과 문헌 보강, 틀의 가치를 정당화",
+   "paper_topic": "유전 정보 뉴스 노출 실험",
+   "applies_to": [
+    "experiment"
+   ],
+   "source_url": "https://f1000research.com/articles/5-2744/v2#referee-response-31022",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-049",
+   "design": "experiment",
+   "category": "writing",
+   "severity": "minor",
+   "critique": "서론이 길고 문헌이 가설에 불리한데도 가설을 타당한 것으로 제시해 논리 구조가 어색하다. 새 실험이 선행 대비 개선한 점(검정력, 영역)을 초록·서두에서 밝혀야 한다.",
+   "suggested_fix": "서론 구조 재편, 선행 대비 개선점 선제 제시",
+   "paper_topic": "유전 정보 뉴스 노출 실험",
+   "applies_to": [
+    "experiment"
+   ],
+   "source_url": "https://f1000research.com/articles/5-2744/v2#referee-response-17903",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-050",
+   "design": "experiment",
+   "category": "reporting",
+   "severity": "minor",
+   "critique": "사전 안내문 효과를 시험하는데 소식지가 설문이 곧 온다는 안내와 응답 독려를 얼마나 포함했는지 불분명하다. 소식지 내용을 보충자료로 공개해야 한다.",
+   "suggested_fix": "개입물 내용을 공개하고 사전 안내 여부 명시",
+   "paper_topic": "우편 설문 응답률 증가 SWAT",
+   "applies_to": [
+    "experiment"
+   ],
+   "source_url": "https://f1000research.com/articles/7-1083/v1#referee-response-40423",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-051",
+   "design": "experiment",
+   "category": "stats",
+   "severity": "minor",
+   "critique": "집단 간 성별 비율 차이가 우연으로 설명되는지 무작위화 과정에서 확인해야 하고, 오즈비만이 아니라 절대 차이도 제시하며 메타분석 근거는 GRADE로 평가하면 좋다.",
+   "suggested_fix": "기저 불균형 점검, 절대 차이 보고, 근거 확실성 평가",
+   "paper_topic": "우편 설문 응답률 증가 SWAT",
+   "applies_to": [
+    "experiment"
+   ],
+   "source_url": "https://f1000research.com/articles/7-1083/v1#referee-response-36069",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-052",
+   "design": "experiment",
+   "category": "theory",
+   "severity": "major",
+   "critique": "이론과 선행연구가 강하게 지지한 앱 구성요소가 확장 자료에서도 효과를 보이지 않았는데, 왜 그런지에 대한 설명이나 논의가 없다. 영결과는 가능한 원인을 제시해야 후속 연구에 쓸모가 있다.",
+   "suggested_fix": "영결과의 가능한 이유를 논의에 포함",
+   "paper_topic": "알코올 감량 앱 구성요소 요인 실험(베이즈)",
+   "applies_to": [
+    "experiment"
+   ],
+   "source_url": "https://f1000research.com/articles/8-114/v1#referee-response-44925",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-053",
+   "design": "experiment",
+   "category": "stats",
+   "severity": "major",
+   "critique": "베이즈 분석이 기존 발표에 비해 어떤 가치를 더했는지 명확히 서술해야 한다. 베이즈 인수가 있는 주장에는 값을 제시하고, '계획 외 비교' 같은 표현의 정의를 명확히 해야 한다.",
+   "suggested_fix": "베이즈 분석의 기여와 인수 값을 명시",
+   "paper_topic": "알코올 감량 앱 구성요소 요인 실험(베이즈)",
+   "applies_to": [
+    "experiment"
+   ],
+   "source_url": "https://f1000research.com/articles/8-114/v1#referee-response-43750",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-054",
+   "design": "experiment",
+   "category": "method",
+   "severity": "minor",
+   "critique": "참가자가 '음주를 줄이는 데 관심'이 있다는 점을 어떻게 측정·확인했는지 불분명하다.",
+   "suggested_fix": "참가자 선정 기준과 측정 방법 기술",
+   "paper_topic": "알코올 감량 앱 구성요소 요인 실험(베이즈)",
+   "applies_to": [
+    "experiment"
+   ],
+   "source_url": "https://f1000research.com/articles/8-114/v1#referee-response-43750",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-055",
+   "design": "experiment",
+   "category": "method",
+   "severity": "major",
+   "critique": "문자 알림 효과를 보는 시험에서 모시험이 설문 회수율 향상 노력을 이미 많이 했다면 결과가 교란된다(회수율 약 89%로 매우 높음). 모시험의 회수 전략과 SWAT 비참여자 회수율을 보고해야 한다.",
+   "suggested_fix": "모시험의 회수 전략과 비교집단 회수율 보고",
+   "paper_topic": "맞춤형 문자 알림 설문 회수 SWAT",
+   "applies_to": [
+    "experiment"
+   ],
+   "source_url": "https://f1000research.com/articles/9-591/v1#referee-response-64613",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-056",
+   "design": "experiment",
+   "category": "reporting",
+   "severity": "minor",
+   "critique": "개입(문자)의 목적이 알림인지 촉구인지, 무작위 배정표 생성 방식, 모시험의 국가·기간·선정 기준이 명시되지 않았다. 신뢰구간이 작은 음수에서 양수까지 걸치는 점을 해석해야 한다.",
+   "suggested_fix": "개입 목적, 무작위화 방법, 모시험 배경을 기술하고 CI 해석",
+   "paper_topic": "맞춤형 문자 알림 설문 회수 SWAT",
+   "applies_to": [
+    "experiment"
+   ],
+   "source_url": "https://f1000research.com/articles/9-591/v2#referee-response-128647",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-057",
+   "design": "experiment",
+   "category": "theory",
+   "severity": "minor",
+   "critique": "다른 연구의 맞춤형 문자(첫 설문용 vs 미회수 후 알림) 설계와 비교한 해석이 없다.",
+   "suggested_fix": "유사 시험과의 설계 차이를 논의",
+   "paper_topic": "맞춤형 문자 알림 설문 회수 SWAT",
+   "applies_to": [
+    "experiment"
+   ],
+   "source_url": "https://f1000research.com/articles/9-591/v2#referee-response-128647",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-058",
+   "design": "experiment",
+   "category": "theory",
+   "severity": "major",
+   "critique": "이모지를 정서 자극으로 전제하면서 이를 뒷받침하는 문헌을 제시하지 않았고 최근 근거는 이모지가 암묵적으로 정서적으로 처리되지 않을 수 있음을 시사한다. 가정을 문헌으로 정당화해야 한다.",
+   "suggested_fix": "이모지 정서성에 관한 문헌 검토 추가",
+   "paper_topic": "이모지 격자 척도 타당화 실험",
+   "applies_to": [
+    "experiment"
+   ],
+   "source_url": "https://f1000research.com/articles/9-970/v1#referee-response-76598",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-059",
+   "design": "experiment",
+   "category": "method",
+   "severity": "minor",
+   "critique": "척도 응답이 수치로 어떻게 환산되는지(위치→점수)가 명시적이지 않다.",
+   "suggested_fix": "응답 위치를 점수로 변환하는 규칙 명시",
+   "paper_topic": "이모지 격자 척도 타당화 실험",
+   "applies_to": [
+    "experiment"
+   ],
+   "source_url": "https://f1000research.com/articles/9-970/v1#referee-response-76598",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-060",
+   "design": "experiment",
+   "category": "method",
+   "severity": "major",
+   "critique": "정서가 이분(양극)이 아니라 혼합될 수 있는데 격자 척도는 단일 정서 평가에 한정되어 뉴스·오락처럼 실시간 혼합 반응에는 맞지 않을 수 있다. 한계를 논의해야 한다.",
+   "suggested_fix": "혼합 정서 측정의 한계를 논의",
+   "paper_topic": "이모지 격자 척도 타당화 실험",
+   "applies_to": [
+    "experiment"
+   ],
+   "source_url": "https://f1000research.com/articles/9-970/v1#referee-response-69208",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-061",
+   "design": "experiment",
+   "category": "reporting",
+   "severity": "minor",
+   "critique": "자극물이 대부분 중간 수준의 정서가·각성을 띠는데 어떤 자극이 어떤 정서를 유발하도록 선정되었는지 기술이 없다.",
+   "suggested_fix": "자극 목록과 예상 정서 특성을 보충자료에 제시",
+   "paper_topic": "이모지 격자 척도 타당화 실험",
+   "applies_to": [
+    "experiment"
+   ],
+   "source_url": "https://f1000research.com/articles/9-970/v1#referee-response-69208",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-062",
+   "design": "survey",
+   "category": "method",
+   "severity": "minor",
+   "critique": "표집틀의 크기·구성과 표본 선정 방식(단순무작위라면 실제로 어떻게 무작위로 접근했는지)이 서술되지 않았다.",
+   "suggested_fix": "표집틀과 무작위 추출·접촉 절차 기술",
+   "paper_topic": "건강검진 태도 설문",
+   "applies_to": [
+    "survey"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.10508.1#referee-response-18859",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-063",
+   "design": "content_analysis",
+   "category": "method",
+   "severity": "major",
+   "critique": "'SNS 게시물이 전통 의학 자료보다 쉽게 쓰여 있다'는 가설을 세웠으나 비교 대상(전통 의학 자료)이 무엇인지 불분명하고 방법·결과·논의가 가설과 연결되지 않는다. 인쇄물·웹사이트 같은 적절한 비교군이 필요하다.",
+   "suggested_fix": "명확한 비교군을 설정해 가설을 직접 검증",
+   "paper_topic": "트위터 건강 게시물 가독성 분석",
+   "applies_to": [
+    "content_analysis"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.10637.1#referee-response-20791",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-064",
+   "design": "content_analysis",
+   "category": "method",
+   "severity": "major",
+   "critique": "가독성 지표(FKRF) 적용 방법이 불명확해 표의 점수와 연결하기 어렵다. 해시태그 간 비교와 통계검정은 가설과 관련이 약하다.",
+   "suggested_fix": "지표 산출 절차를 상세히 기술하고 가설과 무관한 비교 정리",
+   "paper_topic": "트위터 건강 게시물 가독성 분석",
+   "applies_to": [
+    "content_analysis"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.10637.1#referee-response-20791",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-065",
+   "design": "content_analysis",
+   "category": "theory",
+   "severity": "major",
+   "critique": "표본 결과만으로 'SNS가 환자 건강문해력을 더 높인다'고 결론 내린 것은 지지되지 않는다. 가독성은 이해·행동 변화와 다른 개념이다.",
+   "suggested_fix": "가독성과 건강문해력 효과를 구분해 결론 완화",
+   "paper_topic": "트위터 건강 게시물 가독성 분석",
+   "applies_to": [
+    "content_analysis"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.10637.1#referee-response-20791",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-066",
+   "design": "content_analysis",
+   "category": "theory",
+   "severity": "minor",
+   "critique": "분석 대상이 트위터에 국한되므로 제목의 '소셜미디어' 일반화를 피해야 한다. 쉬운 가독성은 플랫폼보다 글 길이(짧음)의 효과일 수 있다는 점을 논의해야 한다.",
+   "suggested_fix": "플랫폼 한정 표시, 글 길이 교란 논의",
+   "paper_topic": "트위터 건강 게시물 가독성 분석",
+   "applies_to": [
+    "content_analysis"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.10637.1#referee-response-20061",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-067",
+   "design": "review",
+   "category": "theory",
+   "severity": "major",
+   "critique": "서술형 고찰의 목적이 제목과 맞지 않아 독자가 기대한 관점(사회·건강적 관점)과 서론의 내용(정의 위주)이 어긋난다. 상충하는 관점을 부각해 고찰의 필요성을 세워야 한다.",
+   "suggested_fix": "제목·서론·목적을 일치시키고 쟁점을 부각",
+   "paper_topic": "구강성교 사회·건강 서술형 고찰",
+   "applies_to": [
+    "review"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.108675.3#referee-response-140813",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-068",
+   "design": "review",
+   "category": "method",
+   "severity": "major",
+   "critique": "서술형 고찰이라도 문헌 포함·제외 기준(언어, 연도), 찾은 논문 수, 근거의 강점과 한계를 밝히지 않았다.",
+   "suggested_fix": "검색 범위와 기준, 근거 수준을 서술",
+   "paper_topic": "구강성교 사회·건강 서술형 고찰",
+   "applies_to": [
+    "review"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.108675.3#referee-response-140813",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-069",
+   "design": "review",
+   "category": "method",
+   "severity": "major",
+   "critique": "연구 이유와 대상 맥락(국가 또는 전 세계), 검색한 데이터베이스와 기간이 없고 서술이 기술적이며 비판적 사고가 부족하다. 인용되는 연구의 국가를 밝히고 목적과 연결해 해석해야 한다.",
+   "suggested_fix": "근거와 방법을 명시하고 비판적 해석을 추가",
+   "paper_topic": "구강성교 사회·건강 서술형 고찰",
+   "applies_to": [
+    "review"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.108675.3#referee-response-123285",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-070",
+   "design": "review",
+   "category": "method",
+   "severity": "major",
+   "critique": "방법과 추출한 문헌의 서술이 너무 적어 고찰이라 부르기 어렵고 단신에 가깝다. 서술한 목적과 본문 내용도 연결되지 않는다.",
+   "suggested_fix": "고찰로서의 방법론적 요건을 충족하거나 유형을 조정",
+   "paper_topic": "구강성교 사회·건강 서술형 고찰",
+   "applies_to": [
+    "review"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.108675.3#referee-response-138176",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-071",
+   "design": "survey",
+   "category": "ethics",
+   "severity": "major",
+   "critique": "참가자에게 소액이라도 보상을 지급했는데 윤리 심의를 받지 않았다고 서술했다. 보상이 있는 인간 대상 연구는 승인 면제 사유를 명확히 하거나 심의를 받아야 한다.",
+   "suggested_fix": "윤리 심의 여부와 면제 근거를 명시",
+   "paper_topic": "검색엔진 이용자 온라인 설문 데이터셋",
+   "applies_to": [
+    "survey"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.109662.2#referee-response-129422",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-072",
+   "design": "survey",
+   "category": "reporting",
+   "severity": "minor",
+   "critique": "초록에 결과가 없고 표·그림 인용 오류, 흐름도 조건 불완전, 계산식(0.6 산출) 설명 부재 등 보고의 정확성 문제가 있다. 자기 인용 비율도 과다하다.",
+   "suggested_fix": "초록에 결과 요약, 표·그림·산식 점검, 인용의 균형",
+   "paper_topic": "검색엔진 이용자 온라인 설문 데이터셋",
+   "applies_to": [
+    "survey"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.109662.2#referee-response-129422",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-073",
+   "design": "survey",
+   "category": "theory",
+   "severity": "major",
+   "critique": "초록과 본문 틀이 모순된다: 초록은 비용을 조절변수라 하나 측정모형은 매개변수로 다루며, 한계에서는 비용 효과를 검증하지 않았다고 하나 실제로는 분석했다. 모형 역할을 일관되게 서술해야 한다.",
+   "suggested_fix": "변수 역할(조절/매개)을 틀·분석·초록에서 일치시킴",
+   "paper_topic": "대학 브랜드자산·서비스 품질 SEM",
+   "applies_to": [
+    "survey"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.122386.3#referee-response-185234",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-074",
+   "design": "survey",
+   "category": "reporting",
+   "severity": "major",
+   "critique": "초록에 신규성이 없고 연구 유형, 표집 방법, 자료 수집 방법 같은 핵심 방법 정보가 빠졌다. 기존 문헌과 현실 사이의 공백도 제시되지 않았다.",
+   "suggested_fix": "초록에 목적·신규성·방법·표본·핵심 결과 포함",
+   "paper_topic": "대학 브랜드자산·서비스 품질 SEM",
+   "applies_to": [
+    "survey"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.122386.3#referee-response-185234",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-075",
+   "design": "survey",
+   "category": "theory",
+   "severity": "major",
+   "critique": "기존 연구가 많다고 하면서 그것들의 한계를 설명하지 않아 연구 공백과 두 대학(국가) 비교의 의의가 불분명하다. 왜 이 변수들이 중요한지 논리를 세워야 한다.",
+   "suggested_fix": "선행연구의 한계를 명시해 공백과 비교 근거 제시",
+   "paper_topic": "대학 브랜드자산·서비스 품질 SEM",
+   "applies_to": [
+    "survey"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.122386.3#referee-response-176120",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-076",
+   "design": "survey",
+   "category": "stats",
+   "severity": "minor",
+   "critique": "조절변수를 이후 연구에서 다룰 계획이면 현재 논문에서 가설과 분석에서 제외하고 모형을 단순화해야 한다.",
+   "suggested_fix": "범위를 벗어난 변수를 제거하고 재분석",
+   "paper_topic": "대학 브랜드자산·서비스 품질 SEM",
+   "applies_to": [
+    "survey"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.122386.3#referee-response-201234",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-077",
+   "design": "mixed",
+   "category": "theory",
+   "severity": "major",
+   "critique": "연구 초점이 청년의 역할인지 소셜미디어의 역할인지 불분명하고 연구 문제가 너무 많아 구조와 기여가 흐려진다. 대상 플랫폼도 배경에 설명이 없다.",
+   "suggested_fix": "핵심 연구 문제 하나로 초점을 좁히고 플랫폼을 명시",
+   "paper_topic": "인도네시아 청년 정치 참여 디지털 운동",
+   "applies_to": [
+    "mixed"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.122669.3#referee-response-178191",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-078",
+   "design": "mixed",
+   "category": "method",
+   "severity": "minor",
+   "critique": "검색에 쓴 키워드를 설명하지 않았고, '온라인 행동주의는 오프라인을 대체하지 못한다'는 문헌 진술도 근거 설명이 필요하다.",
+   "suggested_fix": "키워드와 핵심 진술의 근거 명시",
+   "paper_topic": "인도네시아 청년 정치 참여 디지털 운동",
+   "applies_to": [
+    "mixed"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.122669.3#referee-response-178191",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-079",
+   "design": "mixed",
+   "category": "theory",
+   "severity": "minor",
+   "critique": "문헌 검토가 한 쪽 반 정도로 짧고 한 가지 논의에 머물러 있어 다른 핵심 쟁점을 추가해야 한다.",
+   "suggested_fix": "문헌 검토 확대와 쟁점 다양화",
+   "paper_topic": "인도네시아 청년 정치 참여 디지털 운동",
+   "applies_to": [
+    "mixed"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.122669.3#referee-response-191178",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-080",
+   "design": "review",
+   "category": "writing",
+   "severity": "minor",
+   "critique": "체계적 문헌고찰이 수사적이고 형용사가 많은 문체를 써 논문 유형에 맞지 않으며, 국가 단위와 대륙 단위 용어가 혼용된다. PRISMA는 '지침을 따르고 흐름도로 보고'하는 것이지 '흐름도로 선별'하는 것이 아니다.",
+   "suggested_fix": "용어 일관성과 PRISMA 용법 교정",
+   "paper_topic": "백신 주저 대학생 체계적 문헌고찰",
+   "applies_to": [
+    "review"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.122815.1#referee-response-189184",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-081",
+   "design": "review",
+   "category": "method",
+   "severity": "major",
+   "critique": "세계적 현상을 다루면서 63편 중 35편만 포함해 국가 포괄성이 충분한지 의문이다. 서론의 전 세계 문헌 검토도 한 단락뿐이다.",
+   "suggested_fix": "포함 편수의 충분성과 지역 편중을 논의, 서론 보강",
+   "paper_topic": "백신 주저 대학생 체계적 문헌고찰",
+   "applies_to": [
+    "review"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.122815.1#referee-response-189170",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-082",
+   "design": "review",
+   "category": "stats",
+   "severity": "minor",
+   "critique": "합산 비율의 95% 신뢰구간 계산 도구를 밝히지 않았다.",
+   "suggested_fix": "통계 도구와 신뢰구간 산출 방식 명시",
+   "paper_topic": "백신 주저 대학생 체계적 문헌고찰",
+   "applies_to": [
+    "review"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.122815.1#referee-response-147408",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-083",
+   "design": "review",
+   "category": "reporting",
+   "severity": "major",
+   "critique": "핵심 사실 주장(예: 강한 반감을 가진 비율, 안전성을 입증해도 태도는 변하지 않는다)에 인용이 없고 일부는 반대되는 선행연구가 있다. 논지의 중심 주장에는 근거 문헌이 필요하다.",
+   "suggested_fix": "핵심 주장마다 출처 인용, 반대 증거도 논의",
+   "paper_topic": "백신 주저 이론 논문",
+   "applies_to": [
+    "review"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.125159.2#referee-response-153930",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-084",
+   "design": "review",
+   "category": "theory",
+   "severity": "major",
+   "critique": "논문의 핵심 개념(의학적 불확실성, 초과학 이론)을 글 후반이 아니라 초반에 정의하고 충분히 설명해야 주장을 따라갈 수 있다.",
+   "suggested_fix": "핵심 이론 개념을 서론에서 정의·설명",
+   "paper_topic": "백신 주저 이론 논문",
+   "applies_to": [
+    "review"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.125159.2#referee-response-151664",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-085",
+   "design": "review",
+   "category": "writing",
+   "severity": "major",
+   "critique": "초록이 장황하고 절 제목이 내용과 어긋나며 중복된 제목이 있어 구성이 흐트러진다. 간결화와 소제목 정리가 필요하다.",
+   "suggested_fix": "초록 압축, 소제목 재명명",
+   "paper_topic": "백신 주저 이론 논문",
+   "applies_to": [
+    "review"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.125159.2#referee-response-151664",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-086",
+   "design": "review",
+   "category": "theory",
+   "severity": "minor",
+   "critique": "초록의 핵심 문장이 배경 개념(집단면역) 설명 없이 제시되어 혼란스럽다. 결론의 원인 진단(공감 강조)도 교육·건강문해력 등 다른 요인을 충분히 비교하지 않는다.",
+   "suggested_fix": "배경 개념을 먼저 설명, 대안 요인과 비교",
+   "paper_topic": "백신 주저 이론 논문",
+   "applies_to": [
+    "review"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.125159.2#referee-response-153930",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-087",
+   "design": "review",
+   "category": "theory",
+   "severity": "minor",
+   "critique": "이론 틀을 정치적·권력적 관점(생명정치 등)이나 백신 접근 불평등 같은 최신 논의로 확장하면 주저 현상 해석이 풍부해진다.",
+   "suggested_fix": "인접 이론과 최근 논쟁을 논의에 추가",
+   "paper_topic": "백신 주저 이론 논문",
+   "applies_to": [
+    "review"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.125159.2#referee-response-151669",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-088",
+   "design": "survey",
+   "category": "method",
+   "severity": "major",
+   "critique": "표본 크기 산정과 최소 표본 기준이 없고 연구 공백(선행연구 존재 여부, 공식 정보원)을 서론에서 밝히지 않았다.",
+   "suggested_fix": "표본 산정 및 신규성 근거 명시",
+   "paper_topic": "코로나·백신 건강문해력 온라인 설문",
+   "applies_to": [
+    "survey"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.125551.2#referee-response-155592",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-089",
+   "design": "survey",
+   "category": "method",
+   "severity": "major",
+   "critique": "온라인 설문에서 응답률, 응답자 선정 기준, 거주지 확인 방법이 없고 지역 분포가 서쪽 지역에 약 90% 몰려 있어 대표성에 문제가 있다.",
+   "suggested_fix": "응답률·선정 기준·지역 편중과 한계 보고",
+   "paper_topic": "코로나·백신 건강문해력 온라인 설문",
+   "applies_to": [
+    "survey"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.125551.2#referee-response-155593",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-090",
+   "design": "survey",
+   "category": "stats",
+   "severity": "major",
+   "critique": "교란변수 처리가 명확하지 않다. 교란을 보정한 회귀모형을 쓰는 것이 대안이다.",
+   "suggested_fix": "교란변수를 보정한 다변량 분석 적용",
+   "paper_topic": "코로나·백신 건강문해력 온라인 설문",
+   "applies_to": [
+    "survey"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.125551.2#referee-response-155593",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-091",
+   "design": "survey",
+   "category": "reporting",
+   "severity": "minor",
+   "critique": "문해력 점수(기능적·상호작용적·비판적)의 정의가 없고 평균 점수가 높은지 비교 가능한지 판단 기준이 없다. 지역 구분 명칭이 서론과 표에서 다르다.",
+   "suggested_fix": "점수 정의와 비교 기준 제시, 명칭 통일",
+   "paper_topic": "코로나·백신 건강문해력 온라인 설문",
+   "applies_to": [
+    "survey"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.125551.2#referee-response-155593",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-092",
+   "design": "review",
+   "category": "method",
+   "severity": "major",
+   "critique": "서지계량 연구에서 검색 질의(키워드, 불리언 연산자), 포함 기준, 검색·다운로드 날짜, 연구 설계를 밝히지 않아 재현이 어렵다. 분석 기간(5년 vs 실제 6년)도 불일치한다.",
+   "suggested_fix": "검색식·기준·날짜·기간을 정확히 보고",
+   "paper_topic": "고등교육 온라인 마케팅 서지계량 분석",
+   "applies_to": [
+    "review"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.127026.2#referee-response-256295",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-093",
+   "design": "review",
+   "category": "theory",
+   "severity": "minor",
+   "critique": "'선행 서지계량 연구가 없다'고 했으나 유사 연구가 있으며, 이 연구가 메우는 공백과 정당화가 서론에 없다. 초록에는 결과 요약이 필요하다.",
+   "suggested_fix": "공백 주장을 문헌으로 검증하고 초록에 결과를 요약",
+   "paper_topic": "고등교육 온라인 마케팅 서지계량 분석",
+   "applies_to": [
+    "review"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.127026.2#referee-response-256295",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-094",
+   "design": "review",
+   "category": "method",
+   "severity": "minor",
+   "critique": "서론이 연구 근거를 세우기에 짧고, 연구 설계 서술에 PRISMA 같은 보고 틀이 없으며 단일 데이터베이스 중심이라 구글 스칼라 문헌을 놓칠 수 있다.",
+   "suggested_fix": "보고 틀 적용과 다중 출처 한계 논의",
+   "paper_topic": "고등교육 온라인 마케팅 서지계량 분석",
+   "applies_to": [
+    "review"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.127026.2#referee-response-176356",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-095",
+   "design": "computational",
+   "category": "method",
+   "severity": "major",
+   "critique": "단일 키워드(펜타닐)만으로 수집해 브랜드명·은어·철자 변형을 놓친다. 검색어 목록을 공개하고 확장하며 한계를 논의해야 한다.",
+   "suggested_fix": "검색어 목록과 은어·변형어 포함 여부를 보고",
+   "paper_topic": "트위터 불법 의약품 판매 탐지",
+   "applies_to": [
+    "computational"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.12914.1#referee-response-28804",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-096",
+   "design": "computational",
+   "category": "theory",
+   "severity": "major",
+   "critique": "서론이 위조 펜타닐 위험을 강조하지만 실제 연구는 불법 구매에 관심 있는 트윗을 다뤄 서론과 연구 내용이 맞지 않는다. 합법적 사용과 불법 사용의 비교와 서론 재작성이 필요하다.",
+   "suggested_fix": "서론을 연구 초점에 맞게 다시 쓰고 합법/불법 맥락 추가",
+   "paper_topic": "트위터 불법 의약품 판매 탐지",
+   "applies_to": [
+    "computational"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.12914.1#referee-response-28806",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-097",
+   "design": "computational",
+   "category": "method",
+   "severity": "minor",
+   "critique": "발견된 온라인 약국을 합법성 인증 여부, 처방 필요 여부 등으로 특성화하고 다른 플랫폼·일반 검색 방법과 비교했다면 위험을 더 정확히 보였을 것이다.",
+   "suggested_fix": "식별된 판매처의 특성화와 다른 채널과 비교",
+   "paper_topic": "트위터 불법 의약품 판매 탐지",
+   "applies_to": [
+    "computational"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.12914.1#referee-response-28806",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-098",
+   "design": "computational",
+   "category": "theory",
+   "severity": "minor",
+   "critique": "수집된 트윗 수가 적은 것 자체가 결과인데 왜 적은지(검색 엔진이 더 직접적임) 논의가 없다.",
+   "suggested_fix": "낮은 수집량의 의미를 토론에 포함",
+   "paper_topic": "트위터 불법 의약품 판매 탐지",
+   "applies_to": [
+    "computational"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.12914.1#referee-response-27555",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-099",
+   "design": "computational",
+   "category": "method",
+   "severity": "major",
+   "critique": "분석에 포함한 트윗이 주제(존엄성)와 관련 있다고 판단한 기준과 제외 기준이 구체적으로 제시되지 않았다.",
+   "suggested_fix": "트윗 선정·제외 기준을 명시",
+   "paper_topic": "코로나 시기 존엄성 트윗 주제 분석",
+   "applies_to": [
+    "computational"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.129829.1#referee-response-187216",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-100",
+   "design": "computational",
+   "category": "method",
+   "severity": "minor",
+   "critique": "텍스트 분석과 해석적 방법을 혼합했는데 해석적 방법의 한계가 결과에 미치는 영향을 논의하지 않았다.",
+   "suggested_fix": "해석적 방법의 한계와 영향을 논의",
+   "paper_topic": "코로나 시기 존엄성 트윗 주제 분석",
+   "applies_to": [
+    "computational"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.129829.1#referee-response-187216",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-101",
+   "design": "computational",
+   "category": "theory",
+   "severity": "minor",
+   "critique": "여러 국가 표본을 쓰면서도 지역별 담론 차이를 분석하지 않았고, 도출한 주제들 간 상호작용도 깊이 다루지 않았다.",
+   "suggested_fix": "국가·지역 비교와 주제 간 관계를 분석",
+   "paper_topic": "코로나 시기 존엄성 트윗 주제 분석",
+   "applies_to": [
+    "computational"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.129829.1#referee-response-187216",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-102",
+   "design": "computational",
+   "category": "stats",
+   "severity": "major",
+   "critique": "토론에서 '감성을 분석해 정책에 활용할 수 있다'고 했으나 실제로는 감성 분석을 수행하지 않았다. 수행하거나 표현을 바로잡아야 한다.",
+   "suggested_fix": "수행하지 않은 분석을 주장하지 않도록 수정",
+   "paper_topic": "코로나 시기 존엄성 트윗 주제 분석",
+   "applies_to": [
+    "computational"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.129829.1#referee-response-208735",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-103",
+   "design": "computational",
+   "category": "ethics",
+   "severity": "minor",
+   "critique": "트윗을 인용할 때 공개 게시물이라도 이용자 식별 가능성 문제가 있으므로 윤리 처리 방침을 방법 절의 윤리 항목에 명시해야 한다.",
+   "suggested_fix": "인용 윤리와 익명화 처리를 방법에 명시",
+   "paper_topic": "코로나 시기 존엄성 트윗 주제 분석",
+   "applies_to": [
+    "computational"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.129829.1#referee-response-208735",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-104",
+   "design": "computational",
+   "category": "theory",
+   "severity": "minor",
+   "critique": "이론적 배경이 SNS 일반 연구에 그쳐 연령차별과 같은 주제와 직접 관련된 SNS 문헌을 포함하지 않았다.",
+   "suggested_fix": "주제 특화 선행연구 보강",
+   "paper_topic": "코로나 시기 존엄성 트윗 주제 분석",
+   "applies_to": [
+    "computational"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.129829.1#referee-response-208735",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-105",
+   "design": "computational",
+   "category": "method",
+   "severity": "minor",
+   "critique": "영어 중심 플랫폼에서 문화·언어가 다른 여러 국가의 자료를 합칠 때의 차이를 어떻게 다루는지, 주요 독자가 누구인지 명시하면 일반화와 활용성이 분명해진다.",
+   "suggested_fix": "문화·언어 차이 처리와 대상 독자 명시",
+   "paper_topic": "코로나 시기 존엄성 트윗 주제 분석",
+   "applies_to": [
+    "computational"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.129829.1#referee-response-187199",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-106",
+   "design": "computational",
+   "category": "method",
+   "severity": "major",
+   "critique": "IndoBERT 군집화와 문자열 비교 도구를 썼지만 해당 언어·도메인의 트윗에 맞는지 검증이 없고 모델 성능 지표가 제시되지 않아 기술적 타당성을 판단할 수 없다.",
+   "suggested_fix": "모델 성능과 검증 결과 보고",
+   "paper_topic": "인도네시아 코로나 트윗 감성 분석",
+   "applies_to": [
+    "computational"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.130610.4#referee-response-206421",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-107",
+   "design": "computational",
+   "category": "stats",
+   "severity": "major",
+   "critique": "감성 추이를 정적 원그래프로만 보여 가짜뉴스·정부 조치에 따른 변화 같은 시간적 역동성을 놓친다. 시계열 분석이 필요하며 한계도 결론에 반영해야 한다.",
+   "suggested_fix": "시계열 분석 추가, 방법론적 한계를 결론에 반영",
+   "paper_topic": "인도네시아 코로나 트윗 감성 분석",
+   "applies_to": [
+    "computational"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.130610.4#referee-response-206421",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-108",
+   "design": "computational",
+   "category": "ethics",
+   "severity": "minor",
+   "critique": "소셜미디어 자료 사용의 윤리적 고려를 다루지 않았다.",
+   "suggested_fix": "윤리 고려와 자료 공개 제한 사유 서술",
+   "paper_topic": "인도네시아 코로나 트윗 감성 분석",
+   "applies_to": [
+    "computational"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.130610.4#referee-response-206421",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-109",
+   "design": "computational",
+   "category": "method",
+   "severity": "major",
+   "critique": "자료를 공개할 수 없는 연구라면 분석 절차가 '블랙박스'가 되지 않도록 방법을 투명하게 밝혀야 한다. 분류 단계, 군집분석의 역할, 긍·부정·중립 판정 방식이 모호하다.",
+   "suggested_fix": "분석 파이프라인과 각 단계의 목적을 명시",
+   "paper_topic": "인도네시아 코로나 트윗 감성 분석",
+   "applies_to": [
+    "computational"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.130610.4#referee-response-219774",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-110",
+   "design": "computational",
+   "category": "method",
+   "severity": "major",
+   "critique": "3000건 수동 라벨 표본으로 모델을 훈련했는데 75% 정확도가 누구의 어떤 검증에서 나왔는지, 트윗 내용 서술이 전체 자료 분석인지 훈련 표본 판독인지 불분명하다.",
+   "suggested_fix": "훈련/검증 분할, 라벨러, 정확도 산출 방식 기술",
+   "paper_topic": "인도네시아 코로나 트윗 감성 분석",
+   "applies_to": [
+    "computational"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.130610.4#referee-response-219774",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-111",
+   "design": "computational",
+   "category": "theory",
+   "severity": "minor",
+   "critique": "관련 선행연구 절이 비어 있거나 약해 연구의 위치가 모호하다.",
+   "suggested_fix": "관련 선행연구 검토 추가",
+   "paper_topic": "인도네시아 코로나 트윗 감성 분석",
+   "applies_to": [
+    "computational"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.130610.4#referee-response-256878",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-112",
+   "design": "review",
+   "category": "reporting",
+   "severity": "major",
+   "critique": "체계적 문헌고찰이면서 프로토콜 등록 여부·번호·접근 주소를 밝히지 않았다. 사전 등록 정보는 재현성과 선택적 보고 점검에 필요하다.",
+   "suggested_fix": "프로토콜 등록 정보 명시",
+   "paper_topic": "인포데믹 체계적 문헌고찰",
+   "applies_to": [
+    "review"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.130687.1#referee-response-194128",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-113",
+   "design": "review",
+   "category": "reporting",
+   "severity": "minor",
+   "critique": "PRISMA 흐름도의 포함 논문 수와 본문 수치가 맞지 않고 표의 인용이 빠져 있다. 선별 과정의 수치 일관성을 확인해야 한다.",
+   "suggested_fix": "흐름도·본문·표 수치와 인용 정합성 점검",
+   "paper_topic": "인포데믹 체계적 문헌고찰",
+   "applies_to": [
+    "review"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.130687.1#referee-response-194128",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-114",
+   "design": "review",
+   "category": "theory",
+   "severity": "minor",
+   "critique": "제목과 초록의 범위가 모호하다: 코로나 관련 인포데믹이 공중보건에 미친 영향인지 인포데믹 일반인지 구분되지 않는다. 연구 목적과 범위를 일치시켜야 한다.",
+   "suggested_fix": "제목·목적을 실제 범위에 맞게 구체화",
+   "paper_topic": "인포데믹 체계적 문헌고찰",
+   "applies_to": [
+    "review"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.130687.1#referee-response-194128",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-115",
+   "design": "review",
+   "category": "method",
+   "severity": "major",
+   "critique": "검색 기간 제한이 없는데 최종 포함 논문이 매우 적어(53편에서 27편) 선정 기준이 엄격한지, 누락은 없는지 의문이다. 포함 기준과 검색 전략의 충분성을 논증해야 한다.",
+   "suggested_fix": "검색 전략·포함 기준과 누락 가능성 논의",
+   "paper_topic": "인포데믹 체계적 문헌고찰",
+   "applies_to": [
+    "review"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.130687.1#referee-response-194131",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-116",
+   "design": "review",
+   "category": "method",
+   "severity": "minor",
+   "critique": "고찰이 평가자(주석자) 편향과 구성 배경, 그 편향을 어떻게 통제했는지 다루지 않는다. 오정보와 편향 정보 같은 핵심 개념도 구분해 정의해야 한다.",
+   "suggested_fix": "평가자 편향 통제와 개념 정의 추가",
+   "paper_topic": "인포데믹 체계적 문헌고찰",
+   "applies_to": [
+    "review"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.130687.1#referee-response-194131",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-117",
+   "design": "review",
+   "category": "theory",
+   "severity": "minor",
+   "critique": "논의가 서론에서 언급한 영역(원인, 관리 전략, 심리적 영향)을 모두 다루지 않아 서론과 논의가 대응하지 않는다.",
+   "suggested_fix": "서론에서 제시한 영역을 논의에서 빠짐없이 다룸",
+   "paper_topic": "인포데믹 체계적 문헌고찰",
+   "applies_to": [
+    "review"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.130687.1#referee-response-194128",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-118",
+   "design": "content_analysis",
+   "category": "method",
+   "severity": "major",
+   "critique": "내용분석에서 코더 훈련, 잠재적 편향 관리, 자료 수집의 일관성 확보에 관한 정보가 부족해 재현이 어렵고 저장소 접근 방법도 불명확하다.",
+   "suggested_fix": "코더 훈련·신뢰도 절차와 자료 접근 방법 기술",
+   "paper_topic": "코로나 시기 의료 산업 해외 매체 내용분석",
+   "applies_to": [
+    "content_analysis"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.132486.2#referee-response-224457",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-119",
+   "design": "content_analysis",
+   "category": "theory",
+   "severity": "minor",
+   "critique": "국제 매체가 '트렌드세터'라는 주장이 충분히 탐구되지 않았고 한계·편향·함의 논의가 얕으며 문헌 검토에 건강 연구의 내용분석 선행연구가 부족하다.",
+   "suggested_fix": "주장 근거 보강, 한계 논의 강화, 문헌 보강",
+   "paper_topic": "코로나 시기 의료 산업 해외 매체 내용분석",
+   "applies_to": [
+    "content_analysis"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.132486.2#referee-response-224457",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-120",
+   "design": "survey",
+   "category": "method",
+   "severity": "major",
+   "critique": "편의표집 212명이라는 표본 크기의 근거가 없고 편의표집에서는 오차와 편향을 줄이려면 더 큰 표본이 필요하다. 모집단 배경과 표본 선택 근거를 제시해야 한다.",
+   "suggested_fix": "표본 크기 정당화와 편의표집 한계 논의",
+   "paper_topic": "인스타그램 이용자 신체상·운동동기 성차 설문",
+   "applies_to": [
+    "survey"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.134799.2#referee-response-280599",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-121",
+   "design": "survey",
+   "category": "stats",
+   "severity": "major",
+   "critique": "세 종속변수 모두의 정규성을 확인해야 하는데 한 값만 보고했다. 정규성 검정 결과를 변수별로 보고해야 한다.",
+   "suggested_fix": "변수별 정규성 검정 결과 보고",
+   "paper_topic": "인스타그램 이용자 신체상·운동동기 성차 설문",
+   "applies_to": [
+    "survey"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.134799.2#referee-response-280599",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-122",
+   "design": "survey",
+   "category": "theory",
+   "severity": "minor",
+   "critique": "성차 결과의 이론적·실무적 함의가 구체적이지 않다. 참조한 이론과 현실 맥락에 연결한 함의를 제시해야 한다.",
+   "suggested_fix": "이론·실무 함의를 구체화",
+   "paper_topic": "인스타그램 이용자 신체상·운동동기 성차 설문",
+   "applies_to": [
+    "survey"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.134799.2#referee-response-280599",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-123",
+   "design": "survey",
+   "category": "stats",
+   "severity": "minor",
+   "critique": "다른 변수(예: 이용 시간, 연령 등)의 영향을 추가로 분석해 해석을 풍부하게 할 수 있다.",
+   "suggested_fix": "통제·추가 변수 분석",
+   "paper_topic": "인스타그램 이용자 신체상·운동동기 성차 설문",
+   "applies_to": [
+    "survey"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.134799.2#referee-response-271051",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-124",
+   "design": "survey",
+   "category": "reporting",
+   "severity": "minor",
+   "critique": "프로토콜에서 모바일 앱 기반 자료수집 도구(ONA)의 신뢰도·기능·사용자 경험을 상세히 밝히지 않으면 방법의 투명성과 신뢰성이 떨어진다.",
+   "suggested_fix": "자료수집 도구의 신뢰도와 기능을 기술",
+   "paper_topic": "건강 커뮤니케이션 매체 효과 프로토콜",
+   "applies_to": [
+    "survey"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.139997.1#referee-response-311654",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-125",
+   "design": "survey",
+   "category": "method",
+   "severity": "major",
+   "critique": "횡단 설계로는 행동 변화를 정확히 포착하기 어렵고, 자기보고 편향·표본 크기 정당화·접속 환경이 한계가 된다. 종단 설계 또는 한계 논의가 필요하다.",
+   "suggested_fix": "종단 설계 고려 또는 횡단 설계 한계를 명시",
+   "paper_topic": "건강 커뮤니케이션 매체 효과 프로토콜",
+   "applies_to": [
+    "survey"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.139997.1#referee-response-321994",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-126",
+   "design": "content_analysis",
+   "category": "writing",
+   "severity": "minor",
+   "critique": "초록의 핵심 결과 용어('접근성')가 정책 자체의 접근성인지 의료 서비스 접근성인지 불분명하다. 용어를 구체화해야 한다.",
+   "suggested_fix": "핵심 용어를 정의하고 의미를 명확히",
+   "paper_topic": "비전염성질환 정책문서 내용분석",
+   "applies_to": [
+    "content_analysis"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.144221.1#referee-response-313917",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-127",
+   "design": "content_analysis",
+   "category": "method",
+   "severity": "minor",
+   "critique": "문서 분석에서 분석 편향 가능성과 정책 결정의 윤리적 함의를 논의하지 않았고, 분석 대상이 정책문서 2건에 한정됨을 한계로 다뤄야 한다.",
+   "suggested_fix": "편향 가능성과 대상 범위 한계를 논의",
+   "paper_topic": "비전염성질환 정책문서 내용분석",
+   "applies_to": [
+    "content_analysis"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.144221.1#referee-response-313917",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-128",
+   "design": "content_analysis",
+   "category": "reporting",
+   "severity": "minor",
+   "critique": "결론이 모호하다: 어느 영역의 개선이 필요한지, 교훈이 무엇인지 구체적으로 제시해야 주장이 힘을 얻는다.",
+   "suggested_fix": "개선 영역과 교훈을 구체화",
+   "paper_topic": "비전염성질환 정책문서 내용분석",
+   "applies_to": [
+    "content_analysis"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.144221.1#referee-response-291931",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-129",
+   "design": "computational",
+   "category": "method",
+   "severity": "major",
+   "critique": "특정 직업군 익명 커뮤니티 한 곳의 게시글로 감성을 분석해 표본의 대표성, 동의·프라이버시, 일반화에 문제가 있다. 한계를 언급하는 데 그치지 않고 방법론적 함의(편향 방향)를 논의해야 한다.",
+   "suggested_fix": "플랫폼 인구 특성에 따른 편향과 윤리 쟁점을 구체적으로 논의",
+   "paper_topic": "백신 관련 온라인 게시글 감성 분석",
+   "applies_to": [
+    "computational"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.145845.4#referee-response-382353",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-130",
+   "design": "computational",
+   "category": "theory",
+   "severity": "minor",
+   "critique": "유사한 자연어처리 기반 백신 담론 연구를 인용해 선행연구와의 관계 및 감성-접종률 상관의 해석 맥락을 제시하지 않았다.",
+   "suggested_fix": "관련 NLP 선행연구와 비교해 기여를 명확화",
+   "paper_topic": "백신 관련 온라인 게시글 감성 분석",
+   "applies_to": [
+    "computational"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.145845.4#referee-response-382353",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-131",
+   "design": "computational",
+   "category": "method",
+   "severity": "major",
+   "critique": "불균형 자료로 과적합이 생겼다고 하면서 해결 전략을 제시하지 않았다. 재표집(오버·언더샘플링) 같은 균형화 방법을 적용하거나 보고해야 한다.",
+   "suggested_fix": "클래스 불균형 처리 전략 적용·보고",
+   "paper_topic": "백신 관련 온라인 게시글 감성 분석",
+   "applies_to": [
+    "computational"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.145845.4#referee-response-336916",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-132",
+   "design": "computational",
+   "category": "method",
+   "severity": "major",
+   "critique": "약 50만 건 중 관련 게시글 854건만 남은 필터링 과정이 설명되지 않아 표본의 대표성과 선택 편향을 평가할 수 없다.",
+   "suggested_fix": "필터링 기준과 단계별 건수를 상세히 보고",
+   "paper_topic": "백신 관련 온라인 게시글 감성 분석",
+   "applies_to": [
+    "computational"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.145845.4#referee-response-284069",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-133",
+   "design": "computational",
+   "category": "method",
+   "severity": "major",
+   "critique": "ChatGPT 감성 분류를 사전기반(Vader, TextBlob) 같은 기존 방법과 비교하지 않았고, 100건 검증 집합의 혼동행렬도 제시되지 않아 성능을 판단할 수 없다.",
+   "suggested_fix": "기준선 방법과 비교, 혼동행렬 제시",
+   "paper_topic": "백신 관련 온라인 게시글 감성 분석",
+   "applies_to": [
+    "computational"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.145845.4#referee-response-284069",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-134",
+   "design": "computational",
+   "category": "theory",
+   "severity": "minor",
+   "critique": "문헌 검토가 없고 토론에서 타 연구 결과와의 비교가 없어 결과의 의미를 평가하기 어렵다. 방법 절에 반복 문장이 많다.",
+   "suggested_fix": "문헌 검토와 결과 비교 추가, 중복 문장 정리",
+   "paper_topic": "백신 관련 온라인 게시글 감성 분석",
+   "applies_to": [
+    "computational"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.145845.4#referee-response-284069",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-135",
+   "design": "content_analysis",
+   "category": "method",
+   "severity": "major",
+   "critique": "웹사이트를 평가하면서 몇 명이 선별·평가했는지, 불일치를 어떻게 해소했는지, 각 도구의 점수 산출 방식과 문항 수를 밝히지 않았다.",
+   "suggested_fix": "평가자 수·합의 절차·도구 채점법 기술",
+   "paper_topic": "금연 정보 웹사이트 품질·가독성 분석",
+   "applies_to": [
+    "content_analysis"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.146843.2#referee-response-312908",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-136",
+   "design": "content_analysis",
+   "category": "method",
+   "severity": "major",
+   "critique": "구글 검색에 쓴 검색어와 그 선정 과정이 빠져 있다. 검색어가 '히트'를 결정하므로 일반인이 쓰는 어휘와 맞는지 포함해 밝혀야 한다.",
+   "suggested_fix": "검색어·검색 시점·선정 합의 방법 명시",
+   "paper_topic": "금연 정보 웹사이트 품질·가독성 분석",
+   "applies_to": [
+    "content_analysis"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.146843.2#referee-response-306334",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-137",
+   "design": "content_analysis",
+   "category": "method",
+   "severity": "major",
+   "critique": "일부 평가 항목이 주관적인데 평가자 간 신뢰도를 어떻게 확보했는지 설명이 없고, 이 연구용으로 만든 점검표도 첨부되지 않았다.",
+   "suggested_fix": "평가자 신뢰도 보고, 점검표를 보충자료로 첨부",
+   "paper_topic": "금연 정보 웹사이트 품질·가독성 분석",
+   "applies_to": [
+    "content_analysis"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.146843.2#referee-response-306334",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-138",
+   "design": "content_analysis",
+   "category": "reporting",
+   "severity": "minor",
+   "critique": "사용한 품질·가독성 척도를 왜 선택했고 무엇을 측정하는지 간단히 설명해야 하며, JAMA 기준·DISCERN 문항별 결과는 표로 제시해야 이해된다.",
+   "suggested_fix": "척도 설명 추가, 기준별 결과를 표로 제시",
+   "paper_topic": "금연 정보 웹사이트 품질·가독성 분석",
+   "applies_to": [
+    "content_analysis"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.146843.2#referee-response-306334",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-139",
+   "design": "content_analysis",
+   "category": "stats",
+   "severity": "minor",
+   "critique": "방법에서는 유의수준 5%라 했는데 표에서는 1% 수준을 표시하는 등 기준이 일관되지 않다.",
+   "suggested_fix": "유의수준 표기를 방법과 일치시킴",
+   "paper_topic": "금연 정보 웹사이트 품질·가독성 분석",
+   "applies_to": [
+    "content_analysis"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.146843.2#referee-response-312908",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-140",
+   "design": "content_analysis",
+   "category": "reporting",
+   "severity": "major",
+   "critique": "결론에서 가독성이 기준에 못 미친다고 했으나 결과에서는 49%가 표준 수준으로 나와 결론과 결과가 어긋난다.",
+   "suggested_fix": "결론을 결과와 정합적으로 수정",
+   "paper_topic": "금연 정보 웹사이트 품질·가독성 분석",
+   "applies_to": [
+    "content_analysis"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.146843.2#referee-response-312908",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-141",
+   "design": "content_analysis",
+   "category": "method",
+   "severity": "minor",
+   "critique": "연구 설계 유형이 명시되지 않았고, 조사 대상 사이트가 정부·전문기관·블로그 중 어떤 유형인지 구분해 분석하지 않았다.",
+   "suggested_fix": "설계 유형 명시, 사이트 유형별 분석",
+   "paper_topic": "금연 정보 웹사이트 품질·가독성 분석",
+   "applies_to": [
+    "content_analysis"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.146843.2#referee-response-306334",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-142",
+   "design": "computational",
+   "category": "method",
+   "severity": "major",
+   "critique": "훈련에 쓴 세 데이터셋을 선택한 기준과 대표성 설명이 없고, 테스트 데이터의 출처·전처리가 불분명해 일반화를 판단할 수 없다.",
+   "suggested_fix": "학습·검증 자료의 선정 기준과 분리 방식 명시",
+   "paper_topic": "혐오 표현 자동 식별 유튜브 사례",
+   "applies_to": [
+    "computational"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.147107.1#referee-response-298551",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-143",
+   "design": "computational",
+   "category": "method",
+   "severity": "major",
+   "critique": "신경망 모델의 구조, 하이퍼파라미터, 손실함수, 최적화 전략을 충분히 보고하지 않아 재현이 어렵고, 모델별 성능(정확도·정밀도·재현율·F1) 비교가 제시되지 않았다.",
+   "suggested_fix": "모델 설정과 지표별 비교표 제공",
+   "paper_topic": "혐오 표현 자동 식별 유튜브 사례",
+   "applies_to": [
+    "computational"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.147107.1#referee-response-298551",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-144",
+   "design": "computational",
+   "category": "method",
+   "severity": "major",
+   "critique": "RNN을 최종 모델로 썼으나 현재 최신 방법인 사전학습 트랜스포머(BERT 등)와의 비교나 전이학습을 시도하지 않은 이유가 없어 '자동 탐지의 한계' 결론이 모델 한계 때문일 수 있다.",
+   "suggested_fix": "최신 사전학습 모델과 비교하거나 선택 이유 제시",
+   "paper_topic": "혐오 표현 자동 식별 유튜브 사례",
+   "applies_to": [
+    "computational"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.147107.1#referee-response-309594",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-145",
+   "design": "computational",
+   "category": "stats",
+   "severity": "major",
+   "critique": "혐오 표현의 정답 기준(ground truth)이 없어 수치(표)가 실제 빈도를 나타내는지 분류기의 결함을 나타내는지 해석할 수 없다.",
+   "suggested_fix": "수작업 라벨 표본으로 분류기 정확도를 별도로 검증",
+   "paper_topic": "혐오 표현 자동 식별 유튜브 사례",
+   "applies_to": [
+    "computational"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.147107.1#referee-response-309594",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-146",
+   "design": "computational",
+   "category": "reporting",
+   "severity": "minor",
+   "critique": "모델 학습 코드와 최종 하이퍼파라미터를 공개하지 않아 'RNN 구조'라는 서술만으로는 재현할 수 없다.",
+   "suggested_fix": "학습 코드와 설정을 공개",
+   "paper_topic": "혐오 표현 자동 식별 유튜브 사례",
+   "applies_to": [
+    "computational"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.147107.1#referee-response-294951",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-147",
+   "design": "computational",
+   "category": "method",
+   "severity": "major",
+   "critique": "트위터 텍스트로 학습한 분류기를 유튜브 전사문(문체가 매우 다름)에 적용하는 도메인 불일치가 성능 해석에 영향을 준다. 불일치를 완화한 방식을 구체적으로 검증해야 한다.",
+   "suggested_fix": "도메인 이동의 영향을 평가·논의",
+   "paper_topic": "혐오 표현 자동 식별 유튜브 사례",
+   "applies_to": [
+    "computational"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.147107.1#referee-response-294951",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-148",
+   "design": "computational",
+   "category": "theory",
+   "severity": "minor",
+   "critique": "채널이 쓰는 조정 회피 기법이 탐지에 미치는 영향을 깊이 다루지 않았다.",
+   "suggested_fix": "회피 기법의 영향을 논의에 추가",
+   "paper_topic": "혐오 표현 자동 식별 유튜브 사례",
+   "applies_to": [
+    "computational"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.147107.1#referee-response-298551",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-149",
+   "design": "survey",
+   "category": "method",
+   "severity": "major",
+   "critique": "도시 Z세대 구매 의향 연구에서 표본을 도시 거주 Z세대로만 한정한 근거와 그로 인한 편향, 완화 방안이 설명되지 않았다. 목적표집의 한계도 비판적으로 논의해야 한다.",
+   "suggested_fix": "표본 한정의 근거와 선택 편향·목적표집 한계 논의",
+   "paper_topic": "인플루언서 신뢰성과 구매 의향 설문",
+   "applies_to": [
+    "survey"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.157553.3#referee-response-367236",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-150",
+   "design": "survey",
+   "category": "method",
+   "severity": "minor",
+   "critique": "설문 문항 설계에서 유도 질문이나 모호한 표현 같은 편향 가능성을 점검하고 논의하지 않았다.",
+   "suggested_fix": "문항 편향 점검과 예비검사 결과 보고",
+   "paper_topic": "인플루언서 신뢰성과 구매 의향 설문",
+   "applies_to": [
+    "survey"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.157553.3#referee-response-367236",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-151",
+   "design": "survey",
+   "category": "stats",
+   "severity": "major",
+   "critique": "구조방정식(SEM)·매개·IPMA 결과를 해석하면서 사용한 방법의 가정과 그 충족 여부, 신뢰도·타당도 지표의 한계를 비판적으로 논의하지 않고 지나치게 긍정적으로 해석했다.",
+   "suggested_fix": "분석 가정, 측정의 한계, 매개분석의 한계를 논의",
+   "paper_topic": "인플루언서 신뢰성과 구매 의향 설문",
+   "applies_to": [
+    "survey"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.157553.3#referee-response-367236",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-152",
+   "design": "survey",
+   "category": "theory",
+   "severity": "minor",
+   "critique": "문헌 검토가 요약에 그치고 비판적 평가가 부족하며 가설과 문헌의 연결이 약하다. 최근 5년 문헌 보강이 필요하다.",
+   "suggested_fix": "비판적 종합과 가설-문헌 연결 강화",
+   "paper_topic": "인플루언서 신뢰성과 구매 의향 설문",
+   "applies_to": [
+    "survey"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.157553.3#referee-response-367236",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-153",
+   "design": "survey",
+   "category": "stats",
+   "severity": "major",
+   "critique": "예비검사에서 알파가 기준(0.7) 미만인 구성개념을 0.6 이상이면 유지한다고 했으나 인용 근거가 없다. 표본 크기 산정 과정과 리커트 척도 표기 오류도 정정해야 한다.",
+   "suggested_fix": "신뢰도 기준 완화의 문헌 근거와 표본 산정 절차 명시",
+   "paper_topic": "인플루언서 신뢰성과 구매 의향 설문",
+   "applies_to": [
+    "survey"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.157553.3#referee-response-339089",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-154",
+   "design": "survey",
+   "category": "reporting",
+   "severity": "minor",
+   "critique": "5점 리커트 척도를 선택한 이유를 설명하고 표·그림에 유의수준 표기를 명확히 해야 한다. 다른 지역·집단 연구와의 비교로 일반화 가능성을 논의해야 한다.",
+   "suggested_fix": "척도 선택 근거와 유의수준 표기, 비교 논의 추가",
+   "paper_topic": "인플루언서 신뢰성과 구매 의향 설문",
+   "applies_to": [
+    "survey"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.157553.3#referee-response-339092",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-155",
+   "design": "qualitative",
+   "category": "reporting",
+   "severity": "minor",
+   "critique": "참가자 발언의 인용이나 관점 범주표가 부족하면 결과의 근거가 약하다. 동의 범위 안에서 응답 일부를 보여주고 관점을 표로 정리하면 독자가 판단하기 쉽다.",
+   "suggested_fix": "대표 인용과 범주 표 제시",
+   "paper_topic": "소셜미디어 의약품 홍보 인식 워크숍",
+   "applies_to": [
+    "qualitative"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.158535.3#referee-response-392216",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-156",
+   "design": "qualitative",
+   "category": "theory",
+   "severity": "major",
+   "critique": "논의 대상이 되는 의약품의 종류와 법적·규제 지위(합법·회색시장·불법)를 밝히지 않아 해석 범위가 모호하다.",
+   "suggested_fix": "대상 제품과 규제 지위를 명확히 정의",
+   "paper_topic": "소셜미디어 의약품 홍보 인식 워크숍",
+   "applies_to": [
+    "qualitative"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.158535.3#referee-response-368335",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-157",
+   "design": "qualitative",
+   "category": "theory",
+   "severity": "minor",
+   "critique": "소셜미디어 의약품 광고 규제, 소비자의 '쇼핑 행동', 건강문해력·디지털 자본 등 폭넓은 학술 담론과 연결되지 않았다.",
+   "suggested_fix": "규제·소비자·문해력 문헌과 연결",
+   "paper_topic": "소셜미디어 의약품 홍보 인식 워크숍",
+   "applies_to": [
+    "qualitative"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.158535.3#referee-response-368335",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-158",
+   "design": "qualitative",
+   "category": "reporting",
+   "severity": "minor",
+   "critique": "밝힌 공백을 메우기 위한 구체적이고 실행 가능한 제언이 부족하다.",
+   "suggested_fix": "실행 가능한 제언 구체화",
+   "paper_topic": "소셜미디어 의약품 홍보 인식 워크숍",
+   "applies_to": [
+    "qualitative"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.158535.3#referee-response-392216",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-159",
+   "design": "review",
+   "category": "method",
+   "severity": "major",
+   "critique": "'포괄적 검색', '공통 방향으로 군집'처럼 모호한 서술만 있고 검색어, 포함·제외 기준, 분석 틀이 구체적이지 않다. 단일 데이터베이스·지리 범위 한계도 인정해야 한다.",
+   "suggested_fix": "검색 전략과 분석 틀을 구체적으로 보고하고 한계 명시",
+   "paper_topic": "SNS 지속가능성 커뮤니케이션 문헌 고찰",
+   "applies_to": [
+    "review"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.159108.2#referee-response-391460",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-160",
+   "design": "review",
+   "category": "theory",
+   "severity": "minor",
+   "critique": "'아시아적 관점'이 아시아 연구자 연구인지, 아시아에서 수행된 연구인지, 아시아 대상 연구인지 범위가 정의되지 않았다. 기존 고찰과의 차별성(연구 공백)도 불분명하다.",
+   "suggested_fix": "범위를 정의하고 기존 고찰과의 차이를 명시",
+   "paper_topic": "SNS 지속가능성 커뮤니케이션 문헌 고찰",
+   "applies_to": [
+    "review"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.159108.2#referee-response-391460",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-161",
+   "design": "review",
+   "category": "writing",
+   "severity": "minor",
+   "critique": "초록이 서론처럼 쓰여 배경·목적·방법·결과·함의 구조가 없고 '상당한 잠재력', '총체적 관점' 같은 모호한 표현이 많다.",
+   "suggested_fix": "구조화된 초록과 구체적 표현으로 수정",
+   "paper_topic": "SNS 지속가능성 커뮤니케이션 문헌 고찰",
+   "applies_to": [
+    "review"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.159108.2#referee-response-391460",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-162",
+   "design": "review",
+   "category": "method",
+   "severity": "minor",
+   "critique": "방법 절이 설계·자료원·연구 방법을 충분히 서술하지 않고, 토론이 최근 관련 연구보다 이 연구가 무엇이 나은지를 보이지 않으며 결론에 실천적 기여가 없다.",
+   "suggested_fix": "방법 상세화, 선행 고찰과의 비교, 실무적 시사점 추가",
+   "paper_topic": "SNS 지속가능성 커뮤니케이션 문헌 고찰",
+   "applies_to": [
+    "review"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.159108.2#referee-response-367103",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-163",
+   "design": "review",
+   "category": "theory",
+   "severity": "minor",
+   "critique": "핵심 개념(지속가능발전, 지속가능성)을 정의하지 않았고 여러 주제를 나열하되 깊이 있게 다루지 않으며, 자료 분석 절이 얕다.",
+   "suggested_fix": "핵심 개념 정의, 주제별 심화와 키워드 시각화 추가",
+   "paper_topic": "SNS 지속가능성 커뮤니케이션 문헌 고찰",
+   "applies_to": [
+    "review"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.159108.2#referee-response-368268",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-164",
+   "design": "survey",
+   "category": "theory",
+   "severity": "major",
+   "critique": "사회관계망 이용과 정신건강의 관계에서 영가설(효과 없음)이 참일 가능성에 열려 있어야 한다. 효과가 작고 일관되지 않다는 점을 서술에 반영하고 사회비교 같은 요인을 과도하게 강조하지 않아야 한다.",
+   "suggested_fix": "효과 크기가 작고 일관되지 않음을 명시하고 문구 완화",
+   "paper_topic": "청소년 SNS 경험 척도 개발·타당화",
+   "applies_to": [
+    "survey"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.161622.3#referee-response-397478",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-165",
+   "design": "survey",
+   "category": "method",
+   "severity": "major",
+   "critique": "척도가 이용 '시간'이 아니라 SNS에서의 '경험 인식'을 재는데 '이용 측정'으로 명명하면 혼동된다. 자기보고 인식의 정확성 한계도 인정해야 한다.",
+   "suggested_fix": "척도 명칭과 구성개념을 인식·경험 중심으로 재정의",
+   "paper_topic": "청소년 SNS 경험 척도 개발·타당화",
+   "applies_to": [
+    "survey"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.161622.3#referee-response-397478",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-166",
+   "design": "survey",
+   "category": "stats",
+   "severity": "major",
+   "critique": "작은 상관은 SNS보다 '일반적 고통'을 재는 여러 척도가 겹쳐서 생긴 것일 수 있다. 효과 크기를 인정하고 이 대안 설명을 논의해야 한다.",
+   "suggested_fix": "효과 크기와 일반 고통 요인 가능성을 논의",
+   "paper_topic": "청소년 SNS 경험 척도 개발·타당화",
+   "applies_to": [
+    "survey"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.161622.3#referee-response-397478",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-167",
+   "design": "survey",
+   "category": "theory",
+   "severity": "major",
+   "critique": "우울·불안과의 연관을 척도 타당도의 증거로 보는지 탐색적 기술인지 근거를 밝혀야 한다. 타당도 증거라면 SNS와 정신건강 연관이 약하고 비일관적이라는 문헌을 균형 있게 다뤄야 한다.",
+   "suggested_fix": "연관 분석의 목적을 명시하고 문헌 검토를 균형화",
+   "paper_topic": "청소년 SNS 경험 척도 개발·타당화",
+   "applies_to": [
+    "survey"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.161622.3#referee-response-391575",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-168",
+   "design": "survey",
+   "category": "stats",
+   "severity": "major",
+   "critique": "횡단 자료와 공통방법편향 가능성이 있는데 우울·불안의 설명 분산을 해석하는 데 신중해야 하고 공중보건적 함의 제안도 절제해야 한다.",
+   "suggested_fix": "횡단 자료·공통방법편향의 한계를 반영해 해석 보수화",
+   "paper_topic": "청소년 SNS 경험 척도 개발·타당화",
+   "applies_to": [
+    "survey"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.161622.3#referee-response-391575",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-169",
+   "design": "survey",
+   "category": "method",
+   "severity": "major",
+   "critique": "설문의 요구특성(응답자가 연구 의도를 추측)이 허위 상관을 만들 수 있고, 단일 응답자 편향도 상관을 부풀릴 수 있다. 방해 문항 등 통제가 필요하다.",
+   "suggested_fix": "요구특성·단일응답자 편향 통제 설계",
+   "paper_topic": "청소년 SNS 경험 척도 개발·타당화",
+   "applies_to": [
+    "survey"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.161622.3#referee-response-368605",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-170",
+   "design": "survey",
+   "category": "method",
+   "severity": "minor",
+   "critique": "'시간을 너무 많이 쓴다' 같은 문항은 청소년이 주변 압박 때문에 그렇게 답해 과병리화할 수 있고, '부모가 많이 쓴다고 생각한다'는 문항은 진단력이 낮다.",
+   "suggested_fix": "문항 타당성을 재검토하고 과병리화 소지 문항 삭제",
+   "paper_topic": "청소년 SNS 경험 척도 개발·타당화",
+   "applies_to": [
+    "survey"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.161622.3#referee-response-368605",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-171",
+   "design": "survey",
+   "category": "stats",
+   "severity": "minor",
+   "critique": "타당도 계수(상관 .3~.4 수준)가 낮은 항목이 있고 회귀표의 '중앙값'이 무엇인지 설명이 없다. 논의의 '상당한 분산 설명' 주장은 결과와 맞지 않는다.",
+   "suggested_fix": "타당도 계수 기준과 통계 용어 정의, 과장 주장 삭제",
+   "paper_topic": "청소년 SNS 경험 척도 개발·타당화",
+   "applies_to": [
+    "survey"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.161622.3#referee-response-368605",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-172",
+   "design": "survey",
+   "category": "theory",
+   "severity": "minor",
+   "critique": "문제적 이용이라는 구성개념 자체가 논쟁적인데 타당한 개념으로 전제했고, 기존에 SNS의 영역별 특성을 재는 척도도 인정하지 않았다.",
+   "suggested_fix": "논쟁적 개념 표시와 기존 척도 비교 추가",
+   "paper_topic": "청소년 SNS 경험 척도 개발·타당화",
+   "applies_to": [
+    "survey"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.161622.3#referee-response-391575",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-173",
+   "design": "content_analysis",
+   "category": "method",
+   "severity": "major",
+   "critique": "소셜미디어 콘텐츠 분석인데 자료 수집·식별 방법(도구, 소프트웨어, 라이브러리)과 어떤 콘텐츠를 관련 있다고 보았는지가 불명확해 재현이 어렵다.",
+   "suggested_fix": "수집 도구와 포함 기준을 구체적으로 기술",
+   "paper_topic": "에코페미니즘 소셜미디어 분석",
+   "applies_to": [
+    "content_analysis"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.162436.2#referee-response-383136",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-174",
+   "design": "content_analysis",
+   "category": "method",
+   "severity": "major",
+   "critique": "연구 기간(자료 수집 시점)이 명확하지 않고 표본 유형(콘텐츠 제작자, 식별 방식)도 불분명하다. 시간 범위는 해석의 기준이므로 분명히 밝혀야 한다.",
+   "suggested_fix": "수집 기간과 표본 선정·식별 절차 명시",
+   "paper_topic": "에코페미니즘 소셜미디어 분석",
+   "applies_to": [
+    "content_analysis"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.162436.2#referee-response-383136",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-175",
+   "design": "content_analysis",
+   "category": "method",
+   "severity": "major",
+   "critique": "질적 내용분석에서 어떤 기법과 코딩 체계를 썼는지, 소프트웨어 사용 여부, 일관성을 어떻게 확보했는지 설명이 없다.",
+   "suggested_fix": "코딩 체계·절차·일관성 확인 방법 기술",
+   "paper_topic": "에코페미니즘 소셜미디어 분석",
+   "applies_to": [
+    "content_analysis"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.162436.2#referee-response-383136",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-176",
+   "design": "mixed",
+   "category": "method",
+   "severity": "major",
+   "critique": "다중 방법(혼합 접근)을 표방하지만 자료 유형이 어떻게 통합되는지 설명이 없어 일반적 선언에 그친다. 통합 전략을 명시해야 한다.",
+   "suggested_fix": "혼합 설계의 통합 방식 구체화",
+   "paper_topic": "에코페미니즘 소셜미디어 분석",
+   "applies_to": [
+    "mixed"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.162436.2#referee-response-383136",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-177",
+   "design": "content_analysis",
+   "category": "method",
+   "severity": "major",
+   "critique": "플랫폼 선택 이유가 설명되지 않아 플랫폼 특성이 결과에 영향을 줬을 가능성이 점검되지 않는다. 삼각검증이나 외부 검토 여부도 불분명하다.",
+   "suggested_fix": "플랫폼 선정 근거와 삼각검증 절차 제시",
+   "paper_topic": "에코페미니즘 소셜미디어 분석",
+   "applies_to": [
+    "content_analysis"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.162436.2#referee-response-383136",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-178",
+   "design": "qualitative",
+   "category": "theory",
+   "severity": "minor",
+   "critique": "해석적 질적 연구에서 '객관적 입장'을 주장하는 것은 설득력이 약하다. 연구자의 위치성과 해석 과정을 인정하는 서술이 적절하다.",
+   "suggested_fix": "객관성 주장 대신 해석적 성격과 위치성 명시",
+   "paper_topic": "에코페미니즘 소셜미디어 분석",
+   "applies_to": [
+    "qualitative"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.162436.2#referee-response-383136",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-179",
+   "design": "content_analysis",
+   "category": "ethics",
+   "severity": "minor",
+   "critique": "공개 소셜미디어 자료를 분석하면서 윤리적 고려(익명화, 동의 면제 근거)를 충분히 다루지 않았다.",
+   "suggested_fix": "윤리 심의·익명화 처리 기술 강화",
+   "paper_topic": "에코페미니즘 소셜미디어 분석",
+   "applies_to": [
+    "content_analysis"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.162436.2#referee-response-383136",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-180",
+   "design": "content_analysis",
+   "category": "reporting",
+   "severity": "minor",
+   "critique": "분석 대상 콘텐츠를 '어떤 튜토리얼, 다른 영상'처럼 모호하게 지칭하면 학술적 엄밀성이 떨어진다. 직접 링크나 보충자료로 대상 자료를 특정해야 한다.",
+   "suggested_fix": "분석 대상 콘텐츠를 링크·보충자료로 명시",
+   "paper_topic": "에코페미니즘 소셜미디어 분석",
+   "applies_to": [
+    "content_analysis"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.162436.2#referee-response-405103",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-181",
+   "design": "content_analysis",
+   "category": "reporting",
+   "severity": "minor",
+   "critique": "한계는 인정했지만 그것이 결과 해석에 어떤 편향·교란을 낳는지 구체적으로 논의하지 않았다. 연구 설계 흐름도 같은 시각 요약도 독자 이해를 돕는다.",
+   "suggested_fix": "한계가 해석에 미치는 영향을 구체적으로 논의",
+   "paper_topic": "에코페미니즘 소셜미디어 분석",
+   "applies_to": [
+    "content_analysis"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.162436.2#referee-response-383138",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-182",
+   "design": "survey",
+   "category": "stats",
+   "severity": "major",
+   "critique": "표본 205명으로 구조방정식 모형을 적합할 때의 신뢰도 문제와 표본 크기 완화 기법(부트스트랩 등) 사용 여부, 기계학습의 훈련/검증 분할이 성능에 미치는 영향이 설명되지 않았다.",
+   "suggested_fix": "표본 크기의 적절성과 분할·검증 설계를 논의",
+   "paper_topic": "인스타그램 명품 채택 예측(기계학습)",
+   "applies_to": [
+    "survey"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.169639.2#referee-response-413333",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-183",
+   "design": "survey",
+   "category": "theory",
+   "severity": "major",
+   "critique": "연구 목적 5개에 비해 가설이 6개이며 가설 간 종속변수(채택, 구매의도, 브랜드 신뢰, 감성)가 제각각이어서 개념적 틀이 보이지 않는다. 틀을 도식화하고 가설 개발 경로를 설명해야 한다.",
+   "suggested_fix": "개념 틀 도식과 가설 간 관계 제시",
+   "paper_topic": "인스타그램 명품 채택 예측(기계학습)",
+   "applies_to": [
+    "survey"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.169639.2#referee-response-413335",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-184",
+   "design": "survey",
+   "category": "stats",
+   "severity": "major",
+   "critique": "가설마다 다른 분석 기법(회귀, 로지스틱, 경로분석, SVM, 결정나무, 감성 분석)을 쓰면서 선택 이유와 순서를 설명하지 않았고, 그림의 종속변수가 본문 설명과 어긋난다.",
+   "suggested_fix": "분석 방법 선택 근거와 순서를 연구 설계에 따라 설명",
+   "paper_topic": "인스타그램 명품 채택 예측(기계학습)",
+   "applies_to": [
+    "survey"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.169639.2#referee-response-413335",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-185",
+   "design": "survey",
+   "category": "method",
+   "severity": "minor",
+   "critique": "명품의 범주(의류, 가방, 신발 등)를 구체적으로 정의하지 않아 측정 대상이 모호하다.",
+   "suggested_fix": "연구 대상 제품 범주를 명시",
+   "paper_topic": "인스타그램 명품 채택 예측(기계학습)",
+   "applies_to": [
+    "survey"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.169639.2#referee-response-413335",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-186",
+   "design": "survey",
+   "category": "reporting",
+   "severity": "minor",
+   "critique": "토론에서 각 가설(H1~H8)이 지지되었는지를 명시해 가설 개발과 논의의 논리를 연결해야 한다.",
+   "suggested_fix": "가설별 지지 여부를 논의에 명시",
+   "paper_topic": "인스타그램 명품 채택 예측(기계학습)",
+   "applies_to": [
+    "survey"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.169639.2#referee-response-426396",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-187",
+   "design": "survey",
+   "category": "method",
+   "severity": "minor",
+   "critique": "소규모 표본과 인스타그램 단일 플랫폼 초점이 일반화를 제한한다.",
+   "suggested_fix": "일반화 한계 명시",
+   "paper_topic": "인스타그램 명품 채택 예측(기계학습)",
+   "applies_to": [
+    "survey"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.169639.2#referee-response-427387",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-188",
+   "design": "qualitative",
+   "category": "theory",
+   "severity": "major",
+   "critique": "핵심 개념('소셜미디어 네트워킹')이 소셜미디어 이용·통합·학습과 어떻게 다른지 정의되지 않아 제목부터 결론까지 구성개념 타당도가 흔들린다.",
+   "suggested_fix": "핵심 개념을 정밀히 정의하거나 더 일반적인 용어로 대체",
+   "paper_topic": "교사의 SNS 활용 질적 다중방법 사례연구",
+   "applies_to": [
+    "qualitative"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.172079.2#referee-response-516345",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-189",
+   "design": "qualitative",
+   "category": "method",
+   "severity": "major",
+   "critique": "'다중방법 사례연구'라고 하면서 무엇이 사례인지(단일·다중·다지점)가 불분명하고, 자료 출처들을 어떻게 통합했는지 설명이 없어 제목·설계·증거가 정렬되지 않는다.",
+   "suggested_fix": "사례 단위와 자료 통합 방식을 명시",
+   "paper_topic": "교사의 SNS 활용 질적 다중방법 사례연구",
+   "applies_to": [
+    "qualitative"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.172079.2#referee-response-516345",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-190",
+   "design": "qualitative",
+   "category": "reporting",
+   "severity": "major",
+   "critique": "방법 서두에는 관찰·문서분석이 있다고 하고 세부 절에는 인터뷰와 개방형 설문만 있다고 해 자료수집 서술이 서로 모순된다. 실제 수행한 절차만 일관되게 보고해야 한다.",
+   "suggested_fix": "자료수집 서술을 실제 수행 내용과 일치시킴",
+   "paper_topic": "교사의 SNS 활용 질적 다중방법 사례연구",
+   "applies_to": [
+    "qualitative"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.172079.2#referee-response-516345",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-191",
+   "design": "qualitative",
+   "category": "method",
+   "severity": "major",
+   "critique": "표본 15명(학교당 1명, 5개 주)에 대해 표본 적절성(포화·정보력)과 선정 이유가 부족하고, 지역 분산이 전국 대표성을 뜻하는 것처럼 읽히지 않게 해야 한다.",
+   "suggested_fix": "표본 적절성 근거와 비대표성 명시",
+   "paper_topic": "교사의 SNS 활용 질적 다중방법 사례연구",
+   "applies_to": [
+    "qualitative"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.172079.2#referee-response-516345",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-192",
+   "design": "qualitative",
+   "category": "method",
+   "severity": "minor",
+   "critique": "예비검사에 참여한 사람이 최종 표본에 포함됐는지 밝히지 않았고, 개방형 설문의 역할과 응답 수, 빈도 문항의 처리 방식이 불명확하다.",
+   "suggested_fix": "예비 참가자 처리와 설문 역할·응답 수 보고",
+   "paper_topic": "교사의 SNS 활용 질적 다중방법 사례연구",
+   "applies_to": [
+    "qualitative"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.172079.2#referee-response-516345",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-193",
+   "design": "qualitative",
+   "category": "method",
+   "severity": "major",
+   "critique": "주제 분석이 귀납·연역·혼합 중 무엇인지, 코드 생성과 두 자료의 통합 순서를 설명해야 한다. 분석 소프트웨어 사용은 엄밀성을 보장하지 않으며, 삼각검증은 주장만 하지 말고 수렴·상충 사례로 보여야 한다.",
+   "suggested_fix": "분석 절차와 삼각검증 증거를 구체적으로 제시",
+   "paper_topic": "교사의 SNS 활용 질적 다중방법 사례연구",
+   "applies_to": [
+    "qualitative"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.172079.2#referee-response-516345",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-194",
+   "design": "qualitative",
+   "category": "reporting",
+   "severity": "minor",
+   "critique": "자료가 질적뿐인데 '다중방법'이라 부르면 부정확하다. 교사 인식에 근거한 학습 향상 주장은 한계로 강조하고 후속 검증이 필요하다.",
+   "suggested_fix": "명칭을 다자료 질적 사례로 수정, 인식 기반 한계 명시",
+   "paper_topic": "교사의 SNS 활용 질적 다중방법 사례연구",
+   "applies_to": [
+    "qualitative"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.172079.2#referee-response-446072",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-195",
+   "design": "qualitative",
+   "category": "writing",
+   "severity": "minor",
+   "critique": "인용 문헌이 오래되었고 번역투 문장이 국제 학술 기준에 못 미치며, 질적 분석 시각화가 제시되지 않았다.",
+   "suggested_fix": "최신 문헌 보강과 언어 교정, 분석 구조 시각화",
+   "paper_topic": "교사의 SNS 활용 질적 다중방법 사례연구",
+   "applies_to": [
+    "qualitative"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.172079.2#referee-response-446073",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-196",
+   "design": "qualitative",
+   "category": "method",
+   "severity": "major",
+   "critique": "조직 수준의 주장을 하면서 내부 관점을 관리자 2명에만 의존해 신뢰성과 완결성이 떨어진다. 법무·의료진·SNS 담당자 등 핵심 이해관계자가 빠진 이유를 정당화하거나 한계로 명시해야 한다.",
+   "suggested_fix": "추가 내부 참여자 확보 또는 대표성 한계를 결론에 명시",
+   "paper_topic": "병원 SNS 커뮤니케이션 질적 사례",
+   "applies_to": [
+    "qualitative"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.180694.2#referee-response-490095",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-197",
+   "design": "qualitative",
+   "category": "theory",
+   "severity": "major",
+   "critique": "자기보고·회고 진술만으로 '다크 소셜'이 인게이지먼트-구전 격차를 설명한다고 단정했으나 행동·플랫폼 자료가 없어 추측에 가깝다. 입증된 발견이 아니라 그럴듯한 해석으로 표현해야 한다.",
+   "suggested_fix": "결론 문구를 '시사한다' 수준으로 낮추고 행동 흔적 자료를 향후 과제로 제시",
+   "paper_topic": "병원 SNS 커뮤니케이션 질적 사례",
+   "applies_to": [
+    "qualitative"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.180694.2#referee-response-490095",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-198",
+   "design": "qualitative",
+   "category": "theory",
+   "severity": "major",
+   "critique": "단일 병원 사례와 소규모 질적 표본으로 이론(서사 수송, 제도 논리)을 확장했다고 주장하는 것은 과대 해석이다. 탐색적이고 맥락 한정적인 틀임을 밝혀야 한다.",
+   "suggested_fix": "이론적 기여를 탐색적·맥락 특수적으로 재서술",
+   "paper_topic": "병원 SNS 커뮤니케이션 질적 사례",
+   "applies_to": [
+    "qualitative"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.180694.2#referee-response-490095",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-199",
+   "design": "qualitative",
+   "category": "method",
+   "severity": "major",
+   "critique": "질적 코딩 과정이 불투명하다: 누가 코딩했는지, 코더 간 일치를 확인했는지, 불일치를 어떻게 해소했는지, 주제가 어떻게 도출됐는지 없어 엄밀성(의존성·확증성)을 평가할 수 없다.",
+   "suggested_fix": "코더 수·합의 절차·주제 도출 경로를 방법에 기술",
+   "paper_topic": "병원 SNS 커뮤니케이션 질적 사례",
+   "applies_to": [
+    "qualitative"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.180694.2#referee-response-490095",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-200",
+   "design": "qualitative",
+   "category": "reporting",
+   "severity": "major",
+   "critique": "제안한 점검표(QC checklist)의 효과를 실증하지 않고 승인 지연 감소 등을 주장했다. 근거 없는 처방은 향후 검증이 필요한 잠정 제안으로 재배치해야 한다.",
+   "suggested_fix": "효과 주장 삭제 또는 '검증 필요한 제안'으로 표기",
+   "paper_topic": "병원 SNS 커뮤니케이션 질적 사례",
+   "applies_to": [
+    "qualitative"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.180694.2#referee-response-490095",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-201",
+   "design": "qualitative",
+   "category": "method",
+   "severity": "major",
+   "critique": "소규모(10명) 탐색 연구라도 모집 방식, 표본이 충분하다고 본 이유, 포화나 정보력을 평가했는지를 설명해야 한다.",
+   "suggested_fix": "모집·표본 적절성·포화 판단 근거 서술",
+   "paper_topic": "병원 SNS 커뮤니케이션 질적 사례",
+   "applies_to": [
+    "qualitative"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.180694.2#referee-response-490096",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-202",
+   "design": "qualitative",
+   "category": "reporting",
+   "severity": "minor",
+   "critique": "멤버 체킹, 동료 보고(peer debriefing), 외부 검토, 감사 추적을 '했다'고만 적지 말고 실제로 어떻게 수행했는지 구체적으로 보여야 신뢰도가 확보된다.",
+   "suggested_fix": "각 신뢰성 절차의 실행 방식을 기술",
+   "paper_topic": "병원 SNS 커뮤니케이션 질적 사례",
+   "applies_to": [
+    "qualitative"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.180694.2#referee-response-490096",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-203",
+   "design": "qualitative",
+   "category": "reporting",
+   "severity": "minor",
+   "critique": "데이터 공개 진술이 모호하다: 코딩 매트릭스는 공개했으나 익명화된 전체 전사본 공개 여부가 불분명하다. 공유가 불가하면 윤리·비밀 유지 사유와 접근 수준을 명시해야 한다.",
+   "suggested_fix": "전사본 공개 여부와 사유를 데이터 가용성 진술에 명시",
+   "paper_topic": "병원 SNS 커뮤니케이션 질적 사례",
+   "applies_to": [
+    "qualitative"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.180694.2#referee-response-490096",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-204",
+   "design": "qualitative",
+   "category": "writing",
+   "severity": "minor",
+   "critique": "경험적 발견, 해석, 관리적 제언이 섞여 있어 어떤 주장이 인터뷰 자료로 직접 뒷받침되는지 구분되지 않는다. 단일 기관 맥락을 결론까지 일관되게 강조해야 한다.",
+   "suggested_fix": "발견·해석·제언을 구분하고 일반화 표현을 삼감",
+   "paper_topic": "병원 SNS 커뮤니케이션 질적 사례",
+   "applies_to": [
+    "qualitative"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.180694.2#referee-response-490096",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-205",
+   "design": "qualitative",
+   "category": "theory",
+   "severity": "minor",
+   "critique": "문헌 검토가 기술적이고 반복적이다. 무엇이 알려졌고 무엇이 부족하며 이 연구가 어떤 공백을 메우는지에 대한 비판적 종합이 필요하다.",
+   "suggested_fix": "선행연구의 비판적 종합과 연구 공백 명시",
+   "paper_topic": "병원 SNS 커뮤니케이션 질적 사례",
+   "applies_to": [
+    "qualitative"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.180694.2#referee-response-490096",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-206",
+   "design": "computational",
+   "category": "theory",
+   "severity": "major",
+   "critique": "연구 공백을 '이 플랫폼을 연구한 적이 없다'로 설정했으나 이는 방법론적 한계나 미해결 질문이 아닌 대상 변경일 뿐이다. 기존 방법을 새 대상에 적용하는 것 이상의 기여를 밝히고 최신 트랜스포머 모델 논의가 필요하다.",
+   "suggested_fix": "선행연구의 한계에 근거해 연구 공백과 기여를 재정의",
+   "paper_topic": "앱 리뷰 감성 분석(교육 앱)",
+   "applies_to": [
+    "computational"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.181728.2#referee-response-493709",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-207",
+   "design": "computational",
+   "category": "method",
+   "severity": "major",
+   "critique": "감성 라벨을 VADER가 자동 생성(기계번역 후)하고 같은 라벨로 모델을 학습·평가해 성능이 독립 검증된 사용자 감성이 아니라 VADER와의 일치도를 반영한다. 인간 주석 표본으로 검증해야 한다.",
+   "suggested_fix": "사람이 라벨링한 표본으로 타당성 검증",
+   "paper_topic": "앱 리뷰 감성 분석(교육 앱)",
+   "applies_to": [
+    "computational"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.181728.2#referee-response-493713",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-208",
+   "design": "computational",
+   "category": "stats",
+   "severity": "major",
+   "critique": "분할 전에 TF-IDF를 적용하면 데이터 누수가 생긴다. 불균형 자료에서는 층화 교차검증, 하이퍼파라미터 보고, macro-F1·균형 정확도·클래스별 재현율을 강조하고 혼동행렬과 ROC-AUC 해석을 바로잡아야 한다.",
+   "suggested_fix": "분할 후 벡터화, 불균형에 맞는 평가지표 사용",
+   "paper_topic": "앱 리뷰 감성 분석(교육 앱)",
+   "applies_to": [
+    "computational"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.181728.2#referee-response-493713",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-209",
+   "design": "computational",
+   "category": "theory",
+   "severity": "major",
+   "critique": "긍정 감성을 곧바로 '기술 수용'으로 해석했지만 수용 구성개념을 측정하지 않았다. 측정하지 않은 개념으로 해석하면 안 된다.",
+   "suggested_fix": "감성과 기술 수용을 구분해 결론 조정",
+   "paper_topic": "앱 리뷰 감성 분석(교육 앱)",
+   "applies_to": [
+    "computational"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.181728.2#referee-response-493713",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-210",
+   "design": "computational",
+   "category": "ethics",
+   "severity": "minor",
+   "critique": "그림에 식별 가능한 사용자 이름이 노출되어 있어 개인정보 보호 조치가 필요하다.",
+   "suggested_fix": "그림에서 사용자명 제거",
+   "paper_topic": "앱 리뷰 감성 분석(교육 앱)",
+   "applies_to": [
+    "computational"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.181728.2#referee-response-493713",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-211",
+   "design": "computational",
+   "category": "method",
+   "severity": "minor",
+   "critique": "감성 분석 전 기계번역을 쓰면 의미가 변해 분류에 영향을 줄 수 있다.",
+   "suggested_fix": "번역 영향 검증 또는 한계 명시",
+   "paper_topic": "앱 리뷰 감성 분석(교육 앱)",
+   "applies_to": [
+    "computational"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.181728.2#referee-response-493706",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-212",
+   "design": "survey",
+   "category": "method",
+   "severity": "minor",
+   "critique": "표본(연구 대상)을 서술하는 절에서 동의 요청, 측정의 타당도와 신뢰도 문제를 논의해야 한다. 윤리 사항과 자료원의 배치가 방법 구조와 맞지 않는다.",
+   "suggested_fix": "방법 절에 동의·타당도·신뢰도·윤리를 체계적으로 서술",
+   "paper_topic": "농산물 SNS 마케팅과 매출 회귀 설문",
+   "applies_to": [
+    "survey"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.26353.2#referee-response-73490",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-213",
+   "design": "survey",
+   "category": "reporting",
+   "severity": "minor",
+   "critique": "연구에서 얻은 모형(그림)이면 결과 절에서 먼저 논의해야 하며, 초록은 배경·목적·방법·결과·기여를 250단어 안에 간결히 담아야 한다.",
+   "suggested_fix": "결과로 도출된 모형을 결과 절에서 설명, 초록 구조화",
+   "paper_topic": "농산물 SNS 마케팅과 매출 회귀 설문",
+   "applies_to": [
+    "survey"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.26353.2#referee-response-73490",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-214",
+   "design": "survey",
+   "category": "writing",
+   "severity": "minor",
+   "critique": "경험적 문헌 검토가 선행연구를 종합하지 않고 주석 달린 목록처럼 나열되어 현재 연구와의 관련성이 보이지 않는다.",
+   "suggested_fix": "선행연구를 종합해 본 연구와 연결",
+   "paper_topic": "농산물 SNS 마케팅과 매출 회귀 설문",
+   "applies_to": [
+    "survey"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.26353.2#referee-response-76594",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-215",
+   "design": "survey",
+   "category": "reporting",
+   "severity": "minor",
+   "critique": "신뢰도 표는 잘 제시했으나 표가 지나치게 복잡하다. 이론틀을 어떻게 적용했는지가 문장상 불명확하다.",
+   "suggested_fix": "표 단순화, 이론 적용 방식 명확화",
+   "paper_topic": "농산물 SNS 마케팅과 매출 회귀 설문",
+   "applies_to": [
+    "survey"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.26353.2#referee-response-76594",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-216",
+   "design": "survey",
+   "category": "method",
+   "severity": "major",
+   "critique": "편의표집에서 접근한 인원(설문 링크 발송 수)을 밝히지 않아 응답률을 계산할 수 없고, 중독의 여섯 핵심 특성별 응답이 결과에 충분히 보고되지 않았다.",
+   "suggested_fix": "발송 수와 응답률, 특성별 결과 보고",
+   "paper_topic": "페이스북 중독 횡단 설문(네팔)",
+   "applies_to": [
+    "survey"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.26923.2#referee-response-74539",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-217",
+   "design": "survey",
+   "category": "method",
+   "severity": "major",
+   "critique": "한 의과대학 표본인데도 제목에 '네팔 인구'라고 해 일반화를 시사한다. 편의표집을 '편의 무작위 표집'이라고 부르는 것도 부정확하다.",
+   "suggested_fix": "표본 범위에 맞게 제목·표집 용어 수정",
+   "paper_topic": "페이스북 중독 횡단 설문(네팔)",
+   "applies_to": [
+    "survey"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.26923.2#referee-response-73468",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-218",
+   "design": "survey",
+   "category": "reporting",
+   "severity": "minor",
+   "critique": "결론에 이 연구의 결과가 아닌 내용이 섞여 있다. 결론은 발견에 한정해야 한다.",
+   "suggested_fix": "결론을 연구 발견으로 제한",
+   "paper_topic": "페이스북 중독 횡단 설문(네팔)",
+   "applies_to": [
+    "survey"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.26923.2#referee-response-73468",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-219",
+   "design": "survey",
+   "category": "theory",
+   "severity": "minor",
+   "critique": "서론에서 기존 문헌의 공백을 더 강조하고 중독 수준의 정의를 명확히 해야 한다.",
+   "suggested_fix": "연구 공백과 중독 수준 기준 명시",
+   "paper_topic": "페이스북 중독 횡단 설문(네팔)",
+   "applies_to": [
+    "survey"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.26923.2#referee-response-74539",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-220",
+   "design": "survey",
+   "category": "method",
+   "severity": "major",
+   "critique": "프로토콜에서 연구 시설을 6곳으로 정한 이유, 시설 간 표본 배분 방식, 직군(의사·간호사) 구분 고려 여부가 설명되지 않았다.",
+   "suggested_fix": "시설 선정과 표본 배분 근거 기술",
+   "paper_topic": "보건의료인 위험 인식 혼합 연구 프로토콜",
+   "applies_to": [
+    "survey"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.27129.2#referee-response-82187",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-221",
+   "design": "mixed",
+   "category": "method",
+   "severity": "major",
+   "critique": "연구 시설이 코로나 전담 시설인지 불분명하고 아니라면 포함·제외 기준이 필요하다. 질적 참여자 눈덩이 표집 방식도 설명이 부족하다.",
+   "suggested_fix": "전담 여부와 포함 기준, 눈덩이 표집 절차 명시",
+   "paper_topic": "보건의료인 위험 인식 혼합 연구 프로토콜",
+   "applies_to": [
+    "mixed"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.27129.2#referee-response-87598",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-222",
+   "design": "protocol",
+   "category": "reporting",
+   "severity": "minor",
+   "critique": "프로토콜의 연구 진행 상태가 '자료 수집 완료'로 되어 있으면서 다른 곳에서는 수집 예정이라고 해 서로 모순된다.",
+   "suggested_fix": "프로토콜 상태와 서술 시제를 일치시킴",
+   "paper_topic": "보건의료인 위험 인식 혼합 연구 프로토콜",
+   "applies_to": [
+    "protocol"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.27129.2#referee-response-87598",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-223",
+   "design": "survey",
+   "category": "stats",
+   "severity": "minor",
+   "critique": "유의하지 않은 요인을 '주저와 관련된 요인'처럼 서술해 혼란스럽다. 유의하지 않다면 연관이 확인되지 않았다고 쓰고 검정마다 정확한 p값을 표에 제시해야 한다.",
+   "suggested_fix": "정확한 p값 보고, 비유의 결과를 중립적으로 서술",
+   "paper_topic": "어머니 백신 주저 횡단 설문",
+   "applies_to": [
+    "survey"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.28293.3#referee-response-91978",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-224",
+   "design": "survey",
+   "category": "method",
+   "severity": "major",
+   "critique": "표본 크기 산출 근거와 목표 표본 달성 여부, 연구 가설이 제시되지 않았다.",
+   "suggested_fix": "표본 크기 계산과 가설 명시",
+   "paper_topic": "어머니 백신 주저 횡단 설문",
+   "applies_to": [
+    "survey"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.28293.3#referee-response-82849",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-225",
+   "design": "survey",
+   "category": "method",
+   "severity": "minor",
+   "critique": "자기기입식 설문에서 문해력이 낮은 응답자를 어떻게 처리했는지 밝히지 않았다. 응답 방식이 결과에 영향을 줄 수 있다.",
+   "suggested_fix": "응답 방식과 문해력 낮은 응답자 처리 기술",
+   "paper_topic": "어머니 백신 주저 횡단 설문",
+   "applies_to": [
+    "survey"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.28293.3#referee-response-82849",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-226",
+   "design": "survey",
+   "category": "theory",
+   "severity": "minor",
+   "critique": "의료기관 방문자를 표본으로 해 이미 의료 이용에 적극적인 사람이 많아 주저 비율이 낮게 나왔을 수 있고, 낮은 주저율과 실제 접종률(77%) 간 불일치를 논의하지 않았다.",
+   "suggested_fix": "표본 선택 편향과 접종률과의 괴리 논의",
+   "paper_topic": "어머니 백신 주저 횡단 설문",
+   "applies_to": [
+    "survey"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.28293.3#referee-response-82849",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-227",
+   "design": "survey",
+   "category": "reporting",
+   "severity": "minor",
+   "critique": "초록에 주저율 3.4%와 접종 거부 7.6%가 함께 나와 지표 정의가 불명확하고, 권고안이 결과에 근거하지 않는다.",
+   "suggested_fix": "지표 정의 명확화, 권고를 결과에 연결",
+   "paper_topic": "어머니 백신 주저 횡단 설문",
+   "applies_to": [
+    "survey"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.28293.3#referee-response-81112",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-228",
+   "design": "survey",
+   "category": "writing",
+   "severity": "minor",
+   "critique": "서론이 길어 연구 필요에 맞게 구체적이고 간결해야 한다.",
+   "suggested_fix": "서론 압축",
+   "paper_topic": "어머니 백신 주저 횡단 설문",
+   "applies_to": [
+    "survey"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.28293.3#referee-response-81112",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-229",
+   "design": "computational",
+   "category": "stats",
+   "severity": "minor",
+   "critique": "영향력 지표(PageRank)의 정의와 범위, 리트윗 포함 여부를 독자에게 설명하지 않았고, 결과의 p값이 무엇과 비교한 것인지 불분명하다.",
+   "suggested_fix": "지표 정의와 통계량의 비교 기준을 명확히 서술",
+   "paper_topic": "학회 트위터 영향력 요인 분석",
+   "applies_to": [
+    "computational"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.4283.1#referee-response-4941",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-230",
+   "design": "computational",
+   "category": "method",
+   "severity": "major",
+   "critique": "참여자의 60%를 분류하지 못한 것은 결론의 힘을 약화시킨다. 분류 불가 비율이 결과에 미치는 영향을 한계로 논의해야 한다.",
+   "suggested_fix": "미분류 비율의 영향과 한계를 논의",
+   "paper_topic": "학회 트위터 영향력 요인 분석",
+   "applies_to": [
+    "computational"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.4283.1#referee-response-4941",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-231",
+   "design": "computational",
+   "category": "method",
+   "severity": "major",
+   "critique": "제약회사 계정이나 금융 관련 트윗을 제외했다고 해도 기업이 유도한 트윗이 섞이지 않았다고 확신할 수 없고, 실제 환자 트윗인지 확인되지 않는다. 출처 오염 가능성을 평가해야 한다.",
+   "suggested_fix": "계정 유형 분류와 오염 가능성을 점검·보고",
+   "paper_topic": "트위터 다발경화증 치료 의견 분석",
+   "applies_to": [
+    "computational"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.5263.1#referee-response-6809",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-232",
+   "design": "computational",
+   "category": "theory",
+   "severity": "minor",
+   "critique": "신약 출시 직후의 '신기성 효과'가 트윗 빈도와 감성에 영향을 줄 수 있으나 해석에 반영되지 않았다.",
+   "suggested_fix": "출시 시점의 신기성 효과를 고려",
+   "paper_topic": "트위터 다발경화증 치료 의견 분석",
+   "applies_to": [
+    "computational"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.5263.1#referee-response-6809",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-233",
+   "design": "computational",
+   "category": "stats",
+   "severity": "minor",
+   "critique": "특정 약물 이슈가 불거진 시기를 고려한 시간 추이 분석과 약물별 빈출 단어 분석을 추가하면 감성 변화의 원인을 설명할 수 있다.",
+   "suggested_fix": "시간별 감성 추이와 키워드 분석 추가",
+   "paper_topic": "트위터 다발경화증 치료 의견 분석",
+   "applies_to": [
+    "computational"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.5263.1#referee-response-6808",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-234",
+   "design": "review",
+   "category": "stats",
+   "severity": "major",
+   "critique": "연구 방법, 주제, 환경, 기자가 서로 다른 이질적 연구들에 단일 효과를 가정하는 전통적 메타분석을 적용했고 I² 값이 매우 크다. 범위를 보여주는 주제 범위 고찰(scoping) 형식이 더 적합하다.",
+   "suggested_fix": "메타분석 대신 값의 범위를 제시·논의하는 방식 고려",
+   "paper_topic": "건강 뉴스 보도 품질 체계적 문헌고찰",
+   "applies_to": [
+    "review"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.52894.2#referee-response-90284",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-235",
+   "design": "review",
+   "category": "reporting",
+   "severity": "minor",
+   "critique": "결과 해석에 핵심인 자체 틀(IHC 핵심 개념)을 독자가 안다고 가정하고 보충자료에만 두었다. 단순화한 틀을 본문에 제시하고 서론·방법에서 틀과 분석의 관계를 설명해야 한다.",
+   "suggested_fix": "핵심 틀을 본문에 요약하고 분석에서의 역할을 서술",
+   "paper_topic": "건강 뉴스 보도 품질 체계적 문헌고찰",
+   "applies_to": [
+    "review"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.52894.2#referee-response-90284",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-236",
+   "design": "review",
+   "category": "method",
+   "severity": "minor",
+   "critique": "검색 전략이 약 2년 동안 갱신되지 않았고, 부정형 품질 기준을 긍정형으로 바꾼 재구성 과정의 복잡성이 충분히 설명되지 않았다.",
+   "suggested_fix": "검색 갱신과 기준 재구성의 세부 서술",
+   "paper_topic": "건강 뉴스 보도 품질 체계적 문헌고찰",
+   "applies_to": [
+    "review"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.52894.2#referee-response-89219",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-237",
+   "design": "review",
+   "category": "theory",
+   "severity": "minor",
+   "critique": "뉴스 기사 길이가 품질의 지표라는 가정은 선행 연구와 맞지 않는다. 포함된 연구가 서구 중심인데 '다양한 국가'라 표현한 점, 오래된 근거로 오늘의 매체 환경을 단정한 점도 수정해야 한다.",
+   "suggested_fix": "품질 지표 가정과 일반화 범위를 수정",
+   "paper_topic": "건강 뉴스 보도 품질 체계적 문헌고찰",
+   "applies_to": [
+    "review"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.52894.2#referee-response-90763",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-238",
+   "design": "review",
+   "category": "theory",
+   "severity": "minor",
+   "critique": "포함 연구들이 코로나 이전 자료여서 매체 환경이 달라졌을 수 있다. 결론에서 대중의 비판적 평가 능력 교육과 보도 개선을 대립이 아닌 병행 과제로 제시해야 한다.",
+   "suggested_fix": "시기 한계를 논의하고 결론 표현을 조정",
+   "paper_topic": "건강 뉴스 보도 품질 체계적 문헌고찰",
+   "applies_to": [
+    "review"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.52894.2#referee-response-90284",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-239",
+   "design": "review",
+   "category": "writing",
+   "severity": "minor",
+   "critique": "논문이 너무 길고 세부적이어서 독자가 끝까지 읽기 어렵다. 일부를 보충자료로 옮기고 평이한 요약을 제공해야 한다.",
+   "suggested_fix": "분량 압축과 평이한 요약 추가",
+   "paper_topic": "건강 뉴스 보도 품질 체계적 문헌고찰",
+   "applies_to": [
+    "review"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.52894.2#referee-response-90288",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-240",
+   "design": "content_analysis",
+   "category": "method",
+   "severity": "major",
+   "critique": "비판적 담론분석을 표방했으나 실제로는 권력·지배·민족주의의 언어적 구성을 다루지 않고 출현 빈도를 세는 내용분석에 가깝다. 방법 명칭을 바로잡거나 담론분석을 실제로 수행해야 한다.",
+   "suggested_fix": "방법 명칭을 실제 분석에 맞게 수정",
+   "paper_topic": "신문의 독립운동 보도 담론분석",
+   "applies_to": [
+    "content_analysis"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.53442.2#referee-response-143696",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-241",
+   "design": "content_analysis",
+   "category": "method",
+   "severity": "major",
+   "critique": "결과의 신뢰성을 위해 자료 분석 방법, 도구, 표의 수치를 어떻게 산출했는지, 타당도·신뢰도를 어떻게 확보했는지 설명이 부족하다.",
+   "suggested_fix": "분석 절차·도구·신뢰도 확보 방법 기술",
+   "paper_topic": "신문의 독립운동 보도 담론분석",
+   "applies_to": [
+    "content_analysis"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.53442.2#referee-response-145899",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-242",
+   "design": "content_analysis",
+   "category": "writing",
+   "severity": "minor",
+   "critique": "표의 내용을 문단에서 반복 설명해 논의가 중복된다. 표는 요약만 하고 해석에 집중해야 한다.",
+   "suggested_fix": "표 설명 중복 제거",
+   "paper_topic": "신문의 독립운동 보도 담론분석",
+   "applies_to": [
+    "content_analysis"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.53442.2#referee-response-143696",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-243",
+   "design": "content_analysis",
+   "category": "theory",
+   "severity": "minor",
+   "critique": "관련 선행연구를 논의에 통합하지 않아 과학적 분석이 약하고 제목도 분석 성격을 반영하지 못한다.",
+   "suggested_fix": "선행연구와 결과 비교, 제목 수정",
+   "paper_topic": "신문의 독립운동 보도 담론분석",
+   "applies_to": [
+    "content_analysis"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.53442.2#referee-response-145900",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-244",
+   "design": "review",
+   "category": "writing",
+   "severity": "minor",
+   "critique": "의견 논문의 서론이 저자의 입장을 처음부터 밝히지 않고 소제목이 질문형이라 주장이 드러나지 않는다. 약어(SOSM)가 오히려 이해를 방해하고 순서도 맞지 않는다.",
+   "suggested_fix": "입장을 서두에 명시, 소제목을 주장형으로, 불필요한 약어 제거",
+   "paper_topic": "과학자의 SNS 아웃리치 의견 논문",
+   "applies_to": [
+    "review"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.5918.2#referee-response-7923",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-245",
+   "design": "review",
+   "category": "theory",
+   "severity": "major",
+   "critique": "'과학자'를 하나의 집단으로 묶어 논의해 왜 어떤 과학자만 SNS 아웃리치를 하는지, 조직 문화의 영향 같은 세부 요인을 다루지 않는다.",
+   "suggested_fix": "분야·인구학·조직 문화 차이를 구분해 논의",
+   "paper_topic": "과학자의 SNS 아웃리치 의견 논문",
+   "applies_to": [
+    "review"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.5918.2#referee-response-7573",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-246",
+   "design": "review",
+   "category": "theory",
+   "severity": "minor",
+   "critique": "경력상 이점을 인용·승진 같은 전통적 지표로만 보고 비가시적 이익이나 협업 증가 같은 다른 효과의 측정 방법은 다루지 않았다.",
+   "suggested_fix": "비전통적 이익과 측정 방안을 논의",
+   "paper_topic": "과학자의 SNS 아웃리치 의견 논문",
+   "applies_to": [
+    "review"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.5918.2#referee-response-7573",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-247",
+   "design": "review",
+   "category": "writing",
+   "severity": "minor",
+   "critique": "긴 인용문을 블록 인용으로 구분하거나 풀어 쓰지 않으면 인용과 저자 주장이 섞여 표절성 짜깁기로 보일 수 있다.",
+   "suggested_fix": "긴 인용을 요약 또는 블록 인용 처리",
+   "paper_topic": "과학자의 SNS 아웃리치 의견 논문",
+   "applies_to": [
+    "review"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.5918.2#referee-response-7923",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-248",
+   "design": "mixed",
+   "category": "theory",
+   "severity": "minor",
+   "critique": "수업에서 트위터 사용의 효과를 주장하면서 수동적 강의가 비효과적이라는 등의 교육학적 전제를 최신 근거 없이 제시했다. 교육 문헌과의 연결이 필요하다.",
+   "suggested_fix": "전제를 뒷받침하는 최신 교육학 문헌 인용",
+   "paper_topic": "수업 내 트위터 활용 참여 효과",
+   "applies_to": [
+    "mixed"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.6272.1#referee-response-8893",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-249",
+   "design": "mixed",
+   "category": "theory",
+   "severity": "minor",
+   "critique": "효과가 트위터 자체인지 스마트폰 같은 휴대 기기와의 결합인지 구분되지 않는다. 플랫폼과 기기의 기여를 분리해 논의해야 한다.",
+   "suggested_fix": "플랫폼과 기기 효과를 구분해 논의",
+   "paper_topic": "수업 내 트위터 활용 참여 효과",
+   "applies_to": [
+    "mixed"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.6272.1#referee-response-8893",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-250",
+   "design": "survey",
+   "category": "method",
+   "severity": "major",
+   "critique": "표본 추출틀과 대상 집단(과학 커뮤니케이터인지)을 명시하지 않았고 도달 인원, 소속(대학·기업)과 직무(연구자·행정·전문 커뮤니케이터)를 수집하지 않아 해석이 어렵고 '대표적 단면'이라는 주장도 근거가 없다.",
+   "suggested_fix": "표집 목표·절차, 응답자 인구학 정보를 보고",
+   "paper_topic": "과학 커뮤니케이션 용어 인식 설문",
+   "applies_to": [
+    "survey"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.6858.2#referee-response-9682",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-251",
+   "design": "survey",
+   "category": "method",
+   "severity": "major",
+   "critique": "온라인 설문 응답자 47명은 지나치게 적어 심층 인터뷰가 더 적합할 수 있다. 수집 기간과 도달 규모, 응답률을 밝히지 않아 표본 한계를 판단할 수 없다.",
+   "suggested_fix": "응답률과 수집 기간을 보고하고 소표본 한계를 명시",
+   "paper_topic": "과학 커뮤니케이션 용어 인식 설문",
+   "applies_to": [
+    "survey"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.6858.2#referee-response-9683",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-252",
+   "design": "survey",
+   "category": "stats",
+   "severity": "major",
+   "critique": "단어구름(Wordle)은 빈도만 대략 보여주며 어간 처리도 되지 않아 엄밀한 질적 분석 도구가 아니다. 전문 질적 분석 도구와 주제분석이 필요하다.",
+   "suggested_fix": "단어구름 대신 코딩 기반 주제분석 적용",
+   "paper_topic": "과학 커뮤니케이션 용어 인식 설문",
+   "applies_to": [
+    "survey"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.6858.2#referee-response-9682",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-253",
+   "design": "survey",
+   "category": "theory",
+   "severity": "major",
+   "critique": "분석 대상 용어(아웃리치, 공중참여 등)를 선택한 근거가 없고 선행 문헌의 정의 연구를 놓쳤다. 문헌의 '참여' 개념을 대학의 참여 확대 정책과 혼동했다.",
+   "suggested_fix": "용어 선정 근거와 핵심 정의 문헌 검토 보강",
+   "paper_topic": "과학 커뮤니케이션 용어 인식 설문",
+   "applies_to": [
+    "survey"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.6858.2#referee-response-9685",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-254",
+   "design": "survey",
+   "category": "theory",
+   "severity": "minor",
+   "critique": "표본이 현업 과학자인지 전담 커뮤니케이터인지에 따라 정의가 달라질 수 있는데 이를 구분하지 않고 제도적 영향까지 일반화했다.",
+   "suggested_fix": "응답자 유형별 분석과 결론 제한",
+   "paper_topic": "과학 커뮤니케이션 용어 인식 설문",
+   "applies_to": [
+    "survey"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.6858.2#referee-response-9683",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-255",
+   "design": "survey",
+   "category": "reporting",
+   "severity": "minor",
+   "critique": "단어 빈도 비율을 제시하면서 산출 방법론을 밝히지 않았다.",
+   "suggested_fix": "빈도 비율의 산출 절차 서술",
+   "paper_topic": "과학 커뮤니케이션 용어 인식 설문",
+   "applies_to": [
+    "survey"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.6858.2#referee-response-9684",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-256",
+   "design": "content_analysis",
+   "category": "method",
+   "severity": "major",
+   "critique": "참여가 경쟁(대회) 형식 때문에 높아졌을 가능성이 있어 일반 포스터 세션과의 비교가 편향될 수 있다. 경쟁 요소의 영향을 고려해야 한다.",
+   "suggested_fix": "경쟁 형식이 참여에 미친 영향을 논의",
+   "paper_topic": "트위터 포스터 학술대회 사례 연구",
+   "applies_to": [
+    "content_analysis"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.6992.3#referee-response-11113",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-257",
+   "design": "content_analysis",
+   "category": "method",
+   "severity": "major",
+   "critique": "트윗 내용에 대한 질적 분석이 없어 교류의 깊이(질문·답변, 단순 인정 표현의 비율)를 알 수 없다. 대화 구성 분석이나 참여자 피드백 수집이 필요하다.",
+   "suggested_fix": "트윗 표본의 내용 분석과 참여자 의견 수집",
+   "paper_topic": "트위터 포스터 학술대회 사례 연구",
+   "applies_to": [
+    "content_analysis"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.6992.3#referee-response-11113",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-258",
+   "design": "content_analysis",
+   "category": "theory",
+   "severity": "minor",
+   "critique": "'용이한 지식 교환, 이동 불필요, 탄소 저감'은 트위터라는 매체의 특성일 뿐 이 행사의 성공 증거가 되지 못한다. 성공 결론의 근거가 부족하다.",
+   "suggested_fix": "매체 특성과 활동의 성과를 구분해 결론을 제한",
+   "paper_topic": "트위터 포스터 학술대회 사례 연구",
+   "applies_to": [
+    "content_analysis"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.6992.3#referee-response-11113",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-259",
+   "design": "content_analysis",
+   "category": "reporting",
+   "severity": "minor",
+   "critique": "표 설명의 '잠재적으로 4500회 이상 조회'에서 '잠재적'의 의미와 그림의 'Reach', 'Tweets', 'Impressions' 지표 간 관계가 불명확하다.",
+   "suggested_fix": "지표 정의를 캡션에 명시",
+   "paper_topic": "트위터 포스터 학술대회 사례 연구",
+   "applies_to": [
+    "content_analysis"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.6992.3#referee-response-11359",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-260",
+   "design": "qualitative",
+   "category": "theory",
+   "severity": "major",
+   "critique": "서론에 제시한 이론(연결주의)이 논의까지 이어지지 않는 등 이론적 틀이 일관되지 않다. 소수 이론을 골라 깊이 있게 논증해야 한다.",
+   "suggested_fix": "이론을 선별해 서론-논의에 걸쳐 일관되게 적용",
+   "paper_topic": "SNS 기반 PBL 약한·강한 유대 전문가",
+   "applies_to": [
+    "qualitative"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.73210.2#referee-response-97802",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-261",
+   "design": "qualitative",
+   "category": "method",
+   "severity": "major",
+   "critique": "전문가 역할을 어떻게 식별·코딩했는지 예시가 없고 '일부 집단의 설명이 더 통찰적'이라는 주장에 근거(왜, 어떻게)가 없다. 재현 가능성을 위해 분석 투명성이 필요하다.",
+   "suggested_fix": "코딩 사례와 판단 근거를 제시",
+   "paper_topic": "SNS 기반 PBL 약한·강한 유대 전문가",
+   "applies_to": [
+    "qualitative"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.73210.2#referee-response-97802",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-262",
+   "design": "qualitative",
+   "category": "ethics",
+   "severity": "minor",
+   "critique": "페이스북으로 전문가와 학생 상호작용을 연구했으나 계정이 없는 전문가, 직업적 사용 등 윤리 쟁점을 다루지 않았다.",
+   "suggested_fix": "SNS 활용에 따른 윤리 고려 기술",
+   "paper_topic": "SNS 기반 PBL 약한·강한 유대 전문가",
+   "applies_to": [
+    "qualitative"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.73210.2#referee-response-97802",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-263",
+   "design": "qualitative",
+   "category": "method",
+   "severity": "minor",
+   "critique": "폐쇄형 SNS 집단 3개를 어떻게 구성하고 관찰·관리했는지 설명이 부족하다.",
+   "suggested_fix": "집단 구성과 모니터링 절차 설명",
+   "paper_topic": "SNS 기반 PBL 약한·강한 유대 전문가",
+   "applies_to": [
+    "qualitative"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.73210.2#referee-response-97803",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-264",
+   "design": "qualitative",
+   "category": "method",
+   "severity": "major",
+   "critique": "학생이 전문가를 직접 고르게 한 설계가 유대 강도와 혼입될 수 있다. 연구자 배정 등 집단 구성 방식의 논리를 설명하고 설계 대안을 논의해야 한다.",
+   "suggested_fix": "전문가 선정 방식의 영향과 대안 설계 논의",
+   "paper_topic": "SNS 기반 PBL 약한·강한 유대 전문가",
+   "applies_to": [
+    "qualitative"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.73210.2#referee-response-97807",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-265",
+   "design": "qualitative",
+   "category": "theory",
+   "severity": "major",
+   "critique": "유동·결정 지능 같은 이론 개념을 짧은 논문에서 추가하면 의도치 않은 함의가 생기고 핵심 기여가 흐려진다. 개념을 절제하고 어떻게 코딩했는지 인용으로 입증해야 한다.",
+   "suggested_fix": "개념을 줄이고 코딩 근거를 발췌로 제시",
+   "paper_topic": "SNS 기반 PBL 약한·강한 유대 전문가",
+   "applies_to": [
+    "qualitative"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.73210.2#referee-response-97804",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-266",
+   "design": "qualitative",
+   "category": "theory",
+   "severity": "major",
+   "critique": "제도 수준(학술 의료센터) 틀을 내세우면서 실제 자료는 응급의학과 의사 16명 인터뷰뿐이어서 일반화가 어렵다. 연구 틀을 특정 집단의 인식 연구로 한정해야 한다.",
+   "suggested_fix": "연구 범위를 표본이 대표하는 집단의 인식으로 한정",
+   "paper_topic": "의사의 기관 SNS 도입 인식 질적 연구",
+   "applies_to": [
+    "qualitative"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.73439.2#referee-response-99753",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-267",
+   "design": "qualitative",
+   "category": "theory",
+   "severity": "major",
+   "critique": "기관의 커뮤니케이션 전담팀·SNS 정책 같은 맥락 정보가 서론과 논의에 없어 결과가 다른 기관 구조에 시사하는 바가 불분명하다.",
+   "suggested_fix": "조직 맥락과 정책을 설명하고 함의의 범위를 논의",
+   "paper_topic": "의사의 기관 SNS 도입 인식 질적 연구",
+   "applies_to": [
+    "qualitative"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.73439.2#referee-response-99753",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-268",
+   "design": "survey",
+   "category": "stats",
+   "severity": "major",
+   "critique": "셀 빈도가 작은 2×5 표에 카이제곱을 쓰고 리커트 척도를 범주형으로 다뤘다. 적절한 검정(t검정 또는 이항 로지스틱 회귀)으로 재분석해야 한다.",
+   "suggested_fix": "분석 방법을 자료 구조에 맞게 변경",
+   "paper_topic": "의료인 코로나 백신 주저 횡단 설문",
+   "applies_to": [
+    "survey"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.74575.6#referee-response-169458",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-269",
+   "design": "survey",
+   "category": "stats",
+   "severity": "major",
+   "critique": "표 3이 어떤 회귀인지, 종속변수가 무엇인지, 베타계수가 없다. 이변량 분석이라 부르면서 p값이 하나뿐이고 다변량 분석표도 없다.",
+   "suggested_fix": "종속변수·회귀 유형·계수를 표에 명시",
+   "paper_topic": "의료인 코로나 백신 주저 횡단 설문",
+   "applies_to": [
+    "survey"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.74575.6#referee-response-167816",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-270",
+   "design": "survey",
+   "category": "method",
+   "severity": "minor",
+   "critique": "편의표집이라면서 눈덩이 표집을 어떻게 검증했는지 불분명하고 척도의 타당도·신뢰도(알파)를 보고하지 않았다. 없다면 한계로 적어야 한다.",
+   "suggested_fix": "표집 방식을 명확히 하고 신뢰도를 보고",
+   "paper_topic": "의료인 코로나 백신 주저 횡단 설문",
+   "applies_to": [
+    "survey"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.74575.6#referee-response-161441",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-271",
+   "design": "survey",
+   "category": "method",
+   "severity": "major",
+   "critique": "최소 표본 크기 산정과 포함·제외 기준이 없으면 선택 편향을 평가할 수 없고, 급변하는 백신 정책 시기(2021년 4월)에 수집한 자료가 결론에 미치는 영향도 논의해야 한다.",
+   "suggested_fix": "표본 산정·선정 기준과 시기 한계를 명시",
+   "paper_topic": "의료인 코로나 백신 주저 횡단 설문",
+   "applies_to": [
+    "survey"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.74575.6#referee-response-148319",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-272",
+   "design": "survey",
+   "category": "reporting",
+   "severity": "minor",
+   "critique": "연구 대상이 의료인인데 방법에서 '모든 성인'이라 써 혼동을 준다. 제목에 측정한 '의향' 개념이 빠졌고 통계 기준일을 밝혀야 한다.",
+   "suggested_fix": "대상 정의와 제목·통계 기준일 정정",
+   "paper_topic": "의료인 코로나 백신 주저 횡단 설문",
+   "applies_to": [
+    "survey"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.74575.6#referee-response-119369",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-273",
+   "design": "content_analysis",
+   "category": "theory",
+   "severity": "major",
+   "critique": "선행연구 검토, 사례 분석, 대응책 절이 서로 연결되지 않고 보고서처럼 발견을 나열한다. 분석한 가해 유형이 대응책 논의에 활용되지 않았고 대응책 서술이 실증 분석과 무관하게 길다.",
+   "suggested_fix": "분석 결과에서 대응책을 도출하도록 구성하고 무관한 서술은 축소",
+   "paper_topic": "온라인 괴롭힘 일본 트위터 사례 분석",
+   "applies_to": [
+    "content_analysis"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.74657.2#referee-response-100521",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-274",
+   "design": "content_analysis",
+   "category": "theory",
+   "severity": "major",
+   "critique": "선행연구의 한계와 연구 질문이 명시되지 않고 현황 서술에 그친다. 연구 공백과 연구 질문을 별도로 두고, 본 분석과 직접 관련된 가해자 분석 연구를 검토해야 한다.",
+   "suggested_fix": "연구 공백과 연구 질문을 명시하고 관련 선행연구를 보강",
+   "paper_topic": "온라인 괴롭힘 일본 트위터 사례 분석",
+   "applies_to": [
+    "content_analysis"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.74657.2#referee-response-100521",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-275",
+   "design": "content_analysis",
+   "category": "method",
+   "severity": "major",
+   "critique": "방법과 결과가 한 절에 섞여 있고 핵심 발견인 3층 분류가 '인용 리트윗 관계 분석'이라고만 되어 있어 어떻게 도출했는지 알 수 없다.",
+   "suggested_fix": "방법과 결과를 분리하고 분류 절차를 상세히 기술",
+   "paper_topic": "온라인 괴롭힘 일본 트위터 사례 분석",
+   "applies_to": [
+    "content_analysis"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.74657.2#referee-response-100521",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-276",
+   "design": "content_analysis",
+   "category": "method",
+   "severity": "major",
+   "critique": "단일 사례만으로 괴롭힘 유형 패턴을 일반화하기 어렵다. 강건성을 위해 사례를 추가하거나 단일 사례의 한계를 명시해야 한다.",
+   "suggested_fix": "추가 사례 분석 또는 한계 명시",
+   "paper_topic": "온라인 괴롭힘 일본 트위터 사례 분석",
+   "applies_to": [
+    "content_analysis"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.74657.2#referee-response-100521",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-277",
+   "design": "content_analysis",
+   "category": "method",
+   "severity": "minor",
+   "critique": "특정 표현(예: '감정적이 되지 마라')을 곧바로 성차별 발언으로 코딩한 기준이 불분명하다. 같은 표현이 남성에게도 쓰이므로 코딩 규칙의 일관성이 필요하다.",
+   "suggested_fix": "코딩 기준과 맥락 판단 규칙을 명시",
+   "paper_topic": "온라인 괴롭힘 일본 트위터 사례 분석",
+   "applies_to": [
+    "content_analysis"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.74657.2#referee-response-100521",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-278",
+   "design": "content_analysis",
+   "category": "theory",
+   "severity": "minor",
+   "critique": "여러 매체에서 괴롭힘이 일어난다고 모델을 제시하면서 실제 분석은 트위터 한 곳뿐이어서 모델과 자료가 맞지 않는다.",
+   "suggested_fix": "모델 설명을 분석 범위에 맞게 조정",
+   "paper_topic": "온라인 괴롭힘 일본 트위터 사례 분석",
+   "applies_to": [
+    "content_analysis"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.74657.2#referee-response-100521",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-279",
+   "design": "survey",
+   "category": "stats",
+   "severity": "major",
+   "critique": "횡단 설문에서 '예측 요인(predictors)'이라는 표현은 인과·예측을 시사해 설계가 지지하지 못한다. '연관된 요인'으로 표현해야 한다.",
+   "suggested_fix": "예측 → 연관 표현으로 수정",
+   "paper_topic": "부모 백신 주저 횡단 설문",
+   "applies_to": [
+    "survey"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.76181.2#referee-response-120978",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-280",
+   "design": "survey",
+   "category": "method",
+   "severity": "major",
+   "critique": "사용한 주저 측정 도구의 이름·타당화 여부(해당 인구집단·문화권)와 내적 일관성(Cronbach 알파) 검증 방법이 보고되지 않았다.",
+   "suggested_fix": "도구 출처, 현지 타당화, 신뢰도 계수 보고",
+   "paper_topic": "부모 백신 주저 횡단 설문",
+   "applies_to": [
+    "survey"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.76181.2#referee-response-120978",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-281",
+   "design": "survey",
+   "category": "method",
+   "severity": "major",
+   "critique": "표본 추출 방식이 불명확하다: 시장·병원·역 등에서 무작위로 어떻게 골랐는지, 표집틀이 있었는지, 선정·제외 기준과 표본 크기 공식이 없다.",
+   "suggested_fix": "표집틀·추출 절차·표본 크기 산식 보고",
+   "paper_topic": "부모 백신 주저 횡단 설문",
+   "applies_to": [
+    "survey"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.76181.2#referee-response-120976",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-282",
+   "design": "survey",
+   "category": "stats",
+   "severity": "major",
+   "critique": "네 단계 응답을 이분화한 근거와 서열형 변수의 분석 방법, 모든 변수를 회귀모형에 투입한 이유가 설명되지 않았다.",
+   "suggested_fix": "이분화·변수 선택의 근거와 선행 사례 제시",
+   "paper_topic": "부모 백신 주저 횡단 설문",
+   "applies_to": [
+    "survey"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.76181.2#referee-response-120976",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-283",
+   "design": "survey",
+   "category": "reporting",
+   "severity": "minor",
+   "critique": "초록 결과에 오즈비와 신뢰구간 수치가 없고, 연구 대상 정의(부모 연령 기준, 한쪽 부모만 응답한 경우)가 모호하다.",
+   "suggested_fix": "초록에 효과 크기와 CI 포함, 대상 정의 명료화",
+   "paper_topic": "부모 백신 주저 횡단 설문",
+   "applies_to": [
+    "survey"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.76181.2#referee-response-120976",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-284",
+   "design": "survey",
+   "category": "reporting",
+   "severity": "minor",
+   "critique": "설문지(원어와 번역본)를 보충자료로 제공하고 응답 언어와 지역별(권역) 차이를 보여주면 해석과 재현이 쉬워진다.",
+   "suggested_fix": "문항 원본과 권역별 결과 공개",
+   "paper_topic": "부모 백신 주저 횡단 설문",
+   "applies_to": [
+    "survey"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.76181.2#referee-response-120976",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-285",
+   "design": "survey",
+   "category": "stats",
+   "severity": "minor",
+   "critique": "표에서 p=0.000 대신 p<0.001로 쓰고 소수점 앞 0을 표기하는 등 통계 표기 규칙을 지켜야 한다.",
+   "suggested_fix": "p값·소수 표기 규칙 준수",
+   "paper_topic": "부모 백신 주저 횡단 설문",
+   "applies_to": [
+    "survey"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.76181.2#referee-response-121413",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-286",
+   "design": "survey",
+   "category": "method",
+   "severity": "minor",
+   "critique": "백신 접종 권고 연령(12~17세)과 달리 표본의 78% 이상이 12세 미만 자녀 부모라는 불일치에 대한 정당화가 필요하다.",
+   "suggested_fix": "표본 구성과 연구 질문의 부합을 논의",
+   "paper_topic": "부모 백신 주저 횡단 설문",
+   "applies_to": [
+    "survey"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.76181.2#referee-response-121413",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-287",
+   "design": "survey",
+   "category": "reporting",
+   "severity": "minor",
+   "critique": "결과 변수들(자녀·부모 연령, 소득, 직업 등)의 범주를 구체적으로 보고하고, 고소득국만이 아닌 유사 환경의 선행 사례를 서론에 제시해야 한다.",
+   "suggested_fix": "인구통계 범주 구체화, 비교 가능한 연구 인용",
+   "paper_topic": "부모 백신 주저 횡단 설문",
+   "applies_to": [
+    "survey"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.76181.2#referee-response-120978",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-288",
+   "design": "survey",
+   "category": "method",
+   "severity": "major",
+   "critique": "설문을 연구자 본인의 SNS 계정으로 배포해 응답자가 이미 과학에 관심이 높은 집단일 수 있고 온라인 참여 선호가 과대 추정될 수 있다. '일반 대중'이라 부르려면 이 선택 편향을 다뤄야 한다.",
+   "suggested_fix": "표집 편향과 대표성 한계를 결과 해석에 반영",
+   "paper_topic": "과학 커뮤니케이션 대중 선호 설문",
+   "applies_to": [
+    "survey"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.8815.1#referee-response-14240",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-289",
+   "design": "survey",
+   "category": "stats",
+   "severity": "minor",
+   "critique": "소규모 표본이라도 결과에 간단한 통계 분석을 적용해 선호 차이를 뒷받침하면 신뢰가 높아진다.",
+   "suggested_fix": "가능한 범위의 추론통계 추가",
+   "paper_topic": "과학 커뮤니케이션 대중 선호 설문",
+   "applies_to": [
+    "survey"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.8815.1#referee-response-14240",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-290",
+   "design": "survey",
+   "category": "method",
+   "severity": "minor",
+   "critique": "온라인 참여 선호를 해석하려면 응답자가 과학 축제 등을 접할 기회(지리적 분포)가 있었는지가 필요하다. 지역과 선호의 관련을 확인해야 한다.",
+   "suggested_fix": "응답자 지역과 행사 접근성을 변수로 점검",
+   "paper_topic": "과학 커뮤니케이션 대중 선호 설문",
+   "applies_to": [
+    "survey"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.8815.1#referee-response-14242",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-291",
+   "design": "survey",
+   "category": "reporting",
+   "severity": "minor",
+   "critique": "예비 소규모 연구라는 성격을 서술에 분명히 하고 문항 선택 근거를 밝혀야 한다.",
+   "suggested_fix": "예비 연구임을 명시하고 문항 선정 근거를 서술",
+   "paper_topic": "과학 커뮤니케이션 대중 선호 설문",
+   "applies_to": [
+    "survey"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.8815.1#referee-response-14241",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-292",
+   "design": "review",
+   "category": "theory",
+   "severity": "major",
+   "critique": "의견 논문이 '목표 지향 과학 커뮤니케이션'을 말하면서 목표와 성과가 무엇인지, 청중을 어떻게 파악하고 도달을 측정할지 정하지 않았다. 핵심 질문을 제시해야 한다.",
+   "suggested_fix": "목표·청중·측정 질문을 구체적으로 제시",
+   "paper_topic": "영국 과학 커뮤니케이션 장기 계획 의견 논문",
+   "applies_to": [
+    "review"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.9079.2#referee-response-18349",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-293",
+   "design": "review",
+   "category": "theory",
+   "severity": "major",
+   "critique": "성공 사례를 열거했으나 왜 우수한지 효과를 설명하지 않았고 장점과 장벽이 자명하고 새롭지 않다. 근거와 새로운 논점이 필요하다.",
+   "suggested_fix": "사례의 성과 근거를 제시하고 차별적 기여를 명확히",
+   "paper_topic": "영국 과학 커뮤니케이션 장기 계획 의견 논문",
+   "applies_to": [
+    "review"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.9079.2#referee-response-18646",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-294",
+   "design": "review",
+   "category": "theory",
+   "severity": "major",
+   "critique": "영국 맥락의 구체적 경험·모범 사례가 없고 일반적 서술에 그쳐 초점이 불분명하다. 독자(펀더, 과학자)도 정해지지 않았다.",
+   "suggested_fix": "대상 독자와 초점을 정하고 구체 사례 제시",
+   "paper_topic": "영국 과학 커뮤니케이션 장기 계획 의견 논문",
+   "applies_to": [
+    "review"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.9079.2#referee-response-14993",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-295",
+   "design": "review",
+   "category": "writing",
+   "severity": "minor",
+   "critique": "인용이 부족하고 주장이 모호하며 개념 모형이나 검증 가능한 가설이 없어 실행 가능한 제안으로 이어지지 않는다.",
+   "suggested_fix": "인용 보강과 개념 모형 제시",
+   "paper_topic": "영국 과학 커뮤니케이션 장기 계획 의견 논문",
+   "applies_to": [
+    "review"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.9079.2#referee-response-15848",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-296",
+   "design": "review",
+   "category": "theory",
+   "severity": "minor",
+   "critique": "다른 중요한 장벽(정치적 의제, 학문 교육과정, 동료 지지)을 다루지 않고 두 가지로 한정했다.",
+   "suggested_fix": "누락된 장벽을 논의에 추가",
+   "paper_topic": "영국 과학 커뮤니케이션 장기 계획 의견 논문",
+   "applies_to": [
+    "review"
+   ],
+   "source_url": "https://doi.org/10.12688/f1000research.9079.2#referee-response-18348",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-297",
+   "design": "mixed",
+   "category": "method",
+   "severity": "major",
+   "critique": "표본이 매우 작아 외적 타당도가 없는데도 더 깊은 중재 자료로 '왜'를 설명하지 못했다. 아바타 선택 같은 행동의 이유를 규명할 질적 자료가 필요하다.",
+   "suggested_fix": "심층 자료로 행동 이유를 보강하고 일반화를 제한",
+   "paper_topic": "청소년 건강 정보 태블릿 게임 파일럿",
+   "applies_to": [
+    "mixed"
+   ],
+   "source_url": "https://gatesopenresearch.org/articles/2-20/v1#referee-response-26546",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-298",
+   "design": "mixed",
+   "category": "reporting",
+   "severity": "minor",
+   "critique": "포커스그룹 참여자 정보(집단별 인원, 연령, 성별, 역할)와 게임 커리큘럼에 사용한 도구를 상세히 밝히지 않아 개입의 내용을 이해하기 어렵다. 성(sex)과 젠더 용어도 구분해 써야 한다.",
+   "suggested_fix": "참여자 특성과 개입 구성요소를 상세히 보고",
+   "paper_topic": "청소년 건강 정보 태블릿 게임 파일럿",
+   "applies_to": [
+    "mixed"
+   ],
+   "source_url": "https://gatesopenresearch.org/articles/2-20/v1#referee-response-26461",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-299",
+   "design": "mixed",
+   "category": "method",
+   "severity": "minor",
+   "critique": "126개 학교 중 11개를 편의표집으로 골랐다는 점이 선택 편향의 한계로 논의되지 않았다.",
+   "suggested_fix": "편의표집의 선택 편향을 한계로 명시",
+   "paper_topic": "청소년 건강 정보 태블릿 게임 파일럿",
+   "applies_to": [
+    "mixed"
+   ],
+   "source_url": "https://gatesopenresearch.org/articles/2-20/v1#referee-response-26461",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  },
+  {
+   "id": "RX-300",
+   "design": "mixed",
+   "category": "theory",
+   "severity": "minor",
+   "critique": "효과 연구를 위한 후속 대규모 종단 설계에는 보급·실행 틀을 함께 마련해야 한다.",
+   "suggested_fix": "후속 연구에서 효과 평가와 실행 틀을 구상",
+   "paper_topic": "청소년 건강 정보 태블릿 게임 파일럿",
+   "applies_to": [
+    "mixed"
+   ],
+   "source_url": "https://gatesopenresearch.org/articles/2-20/v1#referee-response-26461",
+   "license": "CC BY 4.0",
+   "accessed": "2026-10-23",
+   "verification": "fetched"
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+[
+  {
+    "title": "EXAMPLE - DELETE: 지역 뉴스 이용 연구",
+    "authors": [
+      "가상 저자 A",
+      "가상 저자 B"
+    ],
+    "year": 2024,
+    "journal": "가상 미디어 학술지",
+    "doi": "",
+    "keywords": [
+      "지역 뉴스",
+      "시민 참여"
+    ],
+    "abstract": "지역 뉴스 이용과 시민 참여의 관계를 살펴본 가상 연구입니다.",
+    "research_questions": [
+      "지역 뉴스 이용 빈도는 시민 참여와 관련되는가?"
+    ],
+    "hypotheses": [
+      "지역 뉴스 이용 빈도가 높을수록 시민 참여가 활발할 것이다."
+    ],
+    "theories": [
+      "이용과 충족 이론"
+    ],
+    "methods": [
+      "설문조사"
+    ],
+    "sample": "가상 응답자 200명",
+    "findings": [
+      "뉴스 이용 빈도와 시민 참여 사이에 양의 관계가 나타났다."
+    ],
+    "limitations": [
+      "표본이 한 지역에 한정됐다."
+    ],
+    "source_url": "https://example.org/papers/local-news",
+    "license_note": "양식의 가짜 예시"
+  },
+  {
+    "title": "EXAMPLE - DELETE: 짧은 영상의 댓글 연구",
+    "authors": "가상 저자 C",
+    "year": 2025,
+    "journal": "가상 커뮤니케이션 학술지",
+    "doi": "",
+    "keywords": "짧은 영상, 댓글",
+    "abstract": "짧은 영상에 달린 댓글 유형을 살펴본 가상 연구입니다.",
+    "research_questions": [
+      "어떤 댓글 유형이 자주 나타나는가?"
+    ],
+    "hypotheses": [],
+    "theories": [],
+    "methods": [
+      "내용 분석"
+    ],
+    "sample": "가상 댓글 500건",
+    "findings": [
+      "질문과 경험 공유가 반복해서 나타났다."
+    ],
+    "limitations": [
+      "한 플랫폼만 분석했다."
+    ],
+    "source_url": "https://example.org/papers/short-videos",
+    "license_note": "양식의 가짜 예시"
+  }
+]

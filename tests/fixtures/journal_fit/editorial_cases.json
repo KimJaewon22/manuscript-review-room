@@ -1,0 +1,122 @@
+[
+  {
+    "id": "trust",
+    "title": "뉴스를 신뢰하는 조건과 뉴스 이용",
+    "abstract": "뉴스 이용 빈도와 신뢰의 관련성을 분석하였다.",
+    "methods": "응답자 설문으로 매개효과를 검증했다.",
+    "plausible": [
+      "kjjcs",
+      "kjbtr",
+      "media-society"
+    ],
+    "reason": "뉴스 이용과 신뢰 및 수용자 효과를 다루는 후보."
+  },
+  {
+    "id": "advertising",
+    "title": "광고 공개와 소비자 태도",
+    "abstract": "광고의 설득과 구매의도를 분석했다.",
+    "methods": "무작위 배정 실험으로 광고 메시지를 비교했다.",
+    "plausible": [
+      "kjapr",
+      "advertising-research",
+      "practical-ad-pr"
+    ],
+    "reason": "광고 설득 연구 및 광고 실무를 다루는 후보."
+  },
+  {
+    "id": "platform",
+    "title": "유튜브 플랫폼의 알고리즘",
+    "abstract": "알고리즘 추천과 댓글 노출을 연구했다.",
+    "methods": "API 데이터를 수집해 플랫폼 로그를 분석했다.",
+    "plausible": [
+      "jcas",
+      "kjjcs",
+      "comm-theories"
+    ],
+    "reason": "플랫폼 이용과 기술에 관한 미디어 연구 및 이론 후보."
+  },
+  {
+    "id": "speech",
+    "title": "문화 간 커뮤니케이션과 대화",
+    "abstract": "상호작용에서 드러나는 소통을 분석했다.",
+    "methods": "심층면접 자료를 주제 분석했다.",
+    "plausible": [
+      "speech-media",
+      "communication-studies",
+      "comm-theories"
+    ],
+    "reason": "대화와 문화 간 소통 또는 커뮤니케이션 이론을 다루는 후보."
+  },
+  {
+    "id": "misinformation",
+    "title": "허위정보의 정치적 효과와 여론",
+    "abstract": "선거 뉴스에 대한 정치적 태도를 조사했다.",
+    "methods": "전국 온라인 설문조사를 실시했다.",
+    "plausible": [
+      "political-communication",
+      "kjjcs",
+      "media-society"
+    ],
+    "reason": "정치적 여론 및 뉴스의 미디어 효과를 다루는 후보."
+  },
+  {
+    "id": "broadcast",
+    "title": "방송과 텔레비전 수용자의 인식",
+    "abstract": "텔레비전 이용과 방송 태도를 살폈다.",
+    "methods": "방송 이용자를 대상으로 설문조사를 수행했다.",
+    "plausible": [
+      "kjbts",
+      "kjbtr",
+      "kjjcs"
+    ],
+    "reason": "방송 이용 및 수용자 인식 분야의 후보."
+  },
+  {
+    "id": "gender",
+    "title": "미디어 젠더와 문화에서 본 영화의 재현",
+    "abstract": "영상에서 젠더 재현 방식을 살폈다.",
+    "methods": "선정한 장면을 질적 내용분석으로 읽었다.",
+    "plausible": [
+      "media-gender-culture",
+      "visual-culture",
+      "media-society"
+    ],
+    "reason": "젠더화한 영상 문화 및 사회적 맥락과 관련된 후보."
+  },
+  {
+    "id": "policy",
+    "title": "통신정책과 디지털 플랫폼의 공공성",
+    "abstract": "영상 플랫폼의 서비스 규제를 비교했다.",
+    "methods": "정책 문서 사례를 비교 분석했다.",
+    "plausible": [
+      "telecom-policy",
+      "media-economics",
+      "kjbtr"
+    ],
+    "reason": "통신과 미디어 산업 정책을 다루는 후보."
+  },
+  {
+    "id": "contents",
+    "title": "웹툰 원작 디지털 콘텐츠와 애니메이션",
+    "abstract": "매체 전환에 따른 서사와 캐릭터를 살폈다.",
+    "methods": "사례를 선정해 장면의 변화를 질적으로 분석했다.",
+    "plausible": [
+      "culture-contents",
+      "animation-studies",
+      "global-cultural-contents"
+    ],
+    "reason": "문화콘텐츠 및 애니메이션 제작물과 직접 관련된 후보."
+  },
+  {
+    "id": "law",
+    "title": "언론의 저작권과 뉴스 인용",
+    "abstract": "언론 보도에서 인용의 법적 요건을 따졌다.",
+    "methods": "공개 판결례를 비교했다.",
+    "plausible": [
+      "media-law",
+      "kjci",
+      "kjjcs"
+    ],
+    "reason": "미디어 법제와 언론 관행을 다루는 후보. 법학적 접근에는 언론과 법을 우선 고려."
+  }
+]

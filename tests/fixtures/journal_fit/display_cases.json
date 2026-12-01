@@ -1,0 +1,10 @@
+{
+  "scope_empty_profile_terms": ["news trust", "survey"],
+  "constraint_values": {
+    "fields": ["media-effects-journalism", "platform-algorithm"],
+    "word_limit": null,
+    "unverified": ["submission_url", "abstract_limit"]
+  },
+  "small_score_gap": 0.3,
+  "method_score": 0
+}

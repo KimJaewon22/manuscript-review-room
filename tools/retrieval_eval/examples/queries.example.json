@@ -1,0 +1,5 @@
+[
+  {"id": "ex1", "query": "소셜미디어 뉴스 이용과 정치 참여", "relevant": ["10.0000/example.1"], "note": "EXAMPLE - DELETE"},
+  {"id": "ex2", "query": "자살 보도 모방 자살 효과", "relevant": ["가짜 논문 제목|2020"], "note": "EXAMPLE - DELETE"},
+  {"id": "ex3", "query": "TF-IDF 어휘 분석 방법", "relevant": ["10.0000/example.3", "가짜 논문 B|2018"], "note": "EXAMPLE - DELETE"}
+]

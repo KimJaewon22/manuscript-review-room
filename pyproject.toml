@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "media-paper-review"
+version = "0.1.0"
+description = "Local-only multi-agent review for media research papers"
+requires-python = ">=3.9"
+dependencies = ["pypdf>=4.0,<7"]
+
+[tool.setuptools.packages.find]
+include = ["media_review*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.setuptools.package-data]
+"media_review.knowledge" = ["*.json"]

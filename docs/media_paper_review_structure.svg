@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1200" viewBox="0 0 1600 1200">
+  <defs>
+    <style>
+      .bg { fill:#f6f7f4; }
+      .title { font:700 42px 'Malgun Gothic',sans-serif; fill:#17231f; }
+      .subtitle { font:400 18px 'Malgun Gothic',sans-serif; fill:#667085; }
+      .box { fill:#fff; stroke:#d9dfdb; stroke-width:2; rx:16; }
+      .box-green { fill:#edf5f1; stroke:#8eb7a5; stroke-width:2; rx:16; }
+      .box-dark { fill:#17231f; stroke:#17231f; stroke-width:2; rx:16; }
+      .head { font:700 22px 'Malgun Gothic',sans-serif; fill:#18202b; }
+      .head-light { font:700 22px 'Malgun Gothic',sans-serif; fill:#fff; }
+      .text { font:400 16px 'Malgun Gothic',sans-serif; fill:#475467; }
+      .text-light { font:400 16px 'Malgun Gothic',sans-serif; fill:#dbe7e1; }
+      .mono { font:500 15px Consolas,'Malgun Gothic',monospace; fill:#344054; }
+      .small { font:400 14px 'Malgun Gothic',sans-serif; fill:#667085; }
+      .arrow { stroke:#6e8f82; stroke-width:3; fill:none; marker-end:url(#arrow); }
+      .line { stroke:#c3cec8; stroke-width:2; fill:none; }
+    </style>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#6e8f82"/>
+    </marker>
+  </defs>
+
+  <rect class="bg" width="1600" height="1200"/>
+  <text class="title" x="80" y="76">Media Paper Review · 프로젝트 구조</text>
+  <text class="subtitle" x="80" y="108">로컬 전용 미디어 연구 논문 검토 멀티 에이전트 시스템</text>
+
+  <!-- Input -->
+  <rect class="box-dark" x="80" y="155" width="310" height="145" rx="16"/>
+  <text class="head-light" x="110" y="195">입력 및 인터페이스</text>
+  <text class="text-light" x="110" y="230">비공개 PDF</text>
+  <text class="mono" x="110" y="258" fill="#dbe7e1">media_review/api_server.py</text>
+  <text class="mono" x="110" y="282" fill="#dbe7e1">media_review/cli.py</text>
+
+  <!-- Core -->
+  <rect class="box-green" x="475" y="145" width="650" height="175" rx="16"/>
+  <text class="head" x="505" y="185">핵심 처리 파이프라인</text>
+  <text class="mono" x="505" y="218">pipeline.py</text>
+  <text class="text" x="675" y="218">실행 순서 · 캐시 · 중복 잠금 · 진행 상태</text>
+  <text class="mono" x="505" y="248">documents.py</text>
+  <text class="text" x="675" y="248">PDF 페이지 추출 · 청킹 · 문서 해시</text>
+  <text class="mono" x="505" y="278">models.py / config.py</text>
+  <text class="text" x="735" y="278">데이터 구조 · fast/balanced/precise 설정</text>
+
+  <!-- Local models -->
+  <rect class="box-dark" x="1210" y="155" width="310" height="145" rx="16"/>
+  <text class="head-light" x="1240" y="195">로컬 모델</text>
+  <text class="text-light" x="1240" y="230">Ollama · 127.0.0.1</text>
+  <text class="mono" x="1240" y="258" fill="#dbe7e1">qwen2.5-coder:7b</text>
+  <text class="mono" x="1240" y="282" fill="#dbe7e1">bge-m3 embeddings</text>
+
+  <path class="arrow" d="M390 225 L465 225"/>
+  <path class="arrow" d="M1125 225 L1200 225"/>
+
+  <!-- Dossier -->
+  <rect class="box" x="80" y="375" width="310" height="160" rx="16"/>
+  <text class="head" x="110" y="415">전체 맥락 계층</text>
+  <text class="text" x="110" y="450">페이지 청크 → 사실 카드</text>
+  <text class="text" x="110" y="480">→ 전역 논문 지도</text>
+  <text class="mono" x="110" y="512">cache/facts/</text>
+
+  <!-- Agents -->
+  <rect class="box-green" x="475" y="365" width="650" height="355" rx="16"/>
+  <text class="head" x="505" y="405">10개 에이전트 · media_review/agents/</text>
+
+  <text class="mono" x="505" y="445">argument_agent.py</text>
+  <text class="text" x="735" y="445">구조·논증</text>
+  <text class="mono" x="505" y="478">theory_agent.py</text>
+  <text class="text" x="735" y="478">미디어 이론</text>
+  <text class="mono" x="505" y="511">methods_agent.py</text>
+  <text class="text" x="735" y="511">방법·통계</text>
+  <text class="mono" x="505" y="544">industry_agent.py</text>
+  <text class="text" x="735" y="544">미디어 산업</text>
+  <text class="mono" x="505" y="577">evidence_agent.py</text>
+  <text class="text" x="735" y="577">근거·일관성</text>
+
+  <text class="mono" x="835" y="445">literature_search_agent.py</text>
+  <text class="text" x="835" y="470">선행연구 검색</text>
+  <text class="mono" x="835" y="511">novelty_agent.py</text>
+  <text class="text" x="835" y="536">신규성·차별성</text>
+  <text class="mono" x="835" y="577">journal_agent.py</text>
+  <text class="text" x="835" y="602">저널 적합도 추천</text>
+  <text class="mono" x="835" y="643">audit_agent.py</text>
+  <text class="text" x="835" y="668">반대심문 감사</text>
+  <text class="mono" x="835" y="697">editor_agent.py · 총괄 편집자</text>
+
+  <!-- Security -->
+  <rect class="box" x="1210" y="375" width="310" height="160" rx="16"/>
+  <text class="head" x="1240" y="415">보안 계층</text>
+  <text class="mono" x="1240" y="448">security.py</text>
+  <text class="mono" x="1240" y="478">audit.py / ops_cli.py</text>
+  <text class="small" x="1240" y="510">외부 호스트 차단 · 해시 로그</text>
+
+  <path class="arrow" d="M800 320 L800 355"/>
+  <path class="arrow" d="M390 455 L465 455"/>
+  <path class="arrow" d="M1125 455 L1200 455"/>
+
+  <!-- Optional data -->
+  <rect class="box" x="80" y="780" width="425" height="205" rx="16"/>
+  <text class="head" x="110" y="820">선행연구·저널 데이터</text>
+  <text class="mono" x="110" y="855">literature/database.py</text>
+  <text class="text" x="110" y="883">SQLite FTS5 · 선택적 로컬 문헌</text>
+  <text class="mono" x="110" y="915">embeddings.py</text>
+  <text class="text" x="110" y="943">bge-m3 하이브리드 검색</text>
+  <text class="mono" x="110" y="975">journal_catalog.json</text>
+
+  <!-- Outputs -->
+  <rect class="box-green" x="575" y="780" width="450" height="300" rx="16"/>
+  <text class="head" x="605" y="820">검토 결과 · runs/&lt;문서해시&gt;/</text>
+  <text class="mono" x="605" y="860">global_dossier.md</text>
+  <text class="mono" x="605" y="895">specialists/*.md</text>
+  <text class="mono" x="605" y="930">adversarial_audit.md</text>
+  <text class="mono" x="605" y="965">journal_recommendations.md</text>
+  <text class="mono" x="605" y="1000">final_review.md</text>
+  <text class="mono" x="605" y="1035">run_state.json · cache/</text>
+
+  <!-- Quality -->
+  <rect class="box" x="1095" y="780" width="425" height="205" rx="16"/>
+  <text class="head" x="1125" y="820">품질·운영</text>
+  <text class="mono" x="1125" y="855">evaluation.py</text>
+  <text class="text" x="1125" y="883">페이지 인용·섹션 완성도 평가</text>
+  <text class="mono" x="1125" y="915">tests/</text>
+  <text class="text" x="1125" y="943">보안·검색·에이전트 회귀 테스트</text>
+  <text class="mono" x="1125" y="975">SECURITY.md / ARCHITECTURE.md</text>
+
+  <path class="arrow" d="M700 720 L700 770"/>
+  <path class="arrow" d="M900 720 L900 770"/>
+  <path class="line" d="M505 880 L565 880"/>
+  <path class="line" d="M1025 880 L1085 880"/>
+
+  <text class="small" x="80" y="1150">보안 경계: PDF 원문과 모든 중간 산출물은 로컬 프로젝트 내부에만 저장</text>
+  <text class="small" x="1240" y="1150">2026-07-03</text>
+</svg>

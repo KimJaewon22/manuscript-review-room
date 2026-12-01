@@ -1,0 +1,933 @@
+{
+  "meta": {
+    "papers": 38,
+    "reports": 83,
+    "units_total": 798,
+    "units_kept": 710,
+    "designs_papers": {
+      "survey": 9,
+      "qualitative": 7,
+      "mixed": 6,
+      "content_analysis": 4,
+      "review_protocol": 9,
+      "intervention": 3
+    },
+    "design_items": {
+      "survey": 224,
+      "review_protocol": 184,
+      "mixed": 66,
+      "content_analysis": 67,
+      "qualitative": 112,
+      "intervention": 57
+    }
+  },
+  "types": [
+    {
+      "type": "transparency",
+      "label_ko": "자료·도구·절차 공개 부족",
+      "definition": "설문지·면담 지침·코딩표·원자료·코드·보고 지침 체크리스트 등 재현에 필요한 자료를 본문이나 부록·저장소에 공개하지 않았거나 접근 방법을 밝히지 않음.",
+      "freq_papers": 13,
+      "freq_items": 22,
+      "major_ratio": 0.136,
+      "major_ratio_explicit": 0.6,
+      "n_explicit": 5,
+      "by_design": {
+        "survey": {
+          "papers": 5,
+          "items": 6,
+          "share_of_design_items": 0.027
+        },
+        "qualitative": {
+          "papers": 1,
+          "items": 3,
+          "share_of_design_items": 0.027
+        },
+        "mixed": {
+          "papers": 2,
+          "items": 5,
+          "share_of_design_items": 0.076
+        },
+        "content_analysis": {
+          "papers": 3,
+          "items": 5,
+          "share_of_design_items": 0.075
+        },
+        "review_protocol": {
+          "papers": 2,
+          "items": 3,
+          "share_of_design_items": 0.016
+        },
+        "intervention": {
+          "papers": 0,
+          "items": 0,
+          "share_of_design_items": 0.0
+        }
+      },
+      "check_questions": [
+        "설문 문항 전체나 면담 질문 지침이 본문·부록·저장소 링크 중 어디에 있는가?",
+        "원자료(또는 접근 조건)와 분석 코드·코딩표가 어디에 있다고 밝혔는가?",
+        "해당 설계의 보고 지침(STROBE, COREQ, PRISMA 등) 체크리스트가 있는가?",
+        "검색식·포함 기준 등 표본 구성 절차를 다른 사람이 되풀이할 수 있을 만큼 적었는가?"
+      ],
+      "examples": [
+        {
+          "doi": "10.12688/f1000research.170997.1",
+          "quote": "Include the questionnaire or main items within the text or an appendix."
+        },
+        {
+          "doi": "10.12688/f1000research.161351.1",
+          "quote": "does not provide raw datasets or a link to the repository, nor specify whether the qualitative transcripts are available"
+        }
+      ],
+      "text_checkable": true,
+      "text_checkable_note": "",
+      "maps_to_missed_type": "transparency"
+    },
+    {
+      "type": "method_detail",
+      "label_ko": "방법·절차 기술 및 선택 근거 부족",
+      "definition": "자료 수집·선정·통합 절차가 모호하거나, 왜 그 설계·기준·기간을 택했는지 설명이 없어 연구가 실제로 어떻게 수행됐는지 알 수 없음.",
+      "freq_papers": 22,
+      "freq_items": 107,
+      "major_ratio": 0.196,
+      "major_ratio_explicit": 0.571,
+      "n_explicit": 28,
+      "by_design": {
+        "survey": {
+          "papers": 4,
+          "items": 6,
+          "share_of_design_items": 0.027
+        },
+        "qualitative": {
+          "papers": 5,
+          "items": 12,
+          "share_of_design_items": 0.107
+        },
+        "mixed": {
+          "papers": 3,
+          "items": 6,
+          "share_of_design_items": 0.091
+        },
+        "content_analysis": {
+          "papers": 2,
+          "items": 27,
+          "share_of_design_items": 0.403
+        },
+        "review_protocol": {
+          "papers": 6,
+          "items": 43,
+          "share_of_design_items": 0.234
+        },
+        "intervention": {
+          "papers": 2,
+          "items": 13,
+          "share_of_design_items": 0.228
+        }
+      },
+      "check_questions": [
+        "자료를 누가·언제·어떤 경로로 모았는지 순서대로 읽어 알 수 있는가?",
+        "포함·제외 기준, 기간, 선정 기준에 이유가 적혀 있는가?",
+        "혼합·다중 방법이면 자료를 어떻게 통합하는지 설명했는가?",
+        "계획 문서(프로토콜)라면 측정·분석·갱신 절차가 사전에 구체적으로 정해져 있는가?"
+      ],
+      "examples": [
+        {
+          "doi": "10.12688/f1000research.162436.1",
+          "quote": "The methodological design seems to me to be somewhat vague."
+        },
+        {
+          "doi": "10.12688/wellcomeopenres.26466.1",
+          "quote": "The protocol does not describe how overlap among primary studies will be quantified or managed."
+        }
+      ],
+      "text_checkable": true,
+      "text_checkable_note": "",
+      "maps_to_missed_type": "transparency"
+    },
+    {
+      "type": "purpose",
+      "label_ko": "목적·연구 질문·가설·문제 정의 불명확",
+      "definition": "연구 목적과 질문이 모호하거나 서로 어긋나고, 가설이 없거나 형식이 틀리며, 왜 이 연구가 필요한지(공백·의의)가 명확하지 않음.",
+      "freq_papers": 22,
+      "freq_items": 64,
+      "major_ratio": 0.203,
+      "major_ratio_explicit": 0.857,
+      "n_explicit": 14,
+      "by_design": {
+        "survey": {
+          "papers": 6,
+          "items": 26,
+          "share_of_design_items": 0.116
+        },
+        "qualitative": {
+          "papers": 4,
+          "items": 9,
+          "share_of_design_items": 0.08
+        },
+        "mixed": {
+          "papers": 1,
+          "items": 2,
+          "share_of_design_items": 0.03
+        },
+        "content_analysis": {
+          "papers": 0,
+          "items": 0,
+          "share_of_design_items": 0.0
+        },
+        "review_protocol": {
+          "papers": 8,
+          "items": 20,
+          "share_of_design_items": 0.109
+        },
+        "intervention": {
+          "papers": 3,
+          "items": 7,
+          "share_of_design_items": 0.123
+        }
+      },
+      "check_questions": [
+        "연구 질문이나 목적이 한두 문장으로 명시돼 있는가?",
+        "목적·측정 변수·분석·결론이 서로 같은 대상을 다루는가(분석 단위, 목적 개수)?",
+        "가설을 세웠다면 검정 방식과 문장 형태가 맞는가?",
+        "이 연구가 필요한 이유(선행 공백, 현지 맥락의 특수성)를 근거와 함께 밝혔는가?"
+      ],
+      "examples": [
+        {
+          "doi": "10.12688/wellcomeopenres.25011.1",
+          "quote": "Lack of explicit hypotheses: The objectives are well formulated, but no research hypotheses are explicitly stated."
+        },
+        {
+          "doi": "10.12688/f1000research.174437.1",
+          "quote": "Research objectives must align with the actual unit of analysis."
+        }
+      ],
+      "text_checkable": true,
+      "text_checkable_note": "",
+      "maps_to_missed_type": "purpose"
+    },
+    {
+      "type": "sampling",
+      "label_ko": "표본·모집·대표성",
+      "definition": "표본 크기 근거, 모집 경로, 응답률·참여자 구성, 대표성·일반화 범위, 기술한 표집 방식과 실제의 불일치를 충분히 밝히지 않음.",
+      "freq_papers": 20,
+      "freq_items": 51,
+      "major_ratio": 0.216,
+      "major_ratio_explicit": 0.583,
+      "n_explicit": 12,
+      "by_design": {
+        "survey": {
+          "papers": 7,
+          "items": 22,
+          "share_of_design_items": 0.098
+        },
+        "qualitative": {
+          "papers": 3,
+          "items": 7,
+          "share_of_design_items": 0.062
+        },
+        "mixed": {
+          "papers": 2,
+          "items": 7,
+          "share_of_design_items": 0.106
+        },
+        "content_analysis": {
+          "papers": 1,
+          "items": 1,
+          "share_of_design_items": 0.015
+        },
+        "review_protocol": {
+          "papers": 5,
+          "items": 11,
+          "share_of_design_items": 0.06
+        },
+        "intervention": {
+          "papers": 2,
+          "items": 3,
+          "share_of_design_items": 0.053
+        }
+      },
+      "check_questions": [
+        "표본 크기를 어떻게 정했는지 근거(검정력, 공식)가 있는가?",
+        "모집 경로와 선정 기준을 밝혔고, 그 경로가 누구를 빠뜨리는지 논의했는가?",
+        "응답률·탈락 수와 응답자 특성(표 1 등)이 제시됐는가?",
+        "결론이 표본이 대표하는 범위를 넘어 일반화하고 있지 않은가?"
+      ],
+      "examples": [
+        {
+          "doi": "10.12688/f1000research.170997.1",
+          "quote": "recruitment via an online convenience sample (Twitter, WhatsApp, Facebook), which likely under‑represents individuals with lower digital literacy"
+        },
+        {
+          "doi": "10.12688/wellcomeopenres.26425.1",
+          "quote": "On page 5, the explanation for the sample size needs to be clearer."
+        }
+      ],
+      "text_checkable": true,
+      "text_checkable_note": "",
+      "maps_to_missed_type": null
+    },
+    {
+      "type": "measurement",
+      "label_ko": "측정도구·조작적 정의·타당도",
+      "definition": "문항 수·척도·구성개념 정의, 도구의 개발·번역·타당도·신뢰도 근거, 변수의 조작적 정의가 부족함.",
+      "freq_papers": 12,
+      "freq_items": 36,
+      "major_ratio": 0.194,
+      "major_ratio_explicit": 0.778,
+      "n_explicit": 9,
+      "by_design": {
+        "survey": {
+          "papers": 5,
+          "items": 19,
+          "share_of_design_items": 0.085
+        },
+        "qualitative": {
+          "papers": 0,
+          "items": 0,
+          "share_of_design_items": 0.0
+        },
+        "mixed": {
+          "papers": 3,
+          "items": 6,
+          "share_of_design_items": 0.091
+        },
+        "content_analysis": {
+          "papers": 0,
+          "items": 0,
+          "share_of_design_items": 0.0
+        },
+        "review_protocol": {
+          "papers": 3,
+          "items": 6,
+          "share_of_design_items": 0.033
+        },
+        "intervention": {
+          "papers": 1,
+          "items": 5,
+          "share_of_design_items": 0.088
+        }
+      },
+      "check_questions": [
+        "측정 도구의 출처, 문항 수, 응답 척도가 적혀 있는가?",
+        "신뢰도(Cronbach α 등)와 타당도(요인분석 등) 근거나 선행 검증 인용이 있는가?",
+        "핵심 변수·결과 지표의 정의가 측정 방법까지 구체적인가?",
+        "번역·문화 적응·예비검사 절차를 밝혔는가?"
+      ],
+      "examples": [
+        {
+          "doi": "10.12688/wellcomeopenres.22594.1",
+          "quote": "How were the KAP questions validated?"
+        },
+        {
+          "doi": "10.12688/f1000research.174437.1",
+          "quote": "The questionnaire instrument is insufficiently described. The manuscript fails to mention the total number of items, the specific constructs measured in each section"
+        }
+      ],
+      "text_checkable": true,
+      "text_checkable_note": "",
+      "maps_to_missed_type": null
+    },
+    {
+      "type": "analysis",
+      "label_ko": "통계·분석 방법 선택과 보고",
+      "definition": "분석 방법 선택의 정당화, 가정 검토, 효과 크기·적합도·다중공선성 등 필수 보고 항목, 분석 계획의 구체성이 부족하거나 가설 검정과 불일치.",
+      "freq_papers": 13,
+      "freq_items": 45,
+      "major_ratio": 0.111,
+      "major_ratio_explicit": 1.0,
+      "n_explicit": 4,
+      "by_design": {
+        "survey": {
+          "papers": 6,
+          "items": 27,
+          "share_of_design_items": 0.121
+        },
+        "qualitative": {
+          "papers": 0,
+          "items": 0,
+          "share_of_design_items": 0.0
+        },
+        "mixed": {
+          "papers": 2,
+          "items": 7,
+          "share_of_design_items": 0.106
+        },
+        "content_analysis": {
+          "papers": 1,
+          "items": 1,
+          "share_of_design_items": 0.015
+        },
+        "review_protocol": {
+          "papers": 2,
+          "items": 7,
+          "share_of_design_items": 0.038
+        },
+        "intervention": {
+          "papers": 2,
+          "items": 3,
+          "share_of_design_items": 0.053
+        }
+      },
+      "check_questions": [
+        "사용한 검정이 자료 수준(서열·구간)과 설계에 맞는다고 설명했는가?",
+        "p값 외에 효과 크기, 신뢰구간, 모형 적합도를 보고했는가?",
+        "가정 검토(정규성, 다중공선성)와 결측 처리를 밝혔는가?",
+        "각 가설을 어떤 검정으로 판정했는지 표·본문에서 대응이 되는가?"
+      ],
+      "examples": [
+        {
+          "doi": "10.12688/f1000research.170997.1",
+          "quote": "Include the effect size in reporting alongside the p-value."
+        },
+        {
+          "doi": "10.12688/f1000research.174437.1",
+          "quote": "The choice of Pearson's correlation and simple linear regression is not justified."
+        }
+      ],
+      "text_checkable": true,
+      "text_checkable_note": "",
+      "maps_to_missed_type": null
+    },
+    {
+      "type": "qual_rigor",
+      "label_ko": "질적 분석 엄밀성",
+      "definition": "코딩·주제 도출 절차, 코더 간 일치, 인용문 맥락, 표집과 분석의 연결 등 질적 분석의 근거를 충분히 보이지 않음.",
+      "freq_papers": 6,
+      "freq_items": 7,
+      "major_ratio": 0.143,
+      "major_ratio_explicit": 0.5,
+      "n_explicit": 2,
+      "by_design": {
+        "survey": {
+          "papers": 0,
+          "items": 0,
+          "share_of_design_items": 0.0
+        },
+        "qualitative": {
+          "papers": 1,
+          "items": 2,
+          "share_of_design_items": 0.018
+        },
+        "mixed": {
+          "papers": 2,
+          "items": 2,
+          "share_of_design_items": 0.03
+        },
+        "content_analysis": {
+          "papers": 1,
+          "items": 1,
+          "share_of_design_items": 0.015
+        },
+        "review_protocol": {
+          "papers": 2,
+          "items": 2,
+          "share_of_design_items": 0.011
+        },
+        "intervention": {
+          "papers": 0,
+          "items": 0,
+          "share_of_design_items": 0.0
+        }
+      },
+      "check_questions": [
+        "코딩 체계가 어떻게 만들어졌고 몇 명이 코딩했는지 적혀 있는가?",
+        "코더 간 일치나 불일치 해소 방법을 밝혔는가?",
+        "각 주제에 인용문이 연결되고 응답자 특성이 표시되는가?",
+        "면담·자료 수가 주제 포화나 분석에 충분했다는 설명이 있는가?"
+      ],
+      "examples": [
+        {
+          "doi": "10.12688/f1000research.175286.1",
+          "quote": "There is no mention of inter-coder reliability or how consistency was ensured"
+        },
+        {
+          "doi": "10.12688/f1000research.161351.1",
+          "quote": "Strengthen qualitative analysis with detailed coding strategy and supporting quotations from participants."
+        }
+      ],
+      "text_checkable": true,
+      "text_checkable_note": "",
+      "maps_to_missed_type": null
+    },
+    {
+      "type": "alternatives",
+      "label_ko": "교란·인과·대안 설명·편향",
+      "definition": "횡단 설계의 인과 한계, 공통방법편향, 교란변수, 비교집단·기준선 부재 등 결과의 대안 설명을 검토하지 않음.",
+      "freq_papers": 9,
+      "freq_items": 9,
+      "major_ratio": 0.222,
+      "major_ratio_explicit": 1.0,
+      "n_explicit": 1,
+      "by_design": {
+        "survey": {
+          "papers": 4,
+          "items": 4,
+          "share_of_design_items": 0.018
+        },
+        "qualitative": {
+          "papers": 0,
+          "items": 0,
+          "share_of_design_items": 0.0
+        },
+        "mixed": {
+          "papers": 1,
+          "items": 1,
+          "share_of_design_items": 0.015
+        },
+        "content_analysis": {
+          "papers": 1,
+          "items": 1,
+          "share_of_design_items": 0.015
+        },
+        "review_protocol": {
+          "papers": 2,
+          "items": 2,
+          "share_of_design_items": 0.011
+        },
+        "intervention": {
+          "papers": 1,
+          "items": 1,
+          "share_of_design_items": 0.018
+        }
+      },
+      "check_questions": [
+        "설계가 인과 해석을 허용하는지, 허용하지 않으면 본문이 인과 표현을 피했는가?",
+        "같은 응답자가 원인·결과를 한 설문에서 답했다면 공통방법편향을 다뤘는가?",
+        "결과를 다르게 설명할 수 있는 변수(교란, 선택 편향, 사회적 바람직성)를 논의했는가?",
+        "비교집단이나 기준선이 없다면 효과·차이 해석을 제한했는가?"
+      ],
+      "examples": [
+        {
+          "doi": "10.12688/f1000research.170997.1",
+          "quote": "Because the study uses a cross‑sectional design, it cannot establish causality."
+        },
+        {
+          "doi": "10.12688/f1000research.176261.1",
+          "quote": "This study uses cross-sectional data, therefore it needs to test for common method bias (CMB)."
+        }
+      ],
+      "text_checkable": true,
+      "text_checkable_note": "",
+      "maps_to_missed_type": "alternatives"
+    },
+    {
+      "type": "conclusion_strength",
+      "label_ko": "결론·주장의 강도",
+      "definition": "결과가 뒷받침하지 않는 일반화·인과 표현·규범적 권고·\"최초\" 주장 등 결론이나 초록 문장이 근거보다 강함.",
+      "freq_papers": 15,
+      "freq_items": 35,
+      "major_ratio": 0.314,
+      "major_ratio_explicit": 0.692,
+      "n_explicit": 13,
+      "by_design": {
+        "survey": {
+          "papers": 5,
+          "items": 14,
+          "share_of_design_items": 0.062
+        },
+        "qualitative": {
+          "papers": 4,
+          "items": 6,
+          "share_of_design_items": 0.054
+        },
+        "mixed": {
+          "papers": 0,
+          "items": 0,
+          "share_of_design_items": 0.0
+        },
+        "content_analysis": {
+          "papers": 1,
+          "items": 3,
+          "share_of_design_items": 0.045
+        },
+        "review_protocol": {
+          "papers": 3,
+          "items": 10,
+          "share_of_design_items": 0.054
+        },
+        "intervention": {
+          "papers": 2,
+          "items": 2,
+          "share_of_design_items": 0.035
+        }
+      },
+      "check_questions": [
+        "결론의 각 문장이 어느 결과 표·수치에서 나오는지 연결되는가?",
+        "대표성·일반화 표현이 표본 모집 방식과 맞는가?",
+        "\"영향\", \"원인\" 같은 인과 동사가 연관성만 보여 준 결과에 쓰이지 않았는가?",
+        "초록·결론에 본문에 없는 권고나 새 주장이 들어 있지 않은가?"
+      ],
+      "examples": [
+        {
+          "doi": "10.12688/f1000research.170997.1",
+          "quote": "I recommend removing the term “nationally representative” from the conclusion."
+        },
+        {
+          "doi": "10.12688/f1000research.174437.1",
+          "quote": "Therefore, the study cannot legitimately draw conclusions about customer awareness."
+        }
+      ],
+      "text_checkable": true,
+      "text_checkable_note": "",
+      "maps_to_missed_type": "conclusion_strength"
+    },
+    {
+      "type": "limitations",
+      "label_ko": "한계·향후 연구 누락",
+      "definition": "한계 절이 없거나 일반화 한계, 편향, 향후 연구 방향을 쓰지 않음.",
+      "freq_papers": 12,
+      "freq_items": 17,
+      "major_ratio": 0.235,
+      "major_ratio_explicit": 1.0,
+      "n_explicit": 4,
+      "by_design": {
+        "survey": {
+          "papers": 5,
+          "items": 8,
+          "share_of_design_items": 0.036
+        },
+        "qualitative": {
+          "papers": 1,
+          "items": 1,
+          "share_of_design_items": 0.009
+        },
+        "mixed": {
+          "papers": 1,
+          "items": 1,
+          "share_of_design_items": 0.015
+        },
+        "content_analysis": {
+          "papers": 1,
+          "items": 1,
+          "share_of_design_items": 0.015
+        },
+        "review_protocol": {
+          "papers": 3,
+          "items": 4,
+          "share_of_design_items": 0.022
+        },
+        "intervention": {
+          "papers": 1,
+          "items": 2,
+          "share_of_design_items": 0.035
+        }
+      },
+      "check_questions": [
+        "한계 절(또는 문단)이 있는가?",
+        "표본·측정·설계에서 앞서 지적할 만한 한계가 한계 절에 모두 있는가?",
+        "향후 연구 방향이 결과와 연결돼 있는가?"
+      ],
+      "examples": [
+        {
+          "doi": "10.12688/f1000research.175115.1",
+          "quote": "Include future research directions."
+        },
+        {
+          "doi": "10.12688/wellcomeopenres.25011.1",
+          "quote": "External validity / generalizability: Limitations of generalizability are not discussed."
+        }
+      ],
+      "text_checkable": true,
+      "text_checkable_note": "",
+      "maps_to_missed_type": null
+    },
+    {
+      "type": "ethics",
+      "label_ko": "연구윤리·동의",
+      "definition": "윤리심의 시점·승인 번호, 동의 절차, 취약집단 보호, 보상 등 윤리 관련 서술이 없거나 불분명.",
+      "freq_papers": 6,
+      "freq_items": 9,
+      "major_ratio": 0.0,
+      "major_ratio_explicit": null,
+      "n_explicit": 0,
+      "by_design": {
+        "survey": {
+          "papers": 3,
+          "items": 6,
+          "share_of_design_items": 0.027
+        },
+        "qualitative": {
+          "papers": 0,
+          "items": 0,
+          "share_of_design_items": 0.0
+        },
+        "mixed": {
+          "papers": 0,
+          "items": 0,
+          "share_of_design_items": 0.0
+        },
+        "content_analysis": {
+          "papers": 1,
+          "items": 1,
+          "share_of_design_items": 0.015
+        },
+        "review_protocol": {
+          "papers": 1,
+          "items": 1,
+          "share_of_design_items": 0.005
+        },
+        "intervention": {
+          "papers": 1,
+          "items": 1,
+          "share_of_design_items": 0.018
+        }
+      },
+      "check_questions": [
+        "윤리심의 기관·승인 번호·승인 날짜가 자료 수집 시작 전인지 확인할 수 있는가?",
+        "동의(assent) 절차와 대상(미성년자·취약집단) 보호 조치를 적었는가?",
+        "심의가 없다면 면제 사유를 밝혔는가?"
+      ],
+      "examples": [
+        {
+          "doi": "10.12688/f1000research.128899.1",
+          "quote": "It would be interesting to get more details about the consent form obtention procedure, as well as general ethics issues."
+        },
+        {
+          "doi": "10.12688/wellcomeopenres.26425.1",
+          "quote": "Ethics approval date unclear relative to data collection start."
+        }
+      ],
+      "text_checkable": true,
+      "text_checkable_note": "",
+      "maps_to_missed_type": null
+    },
+    {
+      "type": "literature_theory",
+      "label_ko": "선행연구·이론 틀",
+      "definition": "이론 틀의 선택 근거와 연결이 약하거나, 최신·핵심 문헌이 빠졌다는 지적. 문헌 누락 지적은 원고만으로는 어떤 문헌이 빠졌는지 알 수 없다.",
+      "freq_papers": 22,
+      "freq_items": 53,
+      "major_ratio": 0.226,
+      "major_ratio_explicit": 0.909,
+      "n_explicit": 11,
+      "by_design": {
+        "survey": {
+          "papers": 8,
+          "items": 21,
+          "share_of_design_items": 0.094
+        },
+        "qualitative": {
+          "papers": 2,
+          "items": 5,
+          "share_of_design_items": 0.045
+        },
+        "mixed": {
+          "papers": 3,
+          "items": 5,
+          "share_of_design_items": 0.076
+        },
+        "content_analysis": {
+          "papers": 2,
+          "items": 7,
+          "share_of_design_items": 0.104
+        },
+        "review_protocol": {
+          "papers": 6,
+          "items": 14,
+          "share_of_design_items": 0.076
+        },
+        "intervention": {
+          "papers": 1,
+          "items": 1,
+          "share_of_design_items": 0.018
+        }
+      },
+      "check_questions": [
+        "이론 틀을 선택한 이유와 그 틀이 연구 질문·문항·해석에 어떻게 쓰였는지 적었는가?",
+        "선행연구를 나열만 하지 않고 이번 연구가 메우는 공백을 한 문장으로 밝혔는가?",
+        "핵심 개념을 정의하고 출처를 달았는가?"
+      ],
+      "examples": [
+        {
+          "doi": "10.12688/f1000research.175115.1",
+          "quote": "there is a need to strengthen the theoretical framework and connect the topic to a clear philosophical or behavioral framework"
+        },
+        {
+          "doi": "10.12688/f1000research.161351.1",
+          "quote": "Key contributions from recent global studies (post-2023) on ChatGPT in education are missing."
+        }
+      ],
+      "text_checkable": false,
+      "text_checkable_note": "이론 틀의 존재·연결은 원고만으로 확인 가능하지만, 어떤 문헌이 빠졌는지는 외부 지식이 필요하다. 빈도는 두 가지가 섞인 값이다.",
+      "maps_to_missed_type": null
+    },
+    {
+      "type": "discussion_depth",
+      "label_ko": "논의·함의의 깊이",
+      "definition": "결과를 선행연구·이론과 비교하지 않거나, 예상 밖 결과의 이유, 실무·정책 함의, 효과의 실질적 크기를 풀어 쓰지 않음.",
+      "freq_papers": 28,
+      "freq_items": 84,
+      "major_ratio": 0.25,
+      "major_ratio_explicit": 0.857,
+      "n_explicit": 21,
+      "by_design": {
+        "survey": {
+          "papers": 7,
+          "items": 24,
+          "share_of_design_items": 0.107
+        },
+        "qualitative": {
+          "papers": 6,
+          "items": 21,
+          "share_of_design_items": 0.188
+        },
+        "mixed": {
+          "papers": 4,
+          "items": 8,
+          "share_of_design_items": 0.121
+        },
+        "content_analysis": {
+          "papers": 4,
+          "items": 9,
+          "share_of_design_items": 0.134
+        },
+        "review_protocol": {
+          "papers": 5,
+          "items": 16,
+          "share_of_design_items": 0.087
+        },
+        "intervention": {
+          "papers": 2,
+          "items": 6,
+          "share_of_design_items": 0.105
+        }
+      },
+      "check_questions": [
+        "논의가 결과를 반복하지 않고 선행연구와 비교하는가?",
+        "예상과 다른 결과나 설명되지 않은 분산에 대한 해석이 있는가?",
+        "이론적·실무적 함의가 결과에서 직접 도출되는가?",
+        "논의 분량이 결과의 풍부함에 비해 지나치게 짧지 않은가?"
+      ],
+      "examples": [
+        {
+          "doi": "10.12688/f1000research.161351.1",
+          "quote": "interpretation lacks depth, particularly in terms of effect size or practical implications."
+        },
+        {
+          "doi": "10.12688/f1000research.174437.1",
+          "quote": "Please kindly include theoretical implications and practical recommendations for ISP managers."
+        }
+      ],
+      "text_checkable": true,
+      "text_checkable_note": "",
+      "maps_to_missed_type": null
+    },
+    {
+      "type": "presentation",
+      "label_ko": "초록·제목·표/그림·용어·문장",
+      "definition": "초록 구성, 제목 정확성, 표·그림 설명, 약어 정의, 용어 일관성, 문장·문법·참고문헌 형식.",
+      "freq_papers": 31,
+      "freq_items": 134,
+      "major_ratio": 0.179,
+      "major_ratio_explicit": 0.512,
+      "n_explicit": 41,
+      "by_design": {
+        "survey": {
+          "papers": 8,
+          "items": 36,
+          "share_of_design_items": 0.161
+        },
+        "qualitative": {
+          "papers": 7,
+          "items": 31,
+          "share_of_design_items": 0.277
+        },
+        "mixed": {
+          "papers": 4,
+          "items": 13,
+          "share_of_design_items": 0.197
+        },
+        "content_analysis": {
+          "papers": 2,
+          "items": 10,
+          "share_of_design_items": 0.149
+        },
+        "review_protocol": {
+          "papers": 8,
+          "items": 31,
+          "share_of_design_items": 0.168
+        },
+        "intervention": {
+          "papers": 2,
+          "items": 13,
+          "share_of_design_items": 0.228
+        }
+      },
+      "check_questions": [
+        "초록에 배경·목적·방법·결과·결론이 모두 있고, 방법과 결과 수치가 본문과 일치하는가?",
+        "제목의 용어(예: meta-analysis, living review)가 실제 수행한 방법과 맞는가?",
+        "약어와 핵심 용어를 처음 쓸 때 풀어 썼고 이후 일관되게 쓰는가?",
+        "표·그림이 본문에서 처음 언급되는 위치와 설명이 맞는가?"
+      ],
+      "examples": [
+        {
+          "doi": "10.12688/f1000research.174437.1",
+          "quote": "The abstract should clearly present the research gap, methodology, and main findings in a concise manner"
+        },
+        {
+          "doi": "10.12688/wellcomeopenres.25958.1",
+          "quote": "It is recommended that the full name be provided when “SWC” first appears in the manuscript."
+        }
+      ],
+      "text_checkable": true,
+      "text_checkable_note": "",
+      "maps_to_missed_type": null
+    },
+    {
+      "type": "external_preference",
+      "label_ko": "외부 지식·심사자 선호",
+      "definition": "특정 문헌·제도·임상 사실, 심사자 자신의 관점이나 문체 선호에 근거한 제안으로, 원고만으로 옳고 그름을 가릴 수 없음.",
+      "freq_papers": 13,
+      "freq_items": 37,
+      "major_ratio": 0.108,
+      "major_ratio_explicit": 0.25,
+      "n_explicit": 12,
+      "by_design": {
+        "survey": {
+          "papers": 3,
+          "items": 5,
+          "share_of_design_items": 0.022
+        },
+        "qualitative": {
+          "papers": 5,
+          "items": 15,
+          "share_of_design_items": 0.134
+        },
+        "mixed": {
+          "papers": 2,
+          "items": 3,
+          "share_of_design_items": 0.045
+        },
+        "content_analysis": {
+          "papers": 0,
+          "items": 0,
+          "share_of_design_items": 0.0
+        },
+        "review_protocol": {
+          "papers": 3,
+          "items": 14,
+          "share_of_design_items": 0.076
+        },
+        "intervention": {
+          "papers": 0,
+          "items": 0,
+          "share_of_design_items": 0.0
+        }
+      },
+      "check_questions": [],
+      "examples": [
+        {
+          "doi": "10.12688/wellcomeopenres.25112.1",
+          "quote": "add a more extended comparative discussion of the South-Sudan story compared to other African countries which already adopted 7-1-7"
+        },
+        {
+          "doi": "10.12688/wellcomeopenres.25087.1",
+          "quote": "These feedback loops could be digitized with machine learning with human supervision"
+        }
+      ],
+      "text_checkable": false,
+      "text_checkable_note": "검토자가 원고만 읽고 판정할 수 없는 지적이다. 점검표에 넣지 않고, 필요하면 \"외부 확인 필요\" 표시만 한다.",
+      "maps_to_missed_type": null
+    }
+  ]
+}

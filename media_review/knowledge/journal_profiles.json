@@ -1,0 +1,2377 @@
+{
+ "schema_version": 1,
+ "kind": "journal_profiles",
+ "license_note": "공개 서지 메타데이터(제목·DOI·쪽수)의 집계값만 저장. 초록·본문 없음. 수치는 제목 기반 근사치이며 학술지 지표가 아님.",
+ "items": [
+  {
+   "id": "JP-KJJCS",
+   "journal_id": "kjjcs",
+   "name": "한국언론학보",
+   "accessed": "2026-10-23",
+   "status": "ok",
+   "source_url": "https://api.crossref.org/journals/2586-7369/works",
+   "applies_to": [
+    "all"
+   ],
+   "text": "제목 기반 주제어 빈도·방법 단서 집계 프로파일(초록 미사용).",
+   "n_articles_sampled": 255,
+   "sampled_period": "2021-2026",
+   "topic_keywords": [
+    {
+     "term": "효과",
+     "n_titles": 62,
+     "share": 0.243
+    },
+    {
+     "term": "뉴스",
+     "n_titles": 59,
+     "share": 0.231
+    },
+    {
+     "term": "수용자·이용",
+     "n_titles": 44,
+     "share": 0.173
+    },
+    {
+     "term": "인식·태도",
+     "n_titles": 43,
+     "share": 0.169
+    },
+    {
+     "term": "정치·선거",
+     "n_titles": 30,
+     "share": 0.118
+    },
+    {
+     "term": "정보 이용·추천",
+     "n_titles": 25,
+     "share": 0.098
+    },
+    {
+     "term": "디지털·뉴미디어",
+     "n_titles": 24,
+     "share": 0.094
+    },
+    {
+     "term": "방송·텔레비전",
+     "n_titles": 24,
+     "share": 0.094
+    },
+    {
+     "term": "인공지능·AI",
+     "n_titles": 24,
+     "share": 0.094
+    },
+    {
+     "term": "이용 행태",
+     "n_titles": 22,
+     "share": 0.086
+    },
+    {
+     "term": "저널리즘",
+     "n_titles": 21,
+     "share": 0.082
+    },
+    {
+     "term": "건강·보건 커뮤니케이션",
+     "n_titles": 21,
+     "share": 0.082
+    },
+    {
+     "term": "감정·정서",
+     "n_titles": 21,
+     "share": 0.082
+    },
+    {
+     "term": "청소년·아동",
+     "n_titles": 19,
+     "share": 0.075
+    },
+    {
+     "term": "설득·메시지",
+     "n_titles": 19,
+     "share": 0.075
+    },
+    {
+     "term": "유튜브",
+     "n_titles": 18,
+     "share": 0.071
+    },
+    {
+     "term": "빅데이터·텍스트마이닝",
+     "n_titles": 17,
+     "share": 0.067
+    },
+    {
+     "term": "노년·세대",
+     "n_titles": 15,
+     "share": 0.059
+    },
+    {
+     "term": "언론 신뢰",
+     "n_titles": 14,
+     "share": 0.055
+    },
+    {
+     "term": "이론·개념화",
+     "n_titles": 13,
+     "share": 0.051
+    }
+   ],
+   "method_mix": {
+    "survey": 0.039,
+    "experiment": 0.0,
+    "content_analysis": 0.169,
+    "computational": 0.098,
+    "qualitative": 0.047,
+    "review": 0.055,
+    "unclassified": 0.643
+   },
+   "method_mix_basis": "제목 단서 규칙으로 중복 허용 분류; unclassified는 단서 없는 비율. 실제 방법 비중이 아니라 제목에 드러난 비율임",
+   "typical_length_pages": {
+    "median": 38,
+    "p25": 35.0,
+    "p75": 43.0,
+    "n": 255
+   },
+   "length_basis": "Crossref 쪽수 범위(시작-끝)로 계산한 인쇄 쪽수; 글자수 아님",
+   "scope_paraphrase": "미디어와 커뮤니케이션에 관한 모든 범위의 이론과 현실을 다루는 연구자들의 발표의 장",
+   "sample_titles": [
+    {
+     "title": "Possibilities and Limitations of Korean Silicon Sampling : Algorithmic Fidelity, Variance, and Bias in AI-Based Public Opinion Simulation",
+     "year": 2026,
+     "url": "https://doi.org/10.20879/kjjcs.2026.70.4.001"
+    },
+    {
+     "title": "How Is Trust in TV News Associated with Audience Ratings? : Evidence from Terrestrial Broadcasting Networks and Comprehensive Programming Channels in ",
+     "year": 2026,
+     "url": "https://doi.org/10.20879/kjjcs.2026.70.2.010"
+    },
+    {
+     "title": "Analog Value of Print Books in the Digital Age: A Media Ecological Approach",
+     "year": 2025,
+     "url": "https://doi.org/10.20879/kjjcs.2025.69.4.005"
+    },
+    {
+     "title": "How Does COVID-19 Misinformation Endanger Public Health During the Pandemic? :\tInsights from Panel Data Analysis",
+     "year": 2024,
+     "url": "https://doi.org/10.20879/kjjcs.2024.68.4.001"
+    },
+    {
+     "title": "Climate Journalism Inside Media Logic",
+     "year": 2023,
+     "url": "https://doi.org/10.20879/kjjcs.2023.67.6.003"
+    },
+    {
+     "title": "National Key News Agency's COVID-19 Vaccination News Production Conventions : Through Interviews with News Reporters of &lt;Yonhap News&gt;",
+     "year": 2023,
+     "url": "https://doi.org/10.20879/kjjcs.2023.67.2.007"
+    },
+    {
+     "title": "COVID-19 Pandemic and Urban Digitalization Experiences of Seniors",
+     "year": 2022,
+     "url": "https://doi.org/10.20879/kjjcs.2022.66.4.007"
+    },
+    {
+     "title": "The effects of middle school students' peer relationships on smartphone dependence and mediation of social withdrawal : Multi-group analysis based on ",
+     "year": 2021,
+     "url": "https://doi.org/10.20879/kjjcs.2021.65.5.003"
+    }
+   ],
+   "source_urls": [
+    "https://api.crossref.org/journals/2586-7369/works?filter=from-pub-date:2021-01-01",
+    "https://comm.or.kr/academic/journal/1/8.do"
+   ],
+   "title_language": "영문 번역 제목(Crossref 등록 형태)을 한국어 주제 사전으로 집계"
+  },
+  {
+   "id": "JP-KJBTS",
+   "journal_id": "kjbts",
+   "name": "한국방송학보",
+   "accessed": "2026-10-23",
+   "status": "ok",
+   "source_url": "https://api.crossref.org/journals/1229-0254/works",
+   "applies_to": [
+    "all"
+   ],
+   "text": "제목 기반 주제어 빈도·방법 단서 집계 프로파일(초록 미사용).",
+   "n_articles_sampled": 160,
+   "sampled_period": "2023-2026",
+   "topic_keywords": [
+    {
+     "term": "방송·텔레비전",
+     "n_titles": 50,
+     "share": 0.312
+    },
+    {
+     "term": "효과",
+     "n_titles": 44,
+     "share": 0.275
+    },
+    {
+     "term": "수용자·이용",
+     "n_titles": 36,
+     "share": 0.225
+    },
+    {
+     "term": "인공지능·AI",
+     "n_titles": 26,
+     "share": 0.163
+    },
+    {
+     "term": "뉴스",
+     "n_titles": 25,
+     "share": 0.156
+    },
+    {
+     "term": "인식·태도",
+     "n_titles": 24,
+     "share": 0.15
+    },
+    {
+     "term": "감정·정서",
+     "n_titles": 21,
+     "share": 0.131
+    },
+    {
+     "term": "정치·선거",
+     "n_titles": 19,
+     "share": 0.119
+    },
+    {
+     "term": "젠더",
+     "n_titles": 17,
+     "share": 0.106
+    },
+    {
+     "term": "이용 행태",
+     "n_titles": 14,
+     "share": 0.087
+    },
+    {
+     "term": "정책·규제",
+     "n_titles": 11,
+     "share": 0.069
+    },
+    {
+     "term": "정보 이용·추천",
+     "n_titles": 11,
+     "share": 0.069
+    },
+    {
+     "term": "유튜브",
+     "n_titles": 11,
+     "share": 0.069
+    },
+    {
+     "term": "디지털·뉴미디어",
+     "n_titles": 11,
+     "share": 0.069
+    },
+    {
+     "term": "OTT·스트리밍",
+     "n_titles": 10,
+     "share": 0.062
+    },
+    {
+     "term": "이론·개념화",
+     "n_titles": 10,
+     "share": 0.062
+    },
+    {
+     "term": "설득·메시지",
+     "n_titles": 10,
+     "share": 0.062
+    },
+    {
+     "term": "청소년·아동",
+     "n_titles": 10,
+     "share": 0.062
+    },
+    {
+     "term": "콘텐츠 산업",
+     "n_titles": 9,
+     "share": 0.056
+    },
+    {
+     "term": "노년·세대",
+     "n_titles": 8,
+     "share": 0.05
+    }
+   ],
+   "method_mix": {
+    "survey": 0.044,
+    "experiment": 0.0,
+    "content_analysis": 0.106,
+    "computational": 0.05,
+    "qualitative": 0.062,
+    "review": 0.05,
+    "unclassified": 0.725
+   },
+   "method_mix_basis": "제목 단서 규칙으로 중복 허용 분류; unclassified는 단서 없는 비율. 실제 방법 비중이 아니라 제목에 드러난 비율임",
+   "typical_length_pages": {
+    "median": 41.0,
+    "p25": 37.0,
+    "p75": 45.75,
+    "n": 160
+   },
+   "length_basis": "Crossref 쪽수 범위(시작-끝)로 계산한 인쇄 쪽수; 글자수 아님",
+   "scope_paraphrase": "방송에 관한 연구의욕을 고취시키고, 과학적 발전을 위하여 기여할 수 있도록 학회지 발간을 주관한다(편집위원회 규정 제2조 설립목적).",
+   "sample_titles": [
+    {
+     "title": "Do Attitudes toward Public Media Funding Rest on a Single Logic? : Comparing the Effects of News Users’ Perceptions on Attitudes toward the Television",
+     "year": 2026,
+     "url": "https://doi.org/10.22876/kab.2026.40.5.001"
+    },
+    {
+     "title": "Online Emotional Responses to Suicide News Coverage : A Deep Learning-Based Analysis of YouTube News Comments",
+     "year": 2026,
+     "url": "https://doi.org/10.22876/kab.2026.40.4.008"
+    },
+    {
+     "title": "Reconfiguring Human-AI Relations in the Posthuman Era : Symbolic Order and Ideological Implications",
+     "year": 2026,
+     "url": "https://doi.org/10.22876/kab.2026.40.2.002"
+    },
+    {
+     "title": "The Effects of News Framing and Message Type on Preventive Behavioral Intention and Attitude Toward Health Vaccination : Focusing on the Mediating Rol",
+     "year": 2026,
+     "url": "https://doi.org/10.22876/kab.2026.40.1.009"
+    },
+    {
+     "title": "A Study on the Representation of Virtual Humans : Focusing on Jean Baudrillard’s Theory of Simulation",
+     "year": 2025,
+     "url": "https://doi.org/10.22876/kab.2025.39.2.001"
+    },
+    {
+     "title": "Audience Perceptions of Public Broadcasting : Focusing on Factors Affecting the Evaluation of the Credibility and Role Importance of KBS",
+     "year": 2024,
+     "url": "https://doi.org/10.22876/kab.2024.38.6.004"
+    },
+    {
+     "title": "Enhancing Public Communication in South Korea : Insights from the UK’s GCS and Expert Perspectives",
+     "year": 2024,
+     "url": "https://doi.org/10.22876/kab.2024.38.2.001"
+    },
+    {
+     "title": "‘Squid Game’ in the Korean Drama Market : Focusing on Changes in the Incentive System in the Global OTT Ecosystem",
+     "year": 2023,
+     "url": "https://doi.org/10.22876/kab.2023.37.5.001"
+    }
+   ],
+   "source_urls": [
+    "https://api.crossref.org/journals/1229-0254/works?filter=from-pub-date:2021-01-01",
+    "https://kabs.or.kr/homepage/custom/journal1"
+   ],
+   "title_language": "영문 번역 제목(Crossref 등록 형태)을 한국어 주제 사전으로 집계"
+  },
+  {
+   "id": "JP-MEDIA_SOCIETY",
+   "journal_id": "media-society",
+   "name": "언론과 사회",
+   "accessed": "2026-10-23",
+   "status": "ok",
+   "source_url": "https://api.crossref.org/journals/1228-954X/works",
+   "applies_to": [
+    "all"
+   ],
+   "text": "제목 기반 주제어 빈도·방법 단서 집계 프로파일(초록 미사용).",
+   "n_articles_sampled": 92,
+   "sampled_period": "2021-2026",
+   "topic_keywords": [
+    {
+     "term": "이론·개념화",
+     "n_titles": 18,
+     "share": 0.196
+    },
+    {
+     "term": "콘텐츠 산업",
+     "n_titles": 14,
+     "share": 0.152
+    },
+    {
+     "term": "정치·선거",
+     "n_titles": 12,
+     "share": 0.13
+    },
+    {
+     "term": "플랫폼",
+     "n_titles": 11,
+     "share": 0.12
+    },
+    {
+     "term": "저널리즘",
+     "n_titles": 10,
+     "share": 0.109
+    },
+    {
+     "term": "이용 행태",
+     "n_titles": 10,
+     "share": 0.109
+    },
+    {
+     "term": "뉴스",
+     "n_titles": 10,
+     "share": 0.109
+    },
+    {
+     "term": "인공지능·AI",
+     "n_titles": 10,
+     "share": 0.109
+    },
+    {
+     "term": "방송·텔레비전",
+     "n_titles": 9,
+     "share": 0.098
+    },
+    {
+     "term": "국제·다문화",
+     "n_titles": 8,
+     "share": 0.087
+    },
+    {
+     "term": "시민 참여",
+     "n_titles": 5,
+     "share": 0.054
+    },
+    {
+     "term": "음악·영화·팟캐스트",
+     "n_titles": 4,
+     "share": 0.043
+    },
+    {
+     "term": "젠더",
+     "n_titles": 4,
+     "share": 0.043
+    },
+    {
+     "term": "언론 신뢰",
+     "n_titles": 4,
+     "share": 0.043
+    },
+    {
+     "term": "정보 이용·추천",
+     "n_titles": 4,
+     "share": 0.043
+    },
+    {
+     "term": "수용자·이용",
+     "n_titles": 4,
+     "share": 0.043
+    },
+    {
+     "term": "팬덤·K콘텐츠",
+     "n_titles": 4,
+     "share": 0.043
+    },
+    {
+     "term": "청소년·아동",
+     "n_titles": 3,
+     "share": 0.033
+    },
+    {
+     "term": "OTT·스트리밍",
+     "n_titles": 3,
+     "share": 0.033
+    },
+    {
+     "term": "설득·메시지",
+     "n_titles": 3,
+     "share": 0.033
+    }
+   ],
+   "method_mix": {
+    "survey": 0.011,
+    "experiment": 0.0,
+    "content_analysis": 0.076,
+    "computational": 0.022,
+    "qualitative": 0.033,
+    "review": 0.196,
+    "unclassified": 0.696
+   },
+   "method_mix_basis": "제목 단서 규칙으로 중복 허용 분류; unclassified는 단서 없는 비율. 실제 방법 비중이 아니라 제목에 드러난 비율임",
+   "typical_length_pages": {
+    "median": 50.0,
+    "p25": 43.0,
+    "p75": 59.0,
+    "n": 92
+   },
+   "length_basis": "Crossref 쪽수 범위(시작-끝)로 계산한 인쇄 쪽수; 글자수 아님",
+   "scope_paraphrase": "사회 속의 언론현상에 초점을 두고, 이론적 접근과 무관하게 학문적 엄밀성을 갖춘 연구자에게 열린 새로운 연구와 논쟁의 장을 지향한다(학술지 소개 요약).",
+   "sample_titles": [
+    {
+     "title": "Bridging Cultural Geopolitics and Global Storytelling : An Exploratory Investigation for the ‘Local Opt-Out Creation’ Hypothesis",
+     "year": 2026,
+     "url": "https://doi.org/10.52874/medsoc.2026.08.34.3.156"
+    },
+    {
+     "title": "Short-form Content and the Reconfiguration of Drama Reception : Paratextual Mediation in the Platform Environment",
+     "year": 2026,
+     "url": "https://doi.org/10.52874/medsoc.2026.02.34.1.164"
+    },
+    {
+     "title": "Anti-Foreign Imaginaries in the 1980s and a Preliminary Examination of Socio-Cultural History of Foreignness in South Korea",
+     "year": 2025,
+     "url": "https://doi.org/10.52874/medsoc.2025.02.33.1.116"
+    },
+    {
+     "title": "On Critically Illuminating the Varied Roles of Television Humanities Contents in Contemporary South Korea",
+     "year": 2024,
+     "url": "https://doi.org/10.52874/medsoc.2024.08.32.3.55"
+    },
+    {
+     "title": "Conditions for Generating the Public for Reflexive Journalism : Audiences Observing Journalism and Journalists Practicing Transparency",
+     "year": 2023,
+     "url": "https://doi.org/10.52874/medsoc.2023.11.31.4.318"
+    },
+    {
+     "title": "South Korean Democracy and Public, Public Opinion, Public Opinion Poll : From Ideology to Imagology?",
+     "year": 2023,
+     "url": "https://doi.org/10.52874/medsoc.2023.05.31.2.90"
+    },
+    {
+     "title": "Unstable Identities of the Youth in Non-Metropolitan Areas Represented by Popular Cultural Contents : Focusing on the Textual Analysis of Dramas and I",
+     "year": 2022,
+     "url": "https://doi.org/10.52874/medsoc.2022.08.30.3.42"
+    },
+    {
+     "title": "A Conceptual Study of Media Trust",
+     "year": 2022,
+     "url": "https://doi.org/10.52874/medsoc.2022.02.30.1.99"
+    }
+   ],
+   "source_urls": [
+    "https://api.crossref.org/journals/1228-954X/works?filter=from-pub-date:2021-01-01",
+    "https://mediasociety.or.kr/homepage/custom/introduce"
+   ],
+   "title_language": "영문 번역 제목(Crossref 등록 형태)을 한국어 주제 사전으로 집계"
+  },
+  {
+   "id": "JP-KJCI",
+   "journal_id": "kjci",
+   "name": "한국언론정보학보",
+   "accessed": "2026-10-23",
+   "status": "ok",
+   "source_url": "https://api.crossref.org/journals/1598-3757/works",
+   "applies_to": [
+    "all"
+   ],
+   "text": "제목 기반 주제어 빈도·방법 단서 집계 프로파일(초록 미사용).",
+   "n_articles_sampled": 228,
+   "sampled_period": "2021-2026",
+   "topic_keywords": [
+    {
+     "term": "뉴스",
+     "n_titles": 38,
+     "share": 0.167
+    },
+    {
+     "term": "방송·텔레비전",
+     "n_titles": 33,
+     "share": 0.145
+    },
+    {
+     "term": "효과",
+     "n_titles": 29,
+     "share": 0.127
+    },
+    {
+     "term": "정치·선거",
+     "n_titles": 28,
+     "share": 0.123
+    },
+    {
+     "term": "디지털·뉴미디어",
+     "n_titles": 24,
+     "share": 0.105
+    },
+    {
+     "term": "저널리즘",
+     "n_titles": 21,
+     "share": 0.092
+    },
+    {
+     "term": "건강·보건 커뮤니케이션",
+     "n_titles": 21,
+     "share": 0.092
+    },
+    {
+     "term": "인식·태도",
+     "n_titles": 19,
+     "share": 0.083
+    },
+    {
+     "term": "지역",
+     "n_titles": 17,
+     "share": 0.075
+    },
+    {
+     "term": "국제·다문화",
+     "n_titles": 16,
+     "share": 0.07
+    },
+    {
+     "term": "인공지능·AI",
+     "n_titles": 16,
+     "share": 0.07
+    },
+    {
+     "term": "플랫폼",
+     "n_titles": 16,
+     "share": 0.07
+    },
+    {
+     "term": "콘텐츠 산업",
+     "n_titles": 16,
+     "share": 0.07
+    },
+    {
+     "term": "수용자·이용",
+     "n_titles": 16,
+     "share": 0.07
+    },
+    {
+     "term": "정보 이용·추천",
+     "n_titles": 15,
+     "share": 0.066
+    },
+    {
+     "term": "이론·개념화",
+     "n_titles": 14,
+     "share": 0.061
+    },
+    {
+     "term": "젠더",
+     "n_titles": 14,
+     "share": 0.061
+    },
+    {
+     "term": "댓글·온라인 커뮤니티",
+     "n_titles": 13,
+     "share": 0.057
+    },
+    {
+     "term": "정책·규제",
+     "n_titles": 12,
+     "share": 0.053
+    },
+    {
+     "term": "환경·기후",
+     "n_titles": 12,
+     "share": 0.053
+    }
+   ],
+   "method_mix": {
+    "survey": 0.013,
+    "experiment": 0.0,
+    "content_analysis": 0.167,
+    "computational": 0.057,
+    "qualitative": 0.066,
+    "review": 0.07,
+    "unclassified": 0.68
+   },
+   "method_mix_basis": "제목 단서 규칙으로 중복 허용 분류; unclassified는 단서 없는 비율. 실제 방법 비중이 아니라 제목에 드러난 비율임",
+   "typical_length_pages": {
+    "median": 34.0,
+    "p25": 30.25,
+    "p75": 40.0,
+    "n": 228
+   },
+   "length_basis": "Crossref 쪽수 범위(시작-끝)로 계산한 인쇄 쪽수; 글자수 아님",
+   "scope_paraphrase": "언론 현상에 대해 비판적 관점에서 연구하고 합리적 대안을 제시하려는 학문적 실천을 위한 학술지(학보 소개 인용).",
+   "sample_titles": [
+    {
+     "title": "Agenda-Setting Mechanisms and the Public Sphere Function of Television Current Affairs Debate Programs : A Diachronic Analysis of MBC’s 100-Minute Deb",
+     "year": 2026,
+     "url": "https://doi.org/10.46407/kjci.2026.10.139.101"
+    },
+    {
+     "title": "Mapping the Ecomedia Topography of AI : Toward a New Research Domain",
+     "year": 2026,
+     "url": "https://doi.org/10.46407/kjci.2026.04.136.275"
+    },
+    {
+     "title": "Changes and Meanings in Korean Media Coverage of Feminism : A Structural Topic Modeling (STM) Analysis of Major Daily Newspapers, 2014–2023",
+     "year": 2025,
+     "url": "https://doi.org/10.46407/kjci.2025.10.133.71"
+    },
+    {
+     "title": "Discursive Offensive with Empty Signifiers : Focusing on the ‘Hypocrisy’ of the Moon Jae-In Government, Democratic Party, and of the Liberals",
+     "year": 2025,
+     "url": "https://doi.org/10.46407/kjci.2025.02.129.7"
+    },
+    {
+     "title": "Emotional YouTube Thumbnails and Uncivil Comments : Methodological Convergence of Machine Learning Identification and Traditional Content Analysis, wi",
+     "year": 2023,
+     "url": "https://doi.org/10.46407/kjci.2023.12.122.7"
+    },
+    {
+     "title": "An Exploratory Study on the Exaggerated Expressions in Reports Broadcasting on ‘COVID-19’",
+     "year": 2023,
+     "url": "https://doi.org/10.46407/kjci.2023.04.118.76"
+    },
+    {
+     "title": "Ritualization of Post-tourism on Television Reality Show : A Case Study of 〈Yoon Stay〉",
+     "year": 2022,
+     "url": "https://doi.org/10.46407/kjci.2022.06.113.36"
+    },
+    {
+     "title": "Reconfiguring the Pandemic Norms through Sexuality and Imagining Queer Collective Care",
+     "year": 2021,
+     "url": "https://doi.org/10.46407/kjci.2021.12.110.49"
+    }
+   ],
+   "source_urls": [
+    "https://api.crossref.org/journals/1598-3757/works?filter=from-pub-date:2021-01-01",
+    "https://kacis.or.kr/homepage/custom/newspaper"
+   ],
+   "title_language": "영문 번역 제목(Crossref 등록 형태)을 한국어 주제 사전으로 집계"
+  },
+  {
+   "id": "JP-COMM_THEORIES",
+   "journal_id": "comm-theories",
+   "name": "커뮤니케이션 이론",
+   "accessed": "2026-10-23",
+   "status": "ok",
+   "source_url": "https://api.crossref.org/journals/1738-7221/works",
+   "applies_to": [
+    "all"
+   ],
+   "text": "제목 기반 주제어 빈도·방법 단서 집계 프로파일(초록 미사용).",
+   "n_articles_sampled": 84,
+   "sampled_period": "2021-2026",
+   "topic_keywords": [
+    {
+     "term": "이론·개념화",
+     "n_titles": 19,
+     "share": 0.226
+    },
+    {
+     "term": "방송·텔레비전",
+     "n_titles": 11,
+     "share": 0.131
+    },
+    {
+     "term": "뉴스",
+     "n_titles": 10,
+     "share": 0.119
+    },
+    {
+     "term": "정보 이용·추천",
+     "n_titles": 10,
+     "share": 0.119
+    },
+    {
+     "term": "효과",
+     "n_titles": 8,
+     "share": 0.095
+    },
+    {
+     "term": "디지털·뉴미디어",
+     "n_titles": 7,
+     "share": 0.083
+    },
+    {
+     "term": "빅데이터·텍스트마이닝",
+     "n_titles": 7,
+     "share": 0.083
+    },
+    {
+     "term": "인식·태도",
+     "n_titles": 6,
+     "share": 0.071
+    },
+    {
+     "term": "건강·보건 커뮤니케이션",
+     "n_titles": 6,
+     "share": 0.071
+    },
+    {
+     "term": "노년·세대",
+     "n_titles": 6,
+     "share": 0.071
+    },
+    {
+     "term": "인공지능·AI",
+     "n_titles": 6,
+     "share": 0.071
+    },
+    {
+     "term": "감정·정서",
+     "n_titles": 5,
+     "share": 0.06
+    },
+    {
+     "term": "이용 행태",
+     "n_titles": 5,
+     "share": 0.06
+    },
+    {
+     "term": "콘텐츠 산업",
+     "n_titles": 5,
+     "share": 0.06
+    },
+    {
+     "term": "유튜브",
+     "n_titles": 4,
+     "share": 0.048
+    },
+    {
+     "term": "정치·선거",
+     "n_titles": 4,
+     "share": 0.048
+    },
+    {
+     "term": "저널리즘",
+     "n_titles": 4,
+     "share": 0.048
+    },
+    {
+     "term": "댓글·온라인 커뮤니티",
+     "n_titles": 4,
+     "share": 0.048
+    },
+    {
+     "term": "젠더",
+     "n_titles": 3,
+     "share": 0.036
+    },
+    {
+     "term": "갈등·사회운동",
+     "n_titles": 3,
+     "share": 0.036
+    }
+   ],
+   "method_mix": {
+    "survey": 0.012,
+    "experiment": 0.012,
+    "content_analysis": 0.083,
+    "computational": 0.095,
+    "qualitative": 0.071,
+    "review": 0.167,
+    "unclassified": 0.595
+   },
+   "method_mix_basis": "제목 단서 규칙으로 중복 허용 분류; unclassified는 단서 없는 비율. 실제 방법 비중이 아니라 제목에 드러난 비율임",
+   "typical_length_pages": {
+    "median": 49.0,
+    "p25": 43.0,
+    "p75": 53.0,
+    "n": 84
+   },
+   "length_basis": "Crossref 쪽수 범위(시작-끝)로 계산한 인쇄 쪽수; 글자수 아님",
+   "scope_paraphrase": null,
+   "sample_titles": [
+    {
+     "title": "Making Taken-for-Granted Concepts Strange Again",
+     "year": 2026,
+     "url": "https://doi.org/10.20879/ct.2026.22.3.005"
+    },
+    {
+     "title": "Partisan Perspectives in News Coverage of the Low Fertility Rate Issue : A News Frame Analysis",
+     "year": 2026,
+     "url": "https://doi.org/10.20879/ct.2026.22.1.160"
+    },
+    {
+     "title": "Expanding and Reconstructing the Concept of Press Freedom : Focusing on Court Rulings and the European Media Freedom Act",
+     "year": 2025,
+     "url": "https://doi.org/10.20879/ct.2025.21.1.5"
+    },
+    {
+     "title": "Reflections on 100 Years of Korean Critical Communication Studies and New Goals for the Future : An Intellectual History Perspective",
+     "year": 2024,
+     "url": "https://doi.org/10.20879/ct.2024.20.3.36"
+    },
+    {
+     "title": "Questioning Anthropomorphism as an AI Techno-myth : A Case Study of the chatbot ‘Iruda’",
+     "year": 2023,
+     "url": "https://doi.org/10.20879/ct.2023.19.4.109"
+    },
+    {
+     "title": "Global OTT, the World of Platform Realism : OTT Epic Drama and Struggle of Homo Sacer",
+     "year": 2023,
+     "url": "https://doi.org/10.20879/ct.2023.19.1.005"
+    },
+    {
+     "title": "How Does a Company Secure Legitimacy through ESG? : A Qualitative Interview Exploring Perceptions of ESG Practitioners",
+     "year": 2022,
+     "url": "https://doi.org/10.20879/ct.2022.18.3.135"
+    },
+    {
+     "title": "Digital free labor - Debates, evolutions, and restoring commons",
+     "year": 2021,
+     "url": "https://doi.org/10.20879/ct.2021.17.3.005"
+    }
+   ],
+   "source_urls": [
+    "https://api.crossref.org/journals/1738-7221/works?filter=from-pub-date:2021-01-01"
+   ],
+   "title_language": "영문 번역 제목(Crossref 등록 형태)을 한국어 주제 사전으로 집계"
+  },
+  {
+   "id": "JP-KJA",
+   "journal_id": "kja",
+   "name": "광고학연구",
+   "accessed": "2026-10-23",
+   "status": "unavailable",
+   "reason": "KCI robots.txt 금지; 카탈로그 ISSN 1225-0554은 Crossref에 없음(404); koads.or.kr은 robots.txt가 404여서 목록을 열람하지 않음(Crossref의 유사 이름 학술지 2287-1063과 동일 학술지인지 확인하지 못해 사용하지 않음)",
+   "source_url": "https://www.kci.go.kr/kciportal/po/search/poCitaView.kci?sereId=000514",
+   "applies_to": [
+    "all"
+   ],
+   "text": "공개 목차를 규칙 범위에서 수집하지 못해 프로파일을 만들지 않음."
+  },
+  {
+   "id": "JP-KJAPR",
+   "journal_id": "kjapr",
+   "name": "한국광고홍보학보",
+   "accessed": "2026-10-23",
+   "status": "ok",
+   "source_url": "https://api.crossref.org/journals/1738-2475/works",
+   "applies_to": [
+    "all"
+   ],
+   "text": "제목 기반 주제어 빈도·방법 단서 집계 프로파일(초록 미사용).",
+   "n_articles_sampled": 158,
+   "sampled_period": "2021-2026",
+   "topic_keywords": [
+    {
+     "term": "효과",
+     "n_titles": 79,
+     "share": 0.5
+    },
+    {
+     "term": "광고",
+     "n_titles": 40,
+     "share": 0.253
+    },
+    {
+     "term": "인식·태도",
+     "n_titles": 35,
+     "share": 0.222
+    },
+    {
+     "term": "PR·위기커뮤니케이션",
+     "n_titles": 29,
+     "share": 0.184
+    },
+    {
+     "term": "수용자·이용",
+     "n_titles": 27,
+     "share": 0.171
+    },
+    {
+     "term": "설득·메시지",
+     "n_titles": 23,
+     "share": 0.146
+    },
+    {
+     "term": "이용 행태",
+     "n_titles": 22,
+     "share": 0.139
+    },
+    {
+     "term": "소비자 태도·구매의도",
+     "n_titles": 22,
+     "share": 0.139
+    },
+    {
+     "term": "브랜드",
+     "n_titles": 16,
+     "share": 0.101
+    },
+    {
+     "term": "인플루언서·크리에이터",
+     "n_titles": 16,
+     "share": 0.101
+    },
+    {
+     "term": "디지털·뉴미디어",
+     "n_titles": 15,
+     "share": 0.095
+    },
+    {
+     "term": "환경·기후",
+     "n_titles": 12,
+     "share": 0.076
+    },
+    {
+     "term": "몰입·참여도",
+     "n_titles": 12,
+     "share": 0.076
+    },
+    {
+     "term": "미디어 리터러시·교육",
+     "n_titles": 11,
+     "share": 0.07
+    },
+    {
+     "term": "이론·개념화",
+     "n_titles": 11,
+     "share": 0.07
+    },
+    {
+     "term": "건강·보건 커뮤니케이션",
+     "n_titles": 11,
+     "share": 0.07
+    },
+    {
+     "term": "정책·규제",
+     "n_titles": 10,
+     "share": 0.063
+    },
+    {
+     "term": "정보 이용·추천",
+     "n_titles": 10,
+     "share": 0.063
+    },
+    {
+     "term": "언론 신뢰",
+     "n_titles": 10,
+     "share": 0.063
+    },
+    {
+     "term": "재난·위기",
+     "n_titles": 10,
+     "share": 0.063
+    }
+   ],
+   "method_mix": {
+    "survey": 0.063,
+    "experiment": 0.006,
+    "content_analysis": 0.057,
+    "computational": 0.044,
+    "qualitative": 0.044,
+    "review": 0.019,
+    "unclassified": 0.804
+   },
+   "method_mix_basis": "제목 단서 규칙으로 중복 허용 분류; unclassified는 단서 없는 비율. 실제 방법 비중이 아니라 제목에 드러난 비율임",
+   "typical_length_pages": {
+    "median": 36.0,
+    "p25": 32.0,
+    "p75": 43.0,
+    "n": 158
+   },
+   "length_basis": "Crossref 쪽수 범위(시작-끝)로 계산한 인쇄 쪽수; 글자수 아님",
+   "scope_paraphrase": "투고 안내에 적힌 연구 분야: 광고, PR, 미디어, 소비자심리, 마케팅 일반.",
+   "sample_titles": [
+    {
+     "title": "A Study on the Role of Outcome Expectation in Climate Change Response Behavioral Intention : Focusing on the Mediating Effect of Collective Efficacy a",
+     "year": 2026,
+     "url": "https://doi.org/10.16914/kjapr.2026.28.3.140"
+    },
+    {
+     "title": "The Effects of Metaverse Advertising from an Experiential Marketing Perspective : The Mediation of Virtual Brand Experiences and the Moderating Effect",
+     "year": 2026,
+     "url": "https://doi.org/10.16914/kjapr.2026.28.1.5"
+    },
+    {
+     "title": "The Impact of Storytelling and Prior Reputation on ESG-Washing Crisis Responses in Professional Sports Teams",
+     "year": 2025,
+     "url": "https://doi.org/10.16914/kjapr.2025.27.2.5"
+    },
+    {
+     "title": "Determinants of Continuous Use of Generative AI : Focusing on the Extended Technology Acceptance Model (ETAM) and AI Literacy",
+     "year": 2024,
+     "url": "https://doi.org/10.16914/kjapr.2024.26.3.96"
+    },
+    {
+     "title": "Metaverse Sports Events : An Investigation of Marketing Communication Effects",
+     "year": 2023,
+     "url": "https://doi.org/10.16914/kjapr.2023.25.3.113"
+    },
+    {
+     "title": "A Study on the Influence of Brand Activism Components : Focusing on Consumer Perception",
+     "year": 2022,
+     "url": "https://doi.org/10.16914/kjapr.2022.24.4.117"
+    },
+    {
+     "title": "A Study of Developing Customized Risk Communication in the COVID-19 Context by Extending the Situational Theory of Problem Solving(STOPS)",
+     "year": 2022,
+     "url": "https://doi.org/10.16914/kjapr.2022.24.3.69"
+    },
+    {
+     "title": "What Factors Affect the Perception of Authenticity of Corporate PR Campaigns?",
+     "year": 2021,
+     "url": "https://doi.org/10.16914/kjapr.2021.23.4.300"
+    }
+   ],
+   "source_urls": [
+    "https://api.crossref.org/journals/1738-2475/works?filter=from-pub-date:2021-01-01",
+    "https://kadpr.or.kr/homepage/custom/promotion"
+   ],
+   "title_language": "영문 번역 제목(Crossref 등록 형태)을 한국어 주제 사전으로 집계"
+  },
+  {
+   "id": "JP-ADVERTISING_RESEARCH",
+   "journal_id": "advertising-research",
+   "name": "광고연구",
+   "accessed": "2026-10-23",
+   "status": "ok",
+   "source_url": "https://api.crossref.org/journals/1227-8181/works",
+   "applies_to": [
+    "all"
+   ],
+   "text": "제목 기반 주제어 빈도·방법 단서 집계 프로파일(초록 미사용).",
+   "n_articles_sampled": 126,
+   "sampled_period": "2021-2026",
+   "topic_keywords": [
+    {
+     "term": "효과",
+     "n_titles": 76,
+     "share": 0.603
+    },
+    {
+     "term": "광고",
+     "n_titles": 45,
+     "share": 0.357
+    },
+    {
+     "term": "수용자·이용",
+     "n_titles": 35,
+     "share": 0.278
+    },
+    {
+     "term": "인식·태도",
+     "n_titles": 24,
+     "share": 0.19
+    },
+    {
+     "term": "소비자 태도·구매의도",
+     "n_titles": 21,
+     "share": 0.167
+    },
+    {
+     "term": "설득·메시지",
+     "n_titles": 20,
+     "share": 0.159
+    },
+    {
+     "term": "디지털·뉴미디어",
+     "n_titles": 14,
+     "share": 0.111
+    },
+    {
+     "term": "정보 이용·추천",
+     "n_titles": 13,
+     "share": 0.103
+    },
+    {
+     "term": "건강·보건 커뮤니케이션",
+     "n_titles": 11,
+     "share": 0.087
+    },
+    {
+     "term": "몰입·참여도",
+     "n_titles": 11,
+     "share": 0.087
+    },
+    {
+     "term": "브랜드",
+     "n_titles": 11,
+     "share": 0.087
+    },
+    {
+     "term": "인플루언서·크리에이터",
+     "n_titles": 11,
+     "share": 0.087
+    },
+    {
+     "term": "가상·메타버스·VR",
+     "n_titles": 11,
+     "share": 0.087
+    },
+    {
+     "term": "인공지능·AI",
+     "n_titles": 10,
+     "share": 0.079
+    },
+    {
+     "term": "재난·위기",
+     "n_titles": 9,
+     "share": 0.071
+    },
+    {
+     "term": "소셜미디어",
+     "n_titles": 9,
+     "share": 0.071
+    },
+    {
+     "term": "이용 행태",
+     "n_titles": 9,
+     "share": 0.071
+    },
+    {
+     "term": "환경·기후",
+     "n_titles": 9,
+     "share": 0.071
+    },
+    {
+     "term": "콘텐츠 산업",
+     "n_titles": 9,
+     "share": 0.071
+    },
+    {
+     "term": "노년·세대",
+     "n_titles": 8,
+     "share": 0.063
+    }
+   ],
+   "method_mix": {
+    "survey": 0.087,
+    "experiment": 0.0,
+    "content_analysis": 0.056,
+    "computational": 0.016,
+    "qualitative": 0.056,
+    "review": 0.016,
+    "unclassified": 0.77
+   },
+   "method_mix_basis": "제목 단서 규칙으로 중복 허용 분류; unclassified는 단서 없는 비율. 실제 방법 비중이 아니라 제목에 드러난 비율임",
+   "typical_length_pages": {
+    "median": 34.0,
+    "p25": 30.0,
+    "p75": 39.25,
+    "n": 126
+   },
+   "length_basis": "Crossref 쪽수 범위(시작-끝)로 계산한 인쇄 쪽수; 글자수 아님",
+   "scope_paraphrase": null,
+   "sample_titles": [
+    {
+     "title": "Psychological and Normative Predictors of Summary Video Viewing and Original Content Seeking",
+     "year": 2026,
+     "url": "https://doi.org/10.16914/ar.2026.150.126"
+    },
+    {
+     "title": "Which Instagram Advertisements Are Most Effective?: Based on the Interaction Effects of Post Type, Visual Effects, and Advertising Appeal",
+     "year": 2026,
+     "url": "https://doi.org/10.16914/ar.2026.148.84"
+    },
+    {
+     "title": "The Impact of Consumption Value on Green Self-Identity and Continuous Use Intention to Eco-friendly App: Focusing on the Moderating Effect of Perceive",
+     "year": 2025,
+     "url": "https://doi.org/10.16914/ar.2025.144.144"
+    },
+    {
+     "title": "Development and Validation of Moral Belief Consumption Tendency Scale",
+     "year": 2024,
+     "url": "https://doi.org/10.16914/ar.2024.142.5"
+    },
+    {
+     "title": "Comparative Study on Consumer-Expert Perception of Advertising Definition Elements, Advertising Value, and New Type of Advertising Scope in the Digita",
+     "year": 2023,
+     "url": "https://doi.org/10.16914/ar.2023.139.237"
+    },
+    {
+     "title": "Chinese Consumers\" Intentions to Use Unmanned Food Delivery Services: Focusing on the Innovation Resistance Theory",
+     "year": 2023,
+     "url": "https://doi.org/10.16914/ar.2023.137.5"
+    },
+    {
+     "title": "Antecedents and Consequences of Offline Relationships Originated from the Use of Online Community, ‘Carrot Market’",
+     "year": 2022,
+     "url": "https://doi.org/10.16914/ar.2022.135.87"
+    },
+    {
+     "title": "The Differences in Policy Communication by the Types of Public Policy and National Government Agencies",
+     "year": 2021,
+     "url": "https://doi.org/10.16914/ar.2021.131.5"
+    }
+   ],
+   "source_urls": [
+    "https://api.crossref.org/journals/1227-8181/works?filter=from-pub-date:2021-01-01"
+   ],
+   "title_language": "영문 번역 제목(Crossref 등록 형태)을 한국어 주제 사전으로 집계"
+  },
+  {
+   "id": "JP-PR_RESEARCH",
+   "journal_id": "pr-research",
+   "name": "PR연구 (구 홍보학연구)",
+   "accessed": "2026-10-23",
+   "status": "unavailable",
+   "reason": "KCI robots.txt 금지; 카탈로그의 eISSN 2982-8066은 Crossref에서 404; 학회 사이트(kaspr.net)는 접속 실패(응답 없음)",
+   "source_url": "https://www.kci.go.kr/kciportal/po/search/poCitaView.kci?sereId=001026",
+   "applies_to": [
+    "all"
+   ],
+   "text": "공개 목차를 규칙 범위에서 수집하지 못해 프로파일을 만들지 않음."
+  },
+  {
+   "id": "JP-JCR_SNU",
+   "journal_id": "jcr-snu",
+   "name": "언론정보연구",
+   "accessed": "2026-10-23",
+   "status": "unavailable",
+   "reason": "KCI 학술지 페이지는 robots.txt(User-agent * Disallow /)로 크롤링 금지; Crossref(ISSN 1738-6195)의 최신 등록 논문이 2019년이라 2021-2026 구간 데이터 없음; icr.snu.ac.kr 목차는 열람하지 않음",
+   "source_url": "https://www.kci.go.kr/kciportal/po/search/poCitaView.kci?sereId=002108",
+   "applies_to": [
+    "all"
+   ],
+   "text": "공개 목차를 규칙 범위에서 수집하지 못해 프로파일을 만들지 않음."
+  },
+  {
+   "id": "JP-JCAS",
+   "journal_id": "jcas",
+   "name": "사이버커뮤니케이션학보",
+   "accessed": "2026-10-23",
+   "status": "ok",
+   "source_url": "https://api.crossref.org/journals/1598-5733/works",
+   "applies_to": [
+    "all"
+   ],
+   "text": "제목 기반 주제어 빈도·방법 단서 집계 프로파일(초록 미사용).",
+   "n_articles_sampled": 93,
+   "sampled_period": "2021-2026",
+   "topic_keywords": [
+    {
+     "term": "효과",
+     "n_titles": 40,
+     "share": 0.43
+    },
+    {
+     "term": "디지털·뉴미디어",
+     "n_titles": 21,
+     "share": 0.226
+    },
+    {
+     "term": "인공지능·AI",
+     "n_titles": 15,
+     "share": 0.161
+    },
+    {
+     "term": "수용자·이용",
+     "n_titles": 15,
+     "share": 0.161
+    },
+    {
+     "term": "뉴스",
+     "n_titles": 14,
+     "share": 0.151
+    },
+    {
+     "term": "가상·메타버스·VR",
+     "n_titles": 14,
+     "share": 0.151
+    },
+    {
+     "term": "인식·태도",
+     "n_titles": 13,
+     "share": 0.14
+    },
+    {
+     "term": "정보 이용·추천",
+     "n_titles": 10,
+     "share": 0.108
+    },
+    {
+     "term": "유튜브",
+     "n_titles": 10,
+     "share": 0.108
+    },
+    {
+     "term": "감정·정서",
+     "n_titles": 9,
+     "share": 0.097
+    },
+    {
+     "term": "미디어 리터러시·교육",
+     "n_titles": 9,
+     "share": 0.097
+    },
+    {
+     "term": "댓글·온라인 커뮤니티",
+     "n_titles": 8,
+     "share": 0.086
+    },
+    {
+     "term": "빅데이터·텍스트마이닝",
+     "n_titles": 8,
+     "share": 0.086
+    },
+    {
+     "term": "이론·개념화",
+     "n_titles": 6,
+     "share": 0.065
+    },
+    {
+     "term": "환경·기후",
+     "n_titles": 6,
+     "share": 0.065
+    },
+    {
+     "term": "혐오·차별",
+     "n_titles": 6,
+     "share": 0.065
+    },
+    {
+     "term": "노년·세대",
+     "n_titles": 6,
+     "share": 0.065
+    },
+    {
+     "term": "청소년·아동",
+     "n_titles": 5,
+     "share": 0.054
+    },
+    {
+     "term": "설득·메시지",
+     "n_titles": 5,
+     "share": 0.054
+    },
+    {
+     "term": "언론 신뢰",
+     "n_titles": 5,
+     "share": 0.054
+    }
+   ],
+   "method_mix": {
+    "survey": 0.054,
+    "experiment": 0.0,
+    "content_analysis": 0.118,
+    "computational": 0.086,
+    "qualitative": 0.022,
+    "review": 0.054,
+    "unclassified": 0.753
+   },
+   "method_mix_basis": "제목 단서 규칙으로 중복 허용 분류; unclassified는 단서 없는 비율. 실제 방법 비중이 아니라 제목에 드러난 비율임",
+   "typical_length_pages": {
+    "median": 46,
+    "p25": 40.0,
+    "p75": 53.0,
+    "n": 93
+   },
+   "length_basis": "Crossref 쪽수 범위(시작-끝)로 계산한 인쇄 쪽수; 글자수 아님",
+   "scope_paraphrase": "사이버 공간 커뮤니케이션에 대한 학제적 연구에 중점을 둔다(학회 소개 문구이며 학술지 단독 투고 범위 아님).",
+   "sample_titles": [
+    {
+     "title": "Discursive Expressions of Moral Disengagement in YouTube Comments on Sexual Threats in Metaverse Environments: An AI-Assisted Content Analysis",
+     "year": 2026,
+     "url": "https://doi.org/10.36494/jcas.2026.09.43.3.117"
+    },
+    {
+     "title": "Reconstructing the EU eGovernment Benchmark for Assessing the Inclusiveness of Digital Public Services in Korea: An Exploratory Policy Study",
+     "year": 2026,
+     "url": "https://doi.org/10.36494/jcas.2026.06.43.2.61"
+    },
+    {
+     "title": "Am I Happy on Social Media? Upper Social Comparison and Self-Enhancement Tendency in the Link between Edited Self-Presentation and Life Satisfaction",
+     "year": 2025,
+     "url": "https://doi.org/10.36494/jcas.2025.09.42.3.67"
+    },
+    {
+     "title": "Characteristics of Food Influencers and Mimicry of Generation Z in Vietnam: Focusing on Taste Leadership and Opinion Leadership",
+     "year": 2024,
+     "url": "https://doi.org/10.36494/jcas.2024.12.41.4.195"
+    },
+    {
+     "title": "The Impact of Selective Exposure on Attitude Polarization in the Issue of Gender Conflict among 20-somethings: Focusing on the Moderating Effects of O",
+     "year": 2024,
+     "url": "https://doi.org/10.36494/jcas.2024.03.41.1.189"
+    },
+    {
+     "title": "How Does YouTube “Cyber-Wrecker” Channels Generate Toxicity?: The Effects of YouTuber’s Anonymity, Normative Conformity, and Echo-Chamber of Hate on M",
+     "year": 2023,
+     "url": "https://doi.org/10.36494/jcas.2023.06.40.2.53"
+    },
+    {
+     "title": "A Meta-Analysis of OTT(Over-The-Top) Service Research in Korea",
+     "year": 2022,
+     "url": "https://doi.org/10.36494/jcas.2022.12.39.4.163"
+    },
+    {
+     "title": "Effects of Internet News User Interface and Consumer Characteristics on Dual Attitudes on Text Advertising",
+     "year": 2022,
+     "url": "https://doi.org/10.36494/jcas.2022.06.39.2.55"
+    }
+   ],
+   "source_urls": [
+    "https://api.crossref.org/journals/1598-5733/works?filter=from-pub-date:2021-01-01",
+    "https://www.cybercom.or.kr"
+   ],
+   "title_language": "영문 번역 제목(Crossref 등록 형태)을 한국어 주제 사전으로 집계"
+  },
+  {
+   "id": "JP-KJBTR",
+   "journal_id": "kjbtr",
+   "name": "방송통신연구",
+   "accessed": "2026-10-23",
+   "status": "ok",
+   "source_url": "https://api.crossref.org/journals/2288-3134/works",
+   "applies_to": [
+    "all"
+   ],
+   "text": "제목 기반 주제어 빈도·방법 단서 집계 프로파일(초록 미사용).",
+   "n_articles_sampled": 50,
+   "sampled_period": "2023-2026",
+   "topic_keywords": [
+    {
+     "term": "방송·텔레비전",
+     "n_titles": 17,
+     "share": 0.34
+    },
+    {
+     "term": "효과",
+     "n_titles": 11,
+     "share": 0.22
+    },
+    {
+     "term": "인공지능·AI",
+     "n_titles": 9,
+     "share": 0.18
+    },
+    {
+     "term": "수용자·이용",
+     "n_titles": 9,
+     "share": 0.18
+    },
+    {
+     "term": "정책·규제",
+     "n_titles": 8,
+     "share": 0.16
+    },
+    {
+     "term": "OTT·스트리밍",
+     "n_titles": 7,
+     "share": 0.14
+    },
+    {
+     "term": "광고",
+     "n_titles": 5,
+     "share": 0.1
+    },
+    {
+     "term": "인식·태도",
+     "n_titles": 5,
+     "share": 0.1
+    },
+    {
+     "term": "유튜브",
+     "n_titles": 5,
+     "share": 0.1
+    },
+    {
+     "term": "이용 행태",
+     "n_titles": 4,
+     "share": 0.08
+    },
+    {
+     "term": "디지털·뉴미디어",
+     "n_titles": 4,
+     "share": 0.08
+    },
+    {
+     "term": "노년·세대",
+     "n_titles": 4,
+     "share": 0.08
+    },
+    {
+     "term": "뉴스",
+     "n_titles": 4,
+     "share": 0.08
+    },
+    {
+     "term": "감정·정서",
+     "n_titles": 4,
+     "share": 0.08
+    },
+    {
+     "term": "미디어 리터러시·교육",
+     "n_titles": 3,
+     "share": 0.06
+    },
+    {
+     "term": "재난·위기",
+     "n_titles": 3,
+     "share": 0.06
+    },
+    {
+     "term": "지역",
+     "n_titles": 3,
+     "share": 0.06
+    },
+    {
+     "term": "콘텐츠 산업",
+     "n_titles": 3,
+     "share": 0.06
+    },
+    {
+     "term": "음악·영화·팟캐스트",
+     "n_titles": 3,
+     "share": 0.06
+    },
+    {
+     "term": "플랫폼",
+     "n_titles": 2,
+     "share": 0.04
+    }
+   ],
+   "method_mix": {
+    "survey": 0.18,
+    "experiment": 0.0,
+    "content_analysis": 0.08,
+    "computational": 0.02,
+    "qualitative": 0.06,
+    "review": 0.06,
+    "unclassified": 0.62
+   },
+   "method_mix_basis": "제목 단서 규칙으로 중복 허용 분류; unclassified는 단서 없는 비율. 실제 방법 비중이 아니라 제목에 드러난 비율임",
+   "typical_length_pages": {
+    "median": 33.0,
+    "p25": 28.75,
+    "p75": 38.25,
+    "n": 50
+   },
+   "length_basis": "Crossref 쪽수 범위(시작-끝)로 계산한 인쇄 쪽수; 글자수 아님",
+   "scope_paraphrase": null,
+   "sample_titles": [
+    {
+     "title": "Restructuring of Advertising Policy Governance in the AI Transition Era",
+     "year": 2026,
+     "url": "https://doi.org/10.22876/kjbtr.2026..136.001"
+    },
+    {
+     "title": "Does “Political Review” Exist? : The Possibility of a “Chairperson Effect”",
+     "year": 2026,
+     "url": "https://doi.org/10.22876/kjbtr.2026..134.002"
+    },
+    {
+     "title": "Platform Differences in the Portrayal of Sexuality and Violence : A Comparative Analysis of OTT Original Series and Broadcast Dramas",
+     "year": 2026,
+     "url": "https://doi.org/10.22876/kjbtr.2025..133.004"
+    },
+    {
+     "title": "EEG Responses to Empathy-Framed Advertisements : Self-Reported and Neurophysiological Effects on Depression Stigma",
+     "year": 2025,
+     "url": "https://doi.org/10.22876/kjbtr.2025..131.001"
+    },
+    {
+     "title": "The Future of Regional Broadcasting in the Digital Age : Exploring the Potential of Glocal Content Strategies through Expert Insights",
+     "year": 2025,
+     "url": "https://doi.org/10.22876/kjbtr.2025..130.002"
+    },
+    {
+     "title": "Determinants of AI Literacy : Focusing on AI Usage Experience and Innovativeness",
+     "year": 2024,
+     "url": "https://doi.org/10.22876/kjbtr.2024..128.005"
+    },
+    {
+     "title": "A Study on Factors Influencing Users\" Intention to Accept and Reject Generative AI-based Content : Focusing on AI Cover Music",
+     "year": 2024,
+     "url": "https://doi.org/10.22876/kjbtr.2024..127.005"
+    },
+    {
+     "title": "Assessing the Authenticity and Verification of OTT Media-Advertising Data : Insights from Expert Interviews",
+     "year": 2024,
+     "url": "https://doi.org/10.22876/kjbtr.2023..125.002"
+    }
+   ],
+   "source_urls": [
+    "https://api.crossref.org/journals/2288-3134/works?filter=from-pub-date:2021-01-01"
+   ],
+   "title_language": "영문 번역 제목(Crossref 등록 형태)을 한국어 주제 사전으로 집계"
+  },
+  {
+   "id": "JP-LOCALITY_COMM",
+   "journal_id": "locality-comm",
+   "name": "지역과 커뮤니케이션",
+   "accessed": "2026-10-23",
+   "status": "ok",
+   "source_url": "https://api.crossref.org/journals/2586-6346/works",
+   "applies_to": [
+    "all"
+   ],
+   "text": "제목 기반 주제어 빈도·방법 단서 집계 프로파일(초록 미사용).",
+   "n_articles_sampled": 58,
+   "sampled_period": "2022-2025",
+   "topic_keywords": [
+    {
+     "term": "뉴스",
+     "n_titles": 13,
+     "share": 0.224
+    },
+    {
+     "term": "수용자·이용",
+     "n_titles": 12,
+     "share": 0.207
+    },
+    {
+     "term": "효과",
+     "n_titles": 12,
+     "share": 0.207
+    },
+    {
+     "term": "지역",
+     "n_titles": 9,
+     "share": 0.155
+    },
+    {
+     "term": "방송·텔레비전",
+     "n_titles": 9,
+     "share": 0.155
+    },
+    {
+     "term": "감정·정서",
+     "n_titles": 8,
+     "share": 0.138
+    },
+    {
+     "term": "이용 행태",
+     "n_titles": 8,
+     "share": 0.138
+    },
+    {
+     "term": "정치·선거",
+     "n_titles": 8,
+     "share": 0.138
+    },
+    {
+     "term": "인식·태도",
+     "n_titles": 7,
+     "share": 0.121
+    },
+    {
+     "term": "플랫폼",
+     "n_titles": 5,
+     "share": 0.086
+    },
+    {
+     "term": "시민 참여",
+     "n_titles": 5,
+     "share": 0.086
+    },
+    {
+     "term": "갈등·사회운동",
+     "n_titles": 5,
+     "share": 0.086
+    },
+    {
+     "term": "유튜브",
+     "n_titles": 5,
+     "share": 0.086
+    },
+    {
+     "term": "노년·세대",
+     "n_titles": 5,
+     "share": 0.086
+    },
+    {
+     "term": "환경·기후",
+     "n_titles": 5,
+     "share": 0.086
+    },
+    {
+     "term": "디지털·뉴미디어",
+     "n_titles": 5,
+     "share": 0.086
+    },
+    {
+     "term": "빅데이터·텍스트마이닝",
+     "n_titles": 4,
+     "share": 0.069
+    },
+    {
+     "term": "혐오·차별",
+     "n_titles": 4,
+     "share": 0.069
+    },
+    {
+     "term": "청소년·아동",
+     "n_titles": 4,
+     "share": 0.069
+    },
+    {
+     "term": "미디어 리터러시·교육",
+     "n_titles": 4,
+     "share": 0.069
+    }
+   ],
+   "method_mix": {
+    "survey": 0.121,
+    "experiment": 0.0,
+    "content_analysis": 0.052,
+    "computational": 0.069,
+    "qualitative": 0.086,
+    "review": 0.034,
+    "unclassified": 0.655
+   },
+   "method_mix_basis": "제목 단서 규칙으로 중복 허용 분류; unclassified는 단서 없는 비율. 실제 방법 비중이 아니라 제목에 드러난 비율임",
+   "typical_length_pages": {
+    "median": 34.0,
+    "p25": 30.75,
+    "p75": 39.25,
+    "n": 58
+   },
+   "length_basis": "Crossref 쪽수 범위(시작-끝)로 계산한 인쇄 쪽수; 글자수 아님",
+   "scope_paraphrase": null,
+   "sample_titles": [
+    {
+     "title": "When Similarity Meets Engagement: Conditional Mediation of Civic Action and News Interaction in Perceiving Social Media as News",
+     "year": 2025,
+     "url": "https://doi.org/10.47020/jlc.2025.11.29.4.101"
+    },
+    {
+     "title": "A Study on the Influence of influencer Characteristics on the Consumption of Luxury Brands : Focus on MZ Generation",
+     "year": 2025,
+     "url": "https://doi.org/10.47020/jlc.2025.05.29.2.45"
+    },
+    {
+     "title": "National news agency and climate change : A content analysis of climate change coverage by Yonhap news",
+     "year": 2025,
+     "url": "https://doi.org/10.47020/jlc.2025.02.29.1.58"
+    },
+    {
+     "title": "Book review of 〈The Study of Joseon Dynasty Jobo〉(Cha Bae-geun, 2022): Focusing on the period of publication and closure of Jobo, the names of Jobo, a",
+     "year": 2024,
+     "url": "https://doi.org/10.47020/jlc.2024.08.28.3.104"
+    },
+    {
+     "title": "A Study of the Issues in Media Literacy Education and the Directions for Improvements for the Media Weak",
+     "year": 2024,
+     "url": "https://doi.org/10.47020/jlc.2024.02.28.1.102"
+    },
+    {
+     "title": "The influence of the negative perception of YouTube’s harmful contents and the third-person effect on the support of media literacy education and rein",
+     "year": 2023,
+     "url": "https://doi.org/10.47020/jlc.2023.11.27.4.170"
+    },
+    {
+     "title": "Intergenerational Communication between Elderly Women YouTubers and Young Women Audiences",
+     "year": 2023,
+     "url": "https://doi.org/10.47020/jlc.2023.05.27.2.5"
+    },
+    {
+     "title": "Effect of news audience\"s political orientation and evaluation for news on news audience’s perception of the spread of fake news and social harm of fa",
+     "year": 2022,
+     "url": "https://doi.org/10.47020/jlc.2022.11.26.4.39"
+    }
+   ],
+   "source_urls": [
+    "https://api.crossref.org/journals/2586-6346/works?filter=from-pub-date:2021-01-01"
+   ],
+   "title_language": "영문 번역 제목(Crossref 등록 형태)을 한국어 주제 사전으로 집계"
+  },
+  {
+   "id": "JP-COMMUNICATION-SCIENCE",
+   "journal_id": "communication-science",
+   "name": "언론과학연구",
+   "accessed": "2026-11-27",
+   "status": "titles_only",
+   "source_url": "https://www.kci.go.kr/kciportal/po/search/poSereArtiList.kci?sereId=001590",
+   "applies_to": [
+    "all"
+   ],
+   "text": "KCI 최근호 한 호에서 확인한 제목 표본. 학술지 주제와 방법의 채점용 프로파일은 미작성.",
+   "n_articles_sampled": 3,
+   "sampled_period": "2026 09 26(3)",
+   "reason": "한 호의 제목만 확인하여 채점용 주제·방법 프로파일을 작성하지 않음."
+  },
+  {
+   "id": "JP-SPEECH-MEDIA",
+   "journal_id": "speech-media",
+   "name": "한국소통학보",
+   "accessed": "2026-11-27",
+   "status": "titles_only",
+   "source_url": "https://www.kci.go.kr/kciportal/po/search/poSereArtiList.kci?sereId=001779",
+   "applies_to": [
+    "all"
+   ],
+   "text": "KCI 최근호 한 호에서 확인한 제목 표본. 학술지 주제와 방법의 채점용 프로파일은 미작성.",
+   "n_articles_sampled": 9,
+   "sampled_period": "2026 08 25(3)",
+   "reason": "한 호의 제목만 확인하여 채점용 주제·방법 프로파일을 작성하지 않음."
+  },
+  {
+   "id": "JP-TELECOM-POLICY",
+   "journal_id": "telecom-policy",
+   "name": "정보통신정책연구",
+   "accessed": "2026-11-27",
+   "status": "titles_only",
+   "source_url": "https://www.kci.go.kr/kciportal/po/search/poSereArtiList.kci?sereId=000415",
+   "applies_to": [
+    "all"
+   ],
+   "text": "KCI 최근호 한 호에서 확인한 제목 표본. 학술지 주제와 방법의 채점용 프로파일은 미작성.",
+   "n_articles_sampled": 4,
+   "sampled_period": "2026 09 33(3)",
+   "reason": "한 호의 제목만 확인하여 채점용 주제·방법 프로파일을 작성하지 않음."
+  },
+  {
+   "id": "JP-CULTURE-CONTENTS",
+   "journal_id": "culture-contents",
+   "name": "문화콘텐츠연구",
+   "accessed": "2026-11-27",
+   "status": "titles_only",
+   "source_url": "https://www.kci.go.kr/kciportal/po/search/poSereArtiList.kci?sereId=SER000003759",
+   "applies_to": [
+    "all"
+   ],
+   "text": "KCI 최근호 한 호에서 확인한 제목 표본. 학술지 주제와 방법의 채점용 프로파일은 미작성.",
+   "n_articles_sampled": 13,
+   "sampled_period": "2026 08 (37)",
+   "reason": "한 호의 제목만 확인하여 채점용 주제·방법 프로파일을 작성하지 않음."
+  },
+  {
+   "id": "JP-GLOBAL-CULTURAL-CONTENTS",
+   "journal_id": "global-cultural-contents",
+   "name": "글로벌문화콘텐츠",
+   "accessed": "2026-11-27",
+   "status": "titles_only",
+   "source_url": "https://www.kci.go.kr/kciportal/po/search/poSereArtiList.kci?sereId=SER000003070",
+   "applies_to": [
+    "all"
+   ],
+   "text": "KCI 최근호 한 호에서 확인한 제목 표본. 학술지 주제와 방법의 채점용 프로파일은 미작성.",
+   "n_articles_sampled": 7,
+   "sampled_period": "2026 08 (68)",
+   "reason": "한 호의 제목만 확인하여 채점용 주제·방법 프로파일을 작성하지 않음."
+  },
+  {
+   "id": "JP-MEDIA-ECONOMICS",
+   "journal_id": "media-economics",
+   "name": "미디어 경제와 문화",
+   "accessed": "2026-11-27",
+   "status": "titles_only",
+   "source_url": "https://www.kci.go.kr/kciportal/po/search/poSereArtiList.kci?sereId=001893",
+   "applies_to": [
+    "all"
+   ],
+   "text": "KCI 최근호 한 호에서 확인한 제목 표본. 학술지 주제와 방법의 채점용 프로파일은 미작성.",
+   "n_articles_sampled": 6,
+   "sampled_period": "2026 11 24(4)",
+   "reason": "한 호의 제목만 확인하여 채점용 주제·방법 프로파일을 작성하지 않음."
+  },
+  {
+   "id": "JP-MEDIA-GENDER-CULTURE",
+   "journal_id": "media-gender-culture",
+   "name": "미디어, 젠더 & 문화",
+   "accessed": "2026-11-27",
+   "status": "titles_only",
+   "source_url": "https://www.kci.go.kr/kciportal/po/search/poSereArtiList.kci?sereId=002077",
+   "applies_to": [
+    "all"
+   ],
+   "text": "KCI 최근호 한 호에서 확인한 제목 표본. 학술지 주제와 방법의 채점용 프로파일은 미작성.",
+   "n_articles_sampled": 8,
+   "sampled_period": "2026 09 41(3)",
+   "reason": "한 호의 제목만 확인하여 채점용 주제·방법 프로파일을 작성하지 않음."
+  },
+  {
+   "id": "JP-POLITICAL-COMMUNICATION",
+   "journal_id": "political-communication",
+   "name": "정치커뮤니케이션연구",
+   "accessed": "2026-11-27",
+   "status": "titles_only",
+   "source_url": "https://www.kci.go.kr/kciportal/po/search/poSereArtiList.kci?sereId=002092",
+   "applies_to": [
+    "all"
+   ],
+   "text": "KCI 최근호 한 호에서 확인한 제목 표본. 학술지 주제와 방법의 채점용 프로파일은 미작성.",
+   "n_articles_sampled": 4,
+   "sampled_period": "2026 09 (82)",
+   "reason": "한 호의 제목만 확인하여 채점용 주제·방법 프로파일을 작성하지 않음."
+  },
+  {
+   "id": "JP-MEDIA-LAW",
+   "journal_id": "media-law",
+   "name": "언론과 법",
+   "accessed": "2026-11-27",
+   "status": "titles_only",
+   "source_url": "https://www.kci.go.kr/kciportal/po/search/poSereArtiList.kci?sereId=001997",
+   "applies_to": [
+    "all"
+   ],
+   "text": "KCI 최근호 한 호에서 확인한 제목 표본. 학술지 주제와 방법의 채점용 프로파일은 미작성.",
+   "n_articles_sampled": 5,
+   "sampled_period": "2026 08 25(2)",
+   "reason": "한 호의 제목만 확인하여 채점용 주제·방법 프로파일을 작성하지 않음."
+  },
+  {
+   "id": "JP-HEALTH-COMMUNICATION",
+   "journal_id": "health-communication",
+   "name": "헬스커뮤니케이션연구",
+   "accessed": "2026-11-27",
+   "status": "titles_only",
+   "source_url": "https://www.kci.go.kr/kciportal/po/search/poSereArtiList.kci?sereId=SER000004238",
+   "applies_to": [
+    "all"
+   ],
+   "text": "KCI 최근호 한 호에서 확인한 제목 표본. 학술지 주제와 방법의 채점용 프로파일은 미작성.",
+   "n_articles_sampled": 3,
+   "sampled_period": "2026 08 25(2)",
+   "reason": "한 호의 제목만 확인하여 채점용 주제·방법 프로파일을 작성하지 않음."
+  },
+  {
+   "id": "JP-INFORMATION-SOCIETY-MEDIA",
+   "journal_id": "information-society-media",
+   "name": "정보사회와 미디어",
+   "accessed": "2026-11-27",
+   "status": "titles_only",
+   "source_url": "https://www.kci.go.kr/kciportal/po/search/poSereArtiList.kci?sereId=SER000008957",
+   "applies_to": [
+    "all"
+   ],
+   "text": "KCI 최근호 한 호에서 확인한 제목 표본. 학술지 주제와 방법의 채점용 프로파일은 미작성.",
+   "n_articles_sampled": 6,
+   "sampled_period": "2026 08 27(2)",
+   "reason": "한 호의 제목만 확인하여 채점용 주제·방법 프로파일을 작성하지 않음."
+  },
+  {
+   "id": "JP-KOREA-CONTENTS",
+   "journal_id": "korea-contents",
+   "name": "한국콘텐츠학회 논문지",
+   "accessed": "2026-11-27",
+   "status": "titles_only",
+   "source_url": "https://www.kci.go.kr/kciportal/po/search/poSereArtiList.kci?sereId=001475",
+   "applies_to": [
+    "all"
+   ],
+   "text": "KCI 최근호 한 호에서 확인한 제목 표본. 학술지 주제와 방법의 채점용 프로파일은 미작성.",
+   "n_articles_sampled": 85,
+   "sampled_period": "2026 10 26(10)",
+   "reason": "한 호의 제목만 확인하여 채점용 주제·방법 프로파일을 작성하지 않음."
+  },
+  {
+   "id": "JP-DIGITAL-CONTENTS",
+   "journal_id": "digital-contents",
+   "name": "디지털콘텐츠학회논문지",
+   "accessed": "2026-11-27",
+   "status": "titles_only",
+   "source_url": "https://www.kci.go.kr/kciportal/po/search/poSereArtiList.kci?sereId=001943",
+   "applies_to": [
+    "all"
+   ],
+   "text": "KCI 최근호 한 호에서 확인한 제목 표본. 학술지 주제와 방법의 채점용 프로파일은 미작성.",
+   "n_articles_sampled": 30,
+   "sampled_period": "2026 11 27(11)",
+   "reason": "한 호의 제목만 확인하여 채점용 주제·방법 프로파일을 작성하지 않음."
+  },
+  {
+   "id": "JP-VISUAL-CULTURE",
+   "journal_id": "visual-culture",
+   "name": "영상문화",
+   "accessed": "2026-11-27",
+   "status": "titles_only",
+   "source_url": "https://www.kci.go.kr/kciportal/po/search/poSereArtiList.kci?sereId=SER000010067",
+   "applies_to": [
+    "all"
+   ],
+   "text": "KCI 최근호 한 호에서 확인한 제목 표본. 학술지 주제와 방법의 채점용 프로파일은 미작성.",
+   "n_articles_sampled": 2,
+   "sampled_period": "2026 06 (49)",
+   "reason": "한 호의 제목만 확인하여 채점용 주제·방법 프로파일을 작성하지 않음."
+  },
+  {
+   "id": "JP-PRACTICAL-AD-PR",
+   "journal_id": "practical-ad-pr",
+   "name": "광고PR실학연구",
+   "accessed": "2026-11-27",
+   "status": "titles_only",
+   "source_url": "https://www.kci.go.kr/kciportal/po/search/poSereArtiList.kci?sereId=SER000003129",
+   "applies_to": [
+    "all"
+   ],
+   "text": "KCI 최근호 한 호에서 확인한 제목 표본. 학술지 주제와 방법의 채점용 프로파일은 미작성.",
+   "n_articles_sampled": 9,
+   "sampled_period": "2026 08 19(3)",
+   "reason": "한 호의 제목만 확인하여 채점용 주제·방법 프로파일을 작성하지 않음."
+  },
+  {
+   "id": "JP-CULTURE-INDUSTRY",
+   "journal_id": "culture-industry",
+   "name": "문화산업연구",
+   "accessed": "2026-11-27",
+   "status": "titles_only",
+   "source_url": "https://www.kci.go.kr/kciportal/po/search/poSereArtiList.kci?sereId=SER000010126",
+   "applies_to": [
+    "all"
+   ],
+   "text": "KCI 최근호 한 호에서 확인한 제목 표본. 학술지 주제와 방법의 채점용 프로파일은 미작성.",
+   "n_articles_sampled": 48,
+   "sampled_period": "2026 09 26(3)",
+   "reason": "한 호의 제목만 확인하여 채점용 주제·방법 프로파일을 작성하지 않음."
+  },
+  {
+   "id": "JP-MOVING-IMAGE-TECHNOLOGY",
+   "journal_id": "moving-image-technology",
+   "name": "영상기술연구",
+   "accessed": "2026-11-27",
+   "status": "titles_only",
+   "source_url": "https://www.kci.go.kr/kciportal/po/search/poSereArtiList.kci?sereId=SER000010267",
+   "applies_to": [
+    "all"
+   ],
+   "text": "KCI 최근호 한 호에서 확인한 제목 표본. 학술지 주제와 방법의 채점용 프로파일은 미작성.",
+   "n_articles_sampled": 11,
+   "sampled_period": "2026 09 1(51)",
+   "reason": "한 호의 제목만 확인하여 채점용 주제·방법 프로파일을 작성하지 않음."
+  },
+  {
+   "id": "JP-ANIMATION-STUDIES",
+   "journal_id": "animation-studies",
+   "name": "애니메이션연구",
+   "accessed": "2026-11-27",
+   "status": "titles_only",
+   "source_url": "https://www.kci.go.kr/kciportal/po/search/poSereArtiList.kci?sereId=SER000010318",
+   "applies_to": [
+    "all"
+   ],
+   "text": "KCI 최근호 한 호에서 확인한 제목 표본. 학술지 주제와 방법의 채점용 프로파일은 미작성.",
+   "n_articles_sampled": 17,
+   "sampled_period": "2026 09 22(3)",
+   "reason": "한 호의 제목만 확인하여 채점용 주제·방법 프로파일을 작성하지 않음."
+  },
+  {
+   "id": "JP-CULTURAL-ECONOMICS",
+   "journal_id": "cultural-economics",
+   "name": "문화경제연구",
+   "accessed": "2026-11-27",
+   "status": "titles_only",
+   "source_url": "https://www.kci.go.kr/kciportal/po/search/poSereArtiList.kci?sereId=SER000009837",
+   "applies_to": [
+    "all"
+   ],
+   "text": "KCI 최근호 한 호에서 확인한 제목 표본. 학술지 주제와 방법의 채점용 프로파일은 미작성.",
+   "n_articles_sampled": 10,
+   "sampled_period": "2026 08 29(2)",
+   "reason": "한 호의 제목만 확인하여 채점용 주제·방법 프로파일을 작성하지 않음."
+  },
+  {
+   "id": "JP-COMMUNICATION-STUDIES",
+   "journal_id": "communication-studies",
+   "name": "커뮤니케이션학 연구",
+   "accessed": "2026-11-27",
+   "status": "titles_only",
+   "source_url": "https://www.kci.go.kr/kciportal/po/search/poSereArtiList.kci?sereId=001501",
+   "applies_to": [
+    "all"
+   ],
+   "text": "KCI 최근호 한 호에서 확인한 제목 표본. 학술지 주제와 방법의 채점용 프로파일은 미작성.",
+   "n_articles_sampled": 12,
+   "sampled_period": "2026 08 34(3)",
+   "reason": "한 호의 제목만 확인하여 채점용 주제·방법 프로파일을 작성하지 않음."
+  },
+  {
+   "id": "JP-KOREA-GAME",
+   "journal_id": "korea-game",
+   "name": "한국게임학회 논문지",
+   "accessed": "2026-11-27",
+   "status": "titles_only",
+   "source_url": "https://www.kci.go.kr/kciportal/po/search/poSereArtiList.kci?sereId=001683",
+   "applies_to": [
+    "all"
+   ],
+   "text": "KCI 최근호 한 호에서 확인한 제목 표본. 학술지 주제와 방법의 채점용 프로파일은 미작성.",
+   "n_articles_sampled": 10,
+   "sampled_period": "2026 10 26(5)",
+   "reason": "한 호의 제목만 확인하여 채점용 주제·방법 프로파일을 작성하지 않음."
+  },
+  {
+   "id": "JP-CULTURE-POLICY",
+   "journal_id": "culture-policy",
+   "name": "문화정책논총",
+   "accessed": "2026-11-27",
+   "status": "titles_only",
+   "source_url": "https://www.kci.go.kr/kciportal/po/search/poSereArtiList.kci?sereId=002099",
+   "applies_to": [
+    "all"
+   ],
+   "text": "KCI 최근호 한 호에서 확인한 제목 표본. 학술지 주제와 방법의 채점용 프로파일은 미작성.",
+   "n_articles_sampled": 6,
+   "sampled_period": "2026 08 40(2)",
+   "reason": "한 호의 제목만 확인하여 채점용 주제·방법 프로파일을 작성하지 않음."
+  },
+  {
+   "id": "JP-BROADCASTING_COMMUNICATION",
+   "journal_id": "broadcasting-communication",
+   "name": "방송과 커뮤니케이션",
+   "accessed": "2026-11-30",
+   "status": "unavailable",
+   "reason": "2026-11-30 카탈로그 확대로 추가한 학술지. 공개 목차 수집을 아직 하지 않았다.",
+   "source_url": "https://www.kci.go.kr/kciportal/po/search/poCitaView.kci?sereId=001742",
+   "applies_to": [
+    "all"
+   ],
+   "text": "공개 목차를 아직 수집하지 않아 프로파일을 만들지 않음."
+  },
+  {
+   "id": "JP-BROADCASTING_CULTURE",
+   "journal_id": "broadcasting-culture",
+   "name": "방송문화연구",
+   "accessed": "2026-11-30",
+   "status": "unavailable",
+   "reason": "2026-11-30 카탈로그 확대로 추가한 학술지. 공개 목차 수집을 아직 하지 않았다.",
+   "source_url": "https://www.kci.go.kr/kciportal/po/search/poCitaView.kci?sereId=001525",
+   "applies_to": [
+    "all"
+   ],
+   "text": "공개 목차를 아직 수집하지 않아 프로파일을 만들지 않음."
+  },
+  {
+   "id": "JP-MEDIA_CONVERGENCE",
+   "journal_id": "media-convergence",
+   "name": "미디어융합연구",
+   "accessed": "2026-11-30",
+   "status": "unavailable",
+   "reason": "2026-11-30 카탈로그 확대로 추가한 학술지. 공개 목차 수집을 아직 하지 않았다.",
+   "source_url": "https://www.kci.go.kr/kciportal/po/search/poCitaView.kci?sereId=SER000014137",
+   "applies_to": [
+    "all"
+   ],
+   "text": "공개 목차를 아직 수집하지 않아 프로파일을 만들지 않음."
+  },
+  {
+   "id": "JP-MEDIA_PERSONALITY_RIGHTS",
+   "journal_id": "media-personality-rights",
+   "name": "미디어와 인격권",
+   "accessed": "2026-11-30",
+   "status": "unavailable",
+   "reason": "2026-11-30 카탈로그 확대로 추가한 학술지. 공개 목차 수집을 아직 하지 않았다.",
+   "source_url": "https://www.kci.go.kr/kciportal/po/search/poCitaView.kci?sereId=SER000004505",
+   "applies_to": [
+    "all"
+   ],
+   "text": "공개 목차를 아직 수집하지 않아 프로파일을 만들지 않음."
+  },
+  {
+   "id": "JP-ASIAN_COMMUNICATION_RESEARCH",
+   "journal_id": "asian-communication-research",
+   "name": "Asian Communication Research",
+   "accessed": "2026-11-30",
+   "status": "unavailable",
+   "reason": "2026-11-30 카탈로그 확대로 추가한 학술지. 공개 목차 수집을 아직 하지 않았다.",
+   "source_url": "https://www.kci.go.kr/kciportal/po/search/poCitaView.kci?sereId=SER000003827",
+   "applies_to": [
+    "all"
+   ],
+   "text": "공개 목차를 아직 수집하지 않아 프로파일을 만들지 않음."
+  },
+  {
+   "id": "JP-MEDIA_POLICY",
+   "journal_id": "media-policy",
+   "name": "미디어와 정책",
+   "accessed": "2026-11-30",
+   "status": "unavailable",
+   "reason": "2026-11-30 카탈로그 확대로 추가한 학술지. 공개 목차 수집을 아직 하지 않았다.",
+   "source_url": "https://www.kci.go.kr/kciportal/po/search/poCitaView.kci?sereId=SER000006313",
+   "applies_to": [
+    "all"
+   ],
+   "text": "공개 목차를 아직 수집하지 않아 프로파일을 만들지 않음."
+  },
+  {
+   "id": "JP-TRANS",
+   "journal_id": "trans",
+   "name": "트랜스-",
+   "accessed": "2026-11-30",
+   "status": "unavailable",
+   "reason": "2026-11-30 카탈로그 확대로 추가한 학술지. 공개 목차 수집을 아직 하지 않았다.",
+   "source_url": "https://www.kci.go.kr/kciportal/po/search/poCitaView.kci?sereId=SER000004731",
+   "applies_to": [
+    "all"
+   ],
+   "text": "공개 목차를 아직 수집하지 않아 프로파일을 만들지 않음."
+  },
+  {
+   "id": "JP-CONTENTS_INDUSTRY",
+   "journal_id": "contents-industry",
+   "name": "콘텐츠와산업",
+   "accessed": "2026-11-30",
+   "status": "unavailable",
+   "reason": "2026-11-30 카탈로그 확대로 추가한 학술지. 공개 목차 수집을 아직 하지 않았다.",
+   "source_url": "https://www.kci.go.kr/kciportal/po/search/poCitaView.kci?sereId=SER000006122",
+   "applies_to": [
+    "all"
+   ],
+   "text": "공개 목차를 아직 수집하지 않아 프로파일을 만들지 않음."
+  },
+  {
+   "id": "JP-INFORMATIZATION_POLICY",
+   "journal_id": "informatization-policy",
+   "name": "정보화정책",
+   "accessed": "2026-11-30",
+   "status": "unavailable",
+   "reason": "2026-11-30 카탈로그 확대로 추가한 학술지. 공개 목차 수집을 아직 하지 않았다.",
+   "source_url": "https://www.kci.go.kr/kciportal/po/search/poCitaView.kci?sereId=000552",
+   "applies_to": [
+    "all"
+   ],
+   "text": "공개 목차를 아직 수집하지 않아 프로파일을 만들지 않음."
+  },
+  {
+   "id": "JP-ENTERTAINMENT_INDUSTRY",
+   "journal_id": "entertainment-industry",
+   "name": "한국엔터테인먼트산업학회논문지",
+   "accessed": "2026-11-30",
+   "status": "unavailable",
+   "reason": "2026-11-30 카탈로그 확대로 추가한 학술지. 공개 목차 수집을 아직 하지 않았다.",
+   "source_url": "https://www.kci.go.kr/kciportal/po/search/poCitaView.kci?sereId=SER000010539",
+   "applies_to": [
+    "all"
+   ],
+   "text": "공개 목차를 아직 수집하지 않아 프로파일을 만들지 않음."
+  },
+  {
+   "id": "JP-CARTOON_ANIMATION",
+   "journal_id": "cartoon-animation",
+   "name": "만화애니메이션연구",
+   "accessed": "2026-11-30",
+   "status": "unavailable",
+   "reason": "2026-11-30 카탈로그 확대로 추가한 학술지. 공개 목차 수집을 아직 하지 않았다.",
+   "source_url": "https://www.kci.go.kr/kciportal/po/search/poCitaView.kci?sereId=001980",
+   "applies_to": [
+    "all"
+   ],
+   "text": "공개 목차를 아직 수집하지 않아 프로파일을 만들지 않음."
+  },
+  {
+   "id": "JP-WEBTOON_STUDIES",
+   "journal_id": "webtoon-studies",
+   "name": "만화웹툰연구",
+   "accessed": "2026-11-30",
+   "status": "unavailable",
+   "reason": "2026-11-30 카탈로그 확대로 추가한 학술지. 공개 목차 수집을 아직 하지 않았다.",
+   "source_url": "https://www.kci.go.kr/kciportal/po/search/poCitaView.kci?sereId=SER000006027",
+   "applies_to": [
+    "all"
+   ],
+   "text": "공개 목차를 아직 수집하지 않아 프로파일을 만들지 않음."
+  },
+  {
+   "id": "JP-OOH_ADVERTISING",
+   "journal_id": "ooh-advertising",
+   "name": "OOH광고학연구",
+   "accessed": "2026-11-30",
+   "status": "unavailable",
+   "reason": "2026-11-30 카탈로그 확대로 추가한 학술지. 공개 목차 수집을 아직 하지 않았다.",
+   "source_url": "https://www.kci.go.kr/kciportal/po/search/poCitaView.kci?sereId=002211",
+   "applies_to": [
+    "all"
+   ],
+   "text": "공개 목차를 아직 수집하지 않아 프로파일을 만들지 않음."
+  },
+  {
+   "id": "JP-PUBLISHING_STUDIES",
+   "journal_id": "publishing-studies",
+   "name": "한국출판학연구",
+   "accessed": "2026-11-30",
+   "status": "unavailable",
+   "reason": "2026-11-30 카탈로그 확대로 추가한 학술지. 공개 목차 수집을 아직 하지 않았다.",
+   "source_url": "https://www.kci.go.kr/kciportal/po/search/poCitaView.kci?sereId=001633",
+   "applies_to": [
+    "all"
+   ],
+   "text": "공개 목차를 아직 수집하지 않아 프로파일을 만들지 않음."
+  },
+  {
+   "id": "JP-ASIAN_PUBLIC_OPINION_RESEARCH",
+   "journal_id": "asian-public-opinion-research",
+   "name": "The Asian Journal for Public Opinion Research",
+   "accessed": "2026-11-30",
+   "status": "unavailable",
+   "reason": "2026-11-30 카탈로그 확대로 추가한 학술지. 공개 목차 수집을 아직 하지 않았다.",
+   "source_url": "https://www.kci.go.kr/kciportal/po/search/poCitaView.kci?sereId=SER000004821",
+   "applies_to": [
+    "all"
+   ],
+   "text": "공개 목차를 아직 수집하지 않아 프로파일을 만들지 않음."
+  }
+ ]
+}

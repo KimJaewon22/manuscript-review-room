@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="session-token" content="__SESSION_TOKEN__">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#fcfcfd" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#12161d" media="(prefers-color-scheme: dark)">
+<title>원고 검토실</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 16 16%27%3E%3Crect width=%2716%27 height=%2716%27 rx=%273%27 fill=%27%231f3f73%27/%3E%3Cpath d=%27M4 4.5h8M4 8h8M4 11.5h5%27 stroke=%27%23f5f7fa%27 stroke-width=%271.5%27/%3E%3C/svg%3E">
+<link rel="preload" href="/Pretendard-Regular.subset.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/app.css">
+</head>
+<body data-view="intro">
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<div class="shell">
+  <main id="main" tabindex="-1">
+    <header class="appbar" aria-label="원고 검토실">
+      <button type="button" class="appbar-home" id="appbar-home">
+        <span class="brand-mark" aria-hidden="true"></span>원고 검토실
+      </button>
+      <div class="appbar-actions">
+        <button type="button" class="btn quiet" id="history-open">지난 검토</button>
+      </div>
+    </header>
+
+    <section id="view-intro" class="view intro">
+      <header class="hero">
+        <h1 class="display">논문 PDF를 올리면,<br>쪽 번호가 붙은 심사 의견을 드립니다</h1>
+        <p class="lede">25쪽 논문 기준 보통 5~8분 걸립니다. 지적마다 동의하거나 이의를 남기면 그 자리에서 저장됩니다.</p>
+      </header>
+
+      <form id="setup" class="startcard" autocomplete="off" novalidate>
+        <div class="field drop-field">
+          <label class="drop" id="drop" for="pdf">
+            <svg class="drop-icon" viewBox="0 0 48 48" width="44" height="44" aria-hidden="true" focusable="false">
+              <path d="M13 5h16l8 8v28a2 2 0 0 1-2 2H13a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/>
+              <path d="M29 5v8h8M17 24h14M17 30h14M17 36h8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <span class="drop-main" id="drop-main">PDF를 끌어놓거나 눌러서 선택</span>
+            <span class="drop-sub" id="drop-sub">100&nbsp;MB 이하, 파일은 저장하지 않습니다</span>
+          </label>
+          <input type="file" id="pdf" name="pdf" accept="application/pdf,.pdf" class="visually-hidden">
+        </div>
+
+        <div class="side">
+          <section class="accounts login-setup" aria-labelledby="login-title">
+            <h2 class="label" id="login-title">구독 계정</h2>
+            <div class="login-actions">
+              <div class="login-provider">
+                <span class="who">Claude</span>
+                <p class="login-state" id="login-claude-state" aria-live="polite">확인 중…</p>
+                <button type="button" class="btn small" id="login-claude" aria-label="Claude 계정 연결하기">연결하기</button>
+              </div>
+              <div class="login-provider">
+                <span class="who">ChatGPT</span>
+                <p class="login-state" id="login-codex-state" aria-live="polite">확인 중…</p>
+                <button type="button" class="btn small" id="login-codex" aria-label="ChatGPT 계정 연결하기">연결하기</button>
+              </div>
+            </div>
+            <details class="troubleshoot">
+              <summary>연결이 안 될 때</summary>
+              <p id="python-check">Python 상태 확인 중…</p>
+              <p id="cli-check">로그인 프로그램 상태 확인 중…</p>
+              <p>연결하기를 누르면 새 창에서 설치와 브라우저 로그인이 시작됩니다. 로그인이 끝나면 이 화면에서 자동으로 확인합니다.</p>
+            </details>
+          </section>
+
+          <details class="plan" id="plan">
+            <summary>
+              <span class="plan-k">검토 방식</span>
+              <span class="plan-v" id="plan-summary">균형 검토</span>
+              <span class="plan-change">바꾸기</span>
+            </summary>
+            <div class="plan-body">
+              <fieldset class="field">
+                <legend class="label">검토 깊이</legend>
+                <div class="seg" role="radiogroup" aria-label="검토 깊이">
+                  <label><input type="radio" name="mode" value="fast"><span>빠른 검토</span></label>
+                  <label><input type="radio" name="mode" value="balanced" checked><span>균형 검토</span></label>
+                  <label><input type="radio" name="mode" value="precise"><span>정밀 검토</span></label>
+                </div>
+                <p class="hint">25쪽 논문 기준으로 빠른 검토는 약 5~8분, 균형 검토는 Claude로 약 5분 30초, 두 AI 함께로 약 6분 걸렸습니다. 정밀 검토는 더 오래 걸릴 수 있습니다. 검토 중에는 창을 닫지 마세요.</p>
+              </fieldset>
+
+              <fieldset class="field">
+                <legend class="label">어떤 AI로 검토할까요</legend>
+                <div class="choices" id="backends" role="radiogroup" aria-label="검토에 쓸 AI" aria-busy="true"></div>
+                <label class="check" id="cross-full-row" hidden>
+                  <input type="checkbox" id="cross-full">
+                  <span>모든 심사를 두 AI가 각각 한 번씩 (더 꼼꼼하지만 시간이 더 걸립니다)</span>
+                </label>
+              </fieldset>
+
+              <details class="field more">
+                <summary>세부 설정</summary>
+                <div class="more-body">
+                  <div class="field" id="tier-row">
+                    <label class="label" for="tier">AI 사용 방식</label>
+                    <select id="tier" name="model_tier">
+                      <option value="tiered">단계마다 알맞은 AI 사용 (권장)</option>
+                      <option value="uniform">모든 단계에 같은 AI 사용</option>
+                    </select>
+                    <p class="hint">잘 모르겠다면 그대로 두세요.</p>
+                  </div>
+                  <label class="field" for="target-journal">
+                    <span class="label">투고 학술지 (선택)</span>
+                    <select id="target-journal"><option value="">선택 안 함</option></select>
+                  </label>
+                  <p class="hint">선택하면 출처가 있는 투고 규정을 체크리스트로 함께 확인합니다.</p>
+                  <fieldset class="field">
+                    <legend class="label">검토 분야 직접 지정 (선택, 최대 2개)</legend>
+                    <div id="fields" class="checks"></div>
+                    <p class="hint">비워두면 원고를 보고 자동으로 고릅니다.</p>
+                  </fieldset>
+                  <div id="odl-row" hidden>
+                    <label class="check">
+                      <input type="checkbox" id="pdf-parser-odl">
+                      <span>표가 복잡하거나 2단으로 편집된 논문: 정밀 PDF 읽기 (느림, Java 설치 필요)</span>
+                    </label>
+                    <p class="hint">선택하지 않으면 기본 PDF 읽기를 사용합니다.</p>
+                  </div>
+                  <label class="check">
+                    <input type="checkbox" id="chief">
+                    <span>총괄 편집장 추가 (검토 계획과 총평을 더함, 시간이 더 걸립니다)</span>
+                  </label>
+                  <p class="hint">총평과 검토 계획이 추가됩니다(약 1~2분 더). 기본은 꺼짐입니다.</p>
+                  <div id="graph-row" hidden>
+                    <label class="check">
+                      <input type="checkbox" id="orchestrator-graph">
+                      <span>멀티 에이전트 모드 (실험적, 시간이 약 3배 걸립니다)</span>
+                    </label>
+                    <p class="hint">심사위원이 서로의 지적을 쪽 근거로 반박하고, 총괄 편집장이 중복을 정리하고 부딪힌 지적을 판정합니다. 기본은 꺼짐입니다.</p>
+                  </div>
+                </div>
+              </details>
+            </div>
+          </details>
+          <p class="hint" id="backend-note" aria-live="polite"></p>
+          <p class="hint usage-note" id="usage-note" aria-live="polite" hidden></p>
+
+          <div class="consent" id="consent" hidden>
+            <label class="check">
+              <input type="checkbox" id="consent-box">
+              <span>논문 내용이 <b id="consent-who">외부</b> 서버로 전송되어 처리되는 데 동의합니다</span>
+            </label>
+            <p class="consent-tip"><b>권장:</b> 쓰는 서비스(ChatGPT·Claude)의 설정에서 내 대화의 <b>보관·모델 학습 활용을 꺼 두세요.</b> 방법은 아래 “자세히 보기”에 있습니다.</p>
+            <details class="consent-more">
+              <summary>처리 방식 자세히 보기</summary>
+              <p class="consent-title">논문은 어떻게 처리되나요?</p>
+              <p class="consent-body">Claude 데스크톱 앱이나 ChatGPT에 논문을 올려 검토받는 것과 같은 방식입니다. 내 계정으로 로그인된 Claude Code·Codex가 논문을 Anthropic·OpenAI 서버에서 처리하며, 학습 활용 여부는 각 서비스의 내 계정 설정을 따릅니다. 이 프로그램은 논문을 다른 곳에 보내거나 따로 수집하지 않고, 결과는 이 컴퓨터에만 저장됩니다.</p>
+              <p class="consent-co" id="consent-co"></p>
+              <p class="consent-title">학습 활용 끄는 방법 (권장)</p>
+              <ul class="consent-how">
+                <li><b>ChatGPT</b>: 설정(Settings) → 데이터 제어(Data controls) → “Improve the model for everyone” 끄기</li>
+                <li><b>Claude</b>: 설정(Settings) → 개인정보 보호(Privacy) → 모델 개선에 대화를 쓰는 항목(“Help improve Claude” 등) 끄기</li>
+              </ul>
+              <p class="consent-co">메뉴 이름은 서비스가 바꿀 수 있습니다. 이 설정은 앞으로의 대화에만 적용되고, 안전 점검 등 일부 예외는 남을 수 있으며, 서비스가 정한 보관 기간 자체를 없애 주지는 않을 수 있습니다. 자세한 내용은 각 서비스의 개인정보 도움말을 확인하세요.</p>
+            </details>
+          </div>
+
+          <p class="error" id="form-error" role="alert" hidden></p>
+          <button type="submit" class="btn primary block big" id="start">검토 시작</button>
+        </div>
+      </form>
+
+      <section class="how" aria-labelledby="how-title">
+        <h2 class="how-title" id="how-title">이렇게 진행됩니다</h2>
+        <ol class="steps">
+          <li><strong>PDF를 올립니다</strong><p>글자를 마우스로 선택할 수 있는 PDF여야 합니다. 스캔한 이미지 PDF는 읽지 못합니다.</p></li>
+          <li><strong>AI가 읽는 동안 기다립니다</strong><p>원고 확인, 전문 검토, 최종 보고서 순서로 진행됩니다. 이 탭을 열어 두세요.</p></li>
+          <li><strong>지적마다 판단합니다</strong><p>쪽 근거를 보고 동의·이의를 누르면 바로 저장됩니다. 메모도 남길 수 있고, 끝나면 Markdown 파일로 저장합니다.</p></li>
+        </ol>
+
+        <figure class="specimen" aria-labelledby="specimen-cap">
+          <figcaption id="specimen-cap">결과 화면 미리보기: 왼쪽 목록에서 고르면 오른쪽에 원문과 수정안이 열립니다.</figcaption>
+          <div class="specimen-body" aria-hidden="true">
+            <ol class="sp-list">
+              <li class="on"><i class="dot p-critical"></i><span class="pg">p.9</span><span class="tx">기준선 계산 방식과 결과 집계 방식이 서로 다른 사건을 셉니다</span><span class="st a">동의</span></li>
+              <li><i class="dot p-important"></i><span class="pg">p.21</span><span class="tx">중립 봇 기준선이 없다는 한계를 명시해야 합니다</span></li>
+              <li><i class="dot p-important"></i><span class="pg">p.20</span><span class="tx">주제별 차이의 원인을 구별하지 못합니다</span></li>
+            </ol>
+            <div class="sp-detail">
+              <p class="sp-reason">기준선 계산 방식과 결과 집계 방식이 서로 다른 사건을 세고 있어, 증폭 비교가 성립하지 않습니다. <span class="cite">[pp.8-9]</span></p>
+              <p class="quote" lang="en">The baseline … is calculated as the mean of the single-interest baselines.</p>
+            </div>
+          </div>
+        </figure>
+
+        <div class="about">
+          <h2>투고할 저널 후보도 함께 보여줍니다</h2>
+          <p>원고 분야와 주제어를 저널 목록과 견주어 후보를 순위로 보여줍니다. 등재 상태와 지표는 목록의 값을 출처와 함께 옮긴 것이므로, 투고 전에 각 저널 사이트에서 다시 확인하세요.</p>
+        </div>
+      </section>
+
+      <p class="foot">데모 버전이며 성능은 계속 개선합니다. 이 컴퓨터 안에서만 접속하며 원본 PDF는 파일로 저장하지 않습니다.</p>
+    </section>
+
+    <section id="view-progress" class="view narrow" hidden>
+      <p class="kicker">검토 진행 중</p>
+      <h1 class="title" id="progress-title">검토 중</h1>
+      <p class="lede">25쪽 기준 보통 5~8분 걸립니다. 이 탭을 열어 두세요. 원고 확인, 전문 검토, 최종 보고서 순서로 진행됩니다.</p>
+      <ol class="stages" id="stages"></ol>
+      <dl class="metrics" aria-live="off">
+        <div><dt>지금 단계</dt><dd id="m-stage">대기</dd></div>
+        <div><dt>AI 요청 횟수</dt><dd id="m-calls">0</dd></div>
+        <div><dt>경과 시간</dt><dd id="m-time">0초</dd></div>
+      </dl>
+      <p class="hint" id="progress-timing" aria-live="polite">단계 제한 4분, 전체 제한 30분</p>
+      <p class="break-note" id="break-note" aria-live="polite">
+        <span class="visually-hidden" id="break-sr"></span><span id="break-text" aria-hidden="true"></span>
+      </p>
+      <p class="error" id="progress-error" role="alert" hidden></p>
+      <button type="button" class="btn" id="back-to-start" hidden>처음으로 돌아가기</button>
+    </section>
+
+    <section id="view-history" class="view narrow" hidden>
+      <h1 class="title">지난 검토</h1>
+      <label class="label" for="history-search">제목이나 파일명으로 찾기</label>
+      <input id="history-search" type="search" placeholder="예: tiktok, 정밀, 두 모델">
+      <p id="history-message" class="meta" role="status"></p>
+      <div id="history-list" class="history-list"></div>
+    </section>
+
+    <section id="view-result" class="view wide" hidden>
+      <header class="result-head">
+        <div class="result-title">
+          <h1 class="title" id="result-name">검토 결과</h1>
+          <p class="meta"><span id="result-meta"></span> <span id="result-fields"></span></p>
+        </div>
+        <p class="judged" id="judged" aria-live="polite"></p>
+        <button type="button" class="btn" id="new-review">새 검토</button>
+      </header>
+      <section class="verdict" id="verdict-card" aria-labelledby="verdict-title" hidden>
+        <div class="verdict-main">
+          <p class="verdict-k">종합 판정</p>
+          <p class="verdict-v" id="verdict-title"></p>
+        </div>
+        <ul class="verdict-counts" id="verdict-counts" aria-label="지적 종류별 건수"></ul>
+        <button type="button" class="btn primary" id="verdict-go">중대 지적부터 보기</button>
+      </section>
+      <div class="tabs-wrap">
+        <div class="tabs" role="tablist" aria-label="결과 구분" id="tablist">
+          <button role="tab" id="tab-chief" aria-controls="panel-chief" aria-selected="true">편집장 총평</button>
+          <button role="tab" id="tab-report" aria-controls="panel-report" aria-selected="false" tabindex="-1">심사 보고서</button>
+          <button role="tab" id="tab-revisions" aria-controls="panel-revisions" aria-selected="false" tabindex="-1">수정안 <span class="count" id="count-revisions"></span></button>
+          <button role="tab" id="tab-obs" aria-controls="panel-obs" aria-selected="false" tabindex="-1">지적 <span class="count" id="count-obs"></span></button>
+          <button role="tab" id="tab-journal" aria-controls="panel-journal" aria-selected="false" tabindex="-1">저널 추천</button>
+          <button role="tab" id="tab-save" class="tab-end" aria-controls="panel-save" aria-selected="false" tabindex="-1">저장·삭제</button>
+        </div>
+      </div>
+      <div role="tabpanel" id="panel-chief" aria-labelledby="tab-chief" tabindex="0" class="panel prose"></div>
+      <div role="tabpanel" id="panel-report" aria-labelledby="tab-report" tabindex="0" class="panel prose" hidden></div>
+      <div role="tabpanel" id="panel-revisions" aria-labelledby="tab-revisions" tabindex="0" class="panel split" data-pane="list" hidden>
+        <div class="pane-list">
+          <div class="toolbar">
+            <div class="filter" role="radiogroup" aria-label="우선순위로 거르기" id="prio-filter">
+              <label><input type="radio" name="prio" value="" checked><span>전체 <b data-n=""></b></span></label>
+              <label><input type="radio" name="prio" value="critical"><span><i class="dot p-critical"></i>치명적 <b data-n="critical"></b></span></label>
+              <label><input type="radio" name="prio" value="important"><span><i class="dot p-important"></i>중요 <b data-n="important"></b></span></label>
+              <label><input type="radio" name="prio" value="optional"><span><i class="dot p-optional"></i>선택 <b data-n="optional"></b></span></label>
+            </div>
+            <label class="check inline" id="only-human-row"><input type="checkbox" id="only-human"><span><i class="dot human"></i>사람 판단 필요만 <b id="human-n"></b></span></label>
+            <p class="meta" id="rev-count" aria-live="polite"></p>
+          </div>
+          <ol id="rev-list" class="items" aria-label="수정안 목록"></ol>
+          <p class="keys" aria-hidden="true"><kbd>j</kbd><kbd>k</kbd> 이동 <kbd>a</kbd> 동의 <kbd>d</kbd> 이의 <kbd>m</kbd> 메모</p>
+        </div>
+        <div class="pane-detail" id="rev-detail" aria-live="off"></div>
+      </div>
+      <div role="tabpanel" id="panel-obs" aria-labelledby="tab-obs" tabindex="0" class="panel split" data-pane="list" hidden>
+        <div class="pane-list">
+          <div class="toolbar">
+            <div class="filter" role="radiogroup" aria-label="지적 종류로 거르기" id="sev-filter"></div>
+            <p class="meta" id="obs-count" aria-live="polite"></p>
+          </div>
+          <ol id="obs-list" class="items" aria-label="지적 목록"></ol>
+          <p class="keys" aria-hidden="true"><kbd>j</kbd><kbd>k</kbd> 이동 <kbd>a</kbd> 동의 <kbd>d</kbd> 이의 <kbd>m</kbd> 메모</p>
+        </div>
+        <div class="pane-detail" id="obs-detail" aria-live="off"></div>
+      </div>
+      <div role="tabpanel" id="panel-journal" aria-labelledby="tab-journal" tabindex="0" class="panel prose journal" hidden></div>
+      <div role="tabpanel" id="panel-save" aria-labelledby="tab-save" tabindex="0" class="panel save" hidden>
+        <section>
+          <h2>결과 저장</h2>
+          <p class="meta">보고서, 수정안, 내 동의·이의와 메모가 Markdown 파일 하나에 함께 들어갑니다.</p>
+          <button type="button" class="btn primary" id="download">Markdown 저장</button>
+        </section>
+        <section class="danger-zone">
+          <h2>이 검토 결과 삭제</h2>
+          <p class="warn-text">이 실행의 결과와 판단 기록을 이 컴퓨터에서 영구 삭제합니다. 되돌릴 수 없습니다.</p>
+          <label class="check">
+            <input type="checkbox" id="delete-confirm">
+            <span>영구 삭제를 확인합니다</span>
+          </label>
+          <button type="button" class="btn danger" id="delete-run" disabled>영구 삭제</button>
+        </section>
+      </div>
+    </section>
+  </main>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+<script src="/history.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>

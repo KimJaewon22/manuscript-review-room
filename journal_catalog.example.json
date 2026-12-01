@@ -1,0 +1,40 @@
+{
+  "journals": [
+    {
+      "journal_id": "example-media-journal",
+      "name": "Example Media Journal",
+      "publisher": "Example Publisher",
+      "scope": "Replace with the scope copied or summarized from the official journal page.",
+      "indexing": ["SSCI", "SCOPUS"],
+      "metrics": {
+        "JIF": {
+          "value": 0.0,
+          "year": 2025,
+          "source_url": "https://example.org/official-metric-source"
+        },
+        "CiteScore": {
+          "value": 0.0,
+          "year": 2025,
+          "source_url": "https://example.org/official-metric-source"
+        }
+      },
+      "constraints": {
+        "article_type": "Original Article",
+        "word_limit": 8000,
+        "abstract_word_limit": 200,
+        "reference_style": "Replace with official instructions",
+        "submission_url": "https://example.org/official-author-guidelines"
+      },
+      "recent_articles": [
+        {
+          "title": "Verified recent related article",
+          "year": 2026,
+          "doi": "10.example/example",
+          "source_url": "https://doi.org/10.example/example"
+        }
+      ],
+      "source_url": "https://example.org/official-journal-page",
+      "checked_at": "2026-07-03"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+[
+  {"type": "표본 대표성", "definition": "표본이 모집단을 대표하는지", "freq_papers": 30, "freq_items": 40,
+   "major_ratio": 0.4, "by_design": {"survey": 25, "experiment": 3}, "text_checkable": true,
+   "check_questions": ["표집 방법과 응답률이 보고되었는가?", "표본 구성이 모집단과 비교되었는가?"],
+   "examples": [{"doi": "10.0000/synthetic.1", "quote": "SECRET_EXAMPLE_QUOTE"}]},
+  {"type": "코딩 신뢰도", "definition": "내용분석 코더 간 신뢰도", "freq_papers": 20, "freq_items": 22,
+   "major_ratio": 0.5, "by_design": {"content_analysis": 18}, "text_checkable": true,
+   "check_questions": ["코더 간 신뢰도 지표와 수치가 보고되었는가?"], "examples": []},
+  {"type": "일반화 범위", "definition": "결론이 자료 범위를 넘는지", "freq_papers": 50, "freq_items": 60,
+   "major_ratio": 0.3, "by_design": {}, "text_checkable": true,
+   "check_questions": ["결론이 표본 범위를 넘어 일반화되는가?"], "examples": []},
+  {"type": "윤리 승인 실제 이행", "definition": "원고 밖 사실", "freq_papers": 99, "freq_items": 99,
+   "major_ratio": 0.9, "by_design": {}, "text_checkable": false,
+   "check_questions": ["실제로 승인받았는가?"], "examples": []},
+  {"type": "조작 점검", "definition": "실험 조작 점검", "freq_papers": 15, "freq_items": 16,
+   "major_ratio": 0.2, "by_design": {"experiment": 12}, "text_checkable": true,
+   "check_questions": ["조작 점검 결과가 보고되었는가?"], "examples": []}
+]

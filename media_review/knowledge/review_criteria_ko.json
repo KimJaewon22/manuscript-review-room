@@ -1,0 +1,808 @@
+{
+ "schema_version": 1,
+ "kind": "review_criteria_ko",
+ "license_note": "각 학회 공식 공개 페이지의 규정을 한국어로 요약·재서술했으며 원문은 인용하지 않음. 규정은 개정될 수 있으므로 확인일(accessed) 기준임. 비공개 서식·점수표는 만들지 않았고 evaluation_form_status로 표시함.",
+ "journals": [
+  {
+   "journal_id": "kjjcs",
+   "name": "한국언론학보",
+   "society": "한국언론학회",
+   "evaluation_form_status": "not_public",
+   "note": "심사규정·편집규정·윤리강령은 공개, 평가기준표 항목은 공개 페이지에 없음",
+   "source_url": "https://comm.or.kr/academic/journal/1/5.do"
+  },
+  {
+   "journal_id": "kjbts",
+   "name": "한국방송학보",
+   "society": "한국방송학회",
+   "evaluation_form_status": "not_public",
+   "note": "공통 연구윤리 규정만 공개, 심사 서식·판정 규정은 공개 페이지에서 찾지 못함",
+   "source_url": "https://kabs.or.kr/homepage/custom/journal"
+  },
+  {
+   "journal_id": "kjbtr",
+   "name": "방송통신연구",
+   "society": "한국방송학회",
+   "evaluation_form_status": "not_public",
+   "note": "한국방송학보와 같은 공통 규정 페이지",
+   "source_url": "https://kabs.or.kr/homepage/custom/journal"
+  },
+  {
+   "journal_id": "media-society",
+   "name": "언론과 사회",
+   "society": "언론과사회 편집위원회",
+   "evaluation_form_status": "not_public",
+   "note": "심사규정(4등급, 항목별 척도 사용)은 공개, 항목·척도값은 비공개",
+   "source_url": "https://mediasociety.or.kr/homepage/custom/judge"
+  },
+  {
+   "journal_id": "kjci",
+   "name": "한국언론정보학보",
+   "society": "한국언론정보학회",
+   "evaluation_form_status": "not_public",
+   "note": "윤리규정·투고 안내만 공개, 심사 서식은 JAMS 시스템 내부",
+   "source_url": "https://kacis.or.kr/homepage/custom/ThesisSubmission"
+  },
+  {
+   "journal_id": "kjapr",
+   "name": "한국광고홍보학보",
+   "society": "한국광고홍보학회",
+   "evaluation_form_status": "not_public",
+   "note": "심사규정과 판정 조합표는 공개, 평가 항목은 비공개",
+   "source_url": "https://kadpr.or.kr/homepage/custom/promotion"
+  },
+  {
+   "journal_id": "advertising-research",
+   "name": "광고연구",
+   "society": "한국광고홍보학회",
+   "evaluation_form_status": "not_public",
+   "note": "심사규정과 판정 조합표는 공개, 평가 항목은 비공개",
+   "source_url": "https://kadpr.or.kr/homepage/custom/ad_research"
+  },
+  {
+   "journal_id": "kja",
+   "name": "광고학연구",
+   "society": "한국광고학회",
+   "evaluation_form_status": "items_public",
+   "note": "심사기준 항목과 판정표 공개",
+   "source_url": "https://www.koads.or.kr/html/content.html?cID=9"
+  },
+  {
+   "journal_id": "jcas",
+   "name": "사이버커뮤니케이션학보",
+   "society": "사이버커뮤니케이션학회",
+   "evaluation_form_status": "not_found",
+   "note": "공식 사이트(cybercom.or.kr)가 자동 접근 시 리다이렉트 오류를 반환해 규정 페이지를 확인하지 못함",
+   "source_url": "https://cybercom.or.kr/"
+  },
+  {
+   "journal_id": "kscom",
+   "name": "한국소통학보",
+   "society": "한국소통학회",
+   "evaluation_form_status": "not_found",
+   "note": "사이트 첫 화면에서 심사·투고 규정 링크를 찾지 못함(journal_catalog에 없음)",
+   "source_url": "https://www.kscom.or.kr/"
+  }
+ ],
+ "items": [
+  {
+   "id": "RC-KJJCS-01",
+   "journal_id": "kjjcs",
+   "kind": "decision",
+   "criterion": "심사 결과는 논문심사 평가기준표에 따라 당호 게재·수정 후 당호 재심·대폭 수정 후 다음호 재심·게재 부적합의 4단계로 표시한다.",
+   "text": "심사 결과는 논문심사 평가기준표에 따라 당호 게재·수정 후 당호 재심·대폭 수정 후 다음호 재심·게재 부적합의 4단계로 표시한다.",
+   "weight_or_scale": "4단계 판정(평가기준표의 세부 항목·배점은 공개 페이지에 없음)",
+   "decision_rules": "수정 후 당호 재심은 심사위원이 수정 확인 후 게재하며 수정이 미흡하면 대폭 수정 후 재심으로 처리한다.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://comm.or.kr/academic/journal/1/5.do",
+   "accessed": "2026-10-23"
+  },
+  {
+   "id": "RC-KJJCS-02",
+   "journal_id": "kjjcs",
+   "kind": "decision",
+   "criterion": "대폭 수정 후 재심 판정 논문이 재심에서도 같거나 더 낮은 평가를 받으면 게재 부적합이며, 게재 부적합 논문은 재투고할 수 없다.",
+   "text": "대폭 수정 후 재심 판정 논문이 재심에서도 같거나 더 낮은 평가를 받으면 게재 부적합이며, 게재 부적합 논문은 재투고할 수 없다.",
+   "weight_or_scale": null,
+   "decision_rules": "대폭 수정본 제출 기한은 판정 호부터 3호(6개월) 이내.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://comm.or.kr/academic/journal/1/5.do",
+   "accessed": "2026-10-23"
+  },
+  {
+   "id": "RC-KJJCS-03",
+   "journal_id": "kjjcs",
+   "kind": "process",
+   "criterion": "논문 1편당 심사위원 3인을 두고 평가가 엇갈리면 편집운영위원회가 최종 판정하며, 저자 이의제기도 이 위원회가 타당성을 검토한다.",
+   "text": "논문 1편당 심사위원 3인을 두고 평가가 엇갈리면 편집운영위원회가 최종 판정하며, 저자 이의제기도 이 위원회가 타당성을 검토한다.",
+   "weight_or_scale": null,
+   "decision_rules": null,
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://comm.or.kr/academic/journal/1/2.do",
+   "accessed": "2026-10-23"
+  },
+  {
+   "id": "RC-KJJCS-04",
+   "journal_id": "kjjcs",
+   "kind": "rejection_reason",
+   "criterion": "기발표·실질 유사 논문, 영리단체 지원 연구, 원고지 200매 초과, 학술 논문의 성격이나 학보 방향에 맞지 않는 논문은 심사 대상에서 제외한다.",
+   "text": "기발표·실질 유사 논문, 영리단체 지원 연구, 원고지 200매 초과, 학술 논문의 성격이나 학보 방향에 맞지 않는 논문은 심사 대상에서 제외한다.",
+   "weight_or_scale": null,
+   "decision_rules": null,
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://comm.or.kr/academic/journal/1/5.do",
+   "accessed": "2026-10-23"
+  },
+  {
+   "id": "RC-KJJCS-05",
+   "journal_id": "kjjcs",
+   "kind": "ethics",
+   "criterion": "사람·인체유래물·동물 대상 연구는 기관생명윤리위원회(IRB) 심사 통과를 권고하며, 게재 확정 후 연구윤리교육 이수증을 제출한다.",
+   "text": "사람·인체유래물·동물 대상 연구는 기관생명윤리위원회(IRB) 심사 통과를 권고하며, 게재 확정 후 연구윤리교육 이수증을 제출한다.",
+   "weight_or_scale": null,
+   "decision_rules": null,
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://comm.or.kr/academic/journal/1/3.do",
+   "accessed": "2026-10-23"
+  },
+  {
+   "id": "RC-KJJCS-06",
+   "journal_id": "kjjcs",
+   "kind": "ethics",
+   "criterion": "윤리강령 실천요강은 자료 위조·변조, 표절, 중복·이중 게재, 제목만 바꾼 재투고, 부당한 저자 표시, 연구대상자 권익 침해를 연구부적절행위로 금지한다.",
+   "text": "윤리강령 실천요강은 자료 위조·변조, 표절, 중복·이중 게재, 제목만 바꾼 재투고, 부당한 저자 표시, 연구대상자 권익 침해를 연구부적절행위로 금지한다.",
+   "weight_or_scale": null,
+   "decision_rules": null,
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://comm.or.kr/academic/journal/1/7.do",
+   "accessed": "2026-10-23"
+  },
+  {
+   "id": "RC-MEDIA_SOCIETY-01",
+   "journal_id": "media-society",
+   "kind": "decision",
+   "criterion": "심사위원은 무수정 게재·부분 수정 후 게재·대폭 수정 후 재심사·게재불가의 4개 등급 중 하나로 최종 판정한다.",
+   "text": "심사위원은 무수정 게재·부분 수정 후 게재·대폭 수정 후 재심사·게재불가의 4개 등급 중 하나로 최종 판정한다.",
+   "weight_or_scale": "4등급 판정 + 항목별 평가 척도(항목·척도값은 공개되지 않음)",
+   "decision_rules": "3인 심사 결과를 편집위원회 규정에 따라 취합해 최종 등급을 정한다.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://mediasociety.or.kr/homepage/custom/judge",
+   "accessed": "2026-10-23"
+  },
+  {
+   "id": "RC-MEDIA_SOCIETY-02",
+   "journal_id": "media-society",
+   "kind": "evaluation_form",
+   "criterion": "평가는 항목별 평가 척도로 수행하고 최종 등급 판정의 소견서를 상세히 쓰며 수정·보완 제언을 권장한다.",
+   "text": "평가는 항목별 평가 척도로 수행하고 최종 등급 판정의 소견서를 상세히 쓰며 수정·보완 제언을 권장한다.",
+   "weight_or_scale": "항목별 평가 척도(구체 항목 비공개)",
+   "decision_rules": null,
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://mediasociety.or.kr/homepage/custom/judge",
+   "accessed": "2026-10-23"
+  },
+  {
+   "id": "RC-MEDIA_SOCIETY-03",
+   "journal_id": "media-society",
+   "kind": "process",
+   "criterion": "심사위원 3인에게 저자 신원을 공개하지 않고, 동일 기관 소속 연구자는 심사위원으로 추천할 수 없다.",
+   "text": "심사위원 3인에게 저자 신원을 공개하지 않고, 동일 기관 소속 연구자는 심사위원으로 추천할 수 없다.",
+   "weight_or_scale": null,
+   "decision_rules": null,
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://mediasociety.or.kr/homepage/custom/judge",
+   "accessed": "2026-10-23"
+  },
+  {
+   "id": "RC-MEDIA_SOCIETY-04",
+   "journal_id": "media-society",
+   "kind": "rejection_reason",
+   "criterion": "반려 사유: 학술지 방향과 불일치, 작성 규정 중대 위반이나 학문 수준 현격한 미달, 기발표 논문, 영리단체 지원으로 중립성 훼손, 특수관계인 공저 부정 의심, 인공지능 부적절 사용 의심.",
+   "text": "반려 사유: 학술지 방향과 불일치, 작성 규정 중대 위반이나 학문 수준 현격한 미달, 기발표 논문, 영리단체 지원으로 중립성 훼손, 특수관계인 공저 부정 의심, 인공지능 부적절 사용 의심.",
+   "weight_or_scale": null,
+   "decision_rules": null,
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://mediasociety.or.kr/homepage/custom/judge",
+   "accessed": "2026-10-23"
+  },
+  {
+   "id": "RC-MEDIA_SOCIETY-05",
+   "journal_id": "media-society",
+   "kind": "ethics",
+   "criterion": "유사 논문이 이미 발표된 경우 실질적 차이를 설명하는 문서를 요구할 수 있고, 표절이 사후에 밝혀지면 게재 취소, 심사 중이면 심사 중단·반려를 결정할 수 있다.",
+   "text": "유사 논문이 이미 발표된 경우 실질적 차이를 설명하는 문서를 요구할 수 있고, 표절이 사후에 밝혀지면 게재 취소, 심사 중이면 심사 중단·반려를 결정할 수 있다.",
+   "weight_or_scale": null,
+   "decision_rules": null,
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://mediasociety.or.kr/homepage/custom/judge",
+   "accessed": "2026-10-23"
+  },
+  {
+   "id": "RC-MEDIA_SOCIETY-06",
+   "journal_id": "media-society",
+   "kind": "decision",
+   "criterion": "재심 판정 논문은 차기·차차기 마감일까지 재투고해야 하며 그 이후에는 게재불가로 처리한다. 심사 시작 후의 투고 철회는 게재불가 처리된다.",
+   "text": "재심 판정 논문은 차기·차차기 마감일까지 재투고해야 하며 그 이후에는 게재불가로 처리한다. 심사 시작 후의 투고 철회는 게재불가 처리된다.",
+   "weight_or_scale": null,
+   "decision_rules": null,
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://mediasociety.or.kr/homepage/custom/judge",
+   "accessed": "2026-10-23"
+  },
+  {
+   "id": "RC-MEDIA_SOCIETY-07",
+   "journal_id": "media-society",
+   "kind": "ethics",
+   "criterion": "인공지능은 저자가 될 수 없고, AI 활용 시 목적·모델·적용 부분과 저자의 검토 사실을 밝혀야 하며, 특수관계인 공저는 사전 신고한다.",
+   "text": "인공지능은 저자가 될 수 없고, AI 활용 시 목적·모델·적용 부분과 저자의 검토 사실을 밝혀야 하며, 특수관계인 공저는 사전 신고한다.",
+   "weight_or_scale": null,
+   "decision_rules": null,
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://mediasociety.or.kr/homepage/custom/Ethics",
+   "accessed": "2026-10-23"
+  },
+  {
+   "id": "RC-MEDIA_SOCIETY-08",
+   "journal_id": "media-society",
+   "kind": "ethics",
+   "criterion": "심사자는 비공개 원고를 인공지능 도구에 입력해서는 안 되고 AI 부적절 사용이 의심되면 편집자에게 알린다.",
+   "text": "심사자는 비공개 원고를 인공지능 도구에 입력해서는 안 되고 AI 부적절 사용이 의심되면 편집자에게 알린다.",
+   "weight_or_scale": null,
+   "decision_rules": null,
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://mediasociety.or.kr/homepage/custom/Ethics",
+   "accessed": "2026-10-23"
+  },
+  {
+   "id": "RC-KJCI-01",
+   "journal_id": "kjci",
+   "kind": "evaluation_item",
+   "criterion": "논문 분량은 제한이 없으나 심사에서 분량의 적정성이 평가 대상이 된다.",
+   "text": "논문 분량은 제한이 없으나 심사에서 분량의 적정성이 평가 대상이 된다.",
+   "weight_or_scale": null,
+   "decision_rules": null,
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://kacis.or.kr/homepage/custom/ThesisSubmission",
+   "accessed": "2026-10-23"
+  },
+  {
+   "id": "RC-KJCI-02",
+   "journal_id": "kjci",
+   "kind": "ethics",
+   "criterion": "동시 투고 금지, 학위논문 기반 논문의 각주 고지, 기출판 자료 사용 시 출처 명시와 차별성 설명, 심사 중 논문의 공개 발표 비권장.",
+   "text": "동시 투고 금지, 학위논문 기반 논문의 각주 고지, 기출판 자료 사용 시 출처 명시와 차별성 설명, 심사 중 논문의 공개 발표 비권장.",
+   "weight_or_scale": null,
+   "decision_rules": null,
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://kacis.or.kr/homepage/custom/EthicalRegulations",
+   "accessed": "2026-10-23"
+  },
+  {
+   "id": "RC-KJCI-03",
+   "journal_id": "kjci",
+   "kind": "ethics",
+   "criterion": "심사자는 비공개 논문을 인공지능 도구에 입력하면 심사 기밀 위반이며, AI를 활용했거나 투고 논문의 AI 부적절 사용이 의심되면 편집위원회에 알려야 한다.",
+   "text": "심사자는 비공개 논문을 인공지능 도구에 입력하면 심사 기밀 위반이며, AI를 활용했거나 투고 논문의 AI 부적절 사용이 의심되면 편집위원회에 알려야 한다.",
+   "weight_or_scale": null,
+   "decision_rules": null,
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://kacis.or.kr/homepage/custom/EthicalRegulations",
+   "accessed": "2026-10-23"
+  },
+  {
+   "id": "RC-KJBTS-01",
+   "journal_id": "kjbts",
+   "kind": "ethics",
+   "criterion": "학술지 공통 연구윤리: 표절 금지, 동일·유사 논문 동시 투고 금지, 학위논문 기반 논문은 투고 시 고지·각주 출처 표기, 기출판 논문 재투고 금지.",
+   "text": "학술지 공통 연구윤리: 표절 금지, 동일·유사 논문 동시 투고 금지, 학위논문 기반 논문은 투고 시 고지·각주 출처 표기, 기출판 논문 재투고 금지.",
+   "weight_or_scale": null,
+   "decision_rules": null,
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://kabs.or.kr/homepage/custom/journal",
+   "accessed": "2026-10-23"
+  },
+  {
+   "id": "RC-KJBTS-02",
+   "journal_id": "kjbts",
+   "kind": "ethics",
+   "criterion": "공통 연구윤리: 저자는 실제 기여자에 한정하고, 연구참여자에게 동의를 받고 개인정보를 보호하며, 기록·영상 수집은 사전 고지한다.",
+   "text": "공통 연구윤리: 저자는 실제 기여자에 한정하고, 연구참여자에게 동의를 받고 개인정보를 보호하며, 기록·영상 수집은 사전 고지한다.",
+   "weight_or_scale": null,
+   "decision_rules": null,
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://kabs.or.kr/homepage/custom/journal",
+   "accessed": "2026-10-23"
+  },
+  {
+   "id": "RC-KJBTS-03",
+   "journal_id": "kjbts",
+   "kind": "ethics",
+   "criterion": "공통 연구윤리: 표본 크기·응답률·설문 문항·코더간 신뢰도·가중치를 정확히 보고하고, 가설에 맞지 않는 자료를 숨기거나 결과를 누락·과장하지 않으며, 지원기관 이해관계를 밝힌다.",
+   "text": "공통 연구윤리: 표본 크기·응답률·설문 문항·코더간 신뢰도·가중치를 정확히 보고하고, 가설에 맞지 않는 자료를 숨기거나 결과를 누락·과장하지 않으며, 지원기관 이해관계를 밝힌다.",
+   "weight_or_scale": null,
+   "decision_rules": null,
+   "applies_to": [
+    "survey",
+    "experiment",
+    "content_analysis"
+   ],
+   "source_url": "https://kabs.or.kr/homepage/custom/journal",
+   "accessed": "2026-10-23"
+  },
+  {
+   "id": "RC-KJBTS-04",
+   "journal_id": "kjbts",
+   "kind": "ethics",
+   "criterion": "공통 연구윤리의 논문심사 조항: 심사 의뢰 시 투고자 소속을 고려해 객관성을 확보하고, 전문성 있는 심사자에게 맡기며, 심사는 비밀·정직 원칙으로 하고 취향이 아닌 논문의 질로 평가한다.",
+   "text": "공통 연구윤리의 논문심사 조항: 심사 의뢰 시 투고자 소속을 고려해 객관성을 확보하고, 전문성 있는 심사자에게 맡기며, 심사는 비밀·정직 원칙으로 하고 취향이 아닌 논문의 질로 평가한다.",
+   "weight_or_scale": null,
+   "decision_rules": null,
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://kabs.or.kr/homepage/custom/journal",
+   "accessed": "2026-10-23"
+  },
+  {
+   "id": "RC-KJBTR-01",
+   "journal_id": "kjbtr",
+   "kind": "ethics",
+   "criterion": "학술지 공통 연구윤리: 표절 금지, 동일·유사 논문 동시 투고 금지, 학위논문 기반 논문은 투고 시 고지·각주 출처 표기, 기출판 논문 재투고 금지.",
+   "text": "학술지 공통 연구윤리: 표절 금지, 동일·유사 논문 동시 투고 금지, 학위논문 기반 논문은 투고 시 고지·각주 출처 표기, 기출판 논문 재투고 금지.",
+   "weight_or_scale": null,
+   "decision_rules": null,
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://kabs.or.kr/homepage/custom/journal",
+   "accessed": "2026-10-23"
+  },
+  {
+   "id": "RC-KJBTR-02",
+   "journal_id": "kjbtr",
+   "kind": "ethics",
+   "criterion": "공통 연구윤리: 저자는 실제 기여자에 한정하고, 연구참여자에게 동의를 받고 개인정보를 보호하며, 기록·영상 수집은 사전 고지한다.",
+   "text": "공통 연구윤리: 저자는 실제 기여자에 한정하고, 연구참여자에게 동의를 받고 개인정보를 보호하며, 기록·영상 수집은 사전 고지한다.",
+   "weight_or_scale": null,
+   "decision_rules": null,
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://kabs.or.kr/homepage/custom/journal",
+   "accessed": "2026-10-23"
+  },
+  {
+   "id": "RC-KJBTR-03",
+   "journal_id": "kjbtr",
+   "kind": "ethics",
+   "criterion": "공통 연구윤리: 표본 크기·응답률·설문 문항·코더간 신뢰도·가중치를 정확히 보고하고, 가설에 맞지 않는 자료를 숨기거나 결과를 누락·과장하지 않으며, 지원기관 이해관계를 밝힌다.",
+   "text": "공통 연구윤리: 표본 크기·응답률·설문 문항·코더간 신뢰도·가중치를 정확히 보고하고, 가설에 맞지 않는 자료를 숨기거나 결과를 누락·과장하지 않으며, 지원기관 이해관계를 밝힌다.",
+   "weight_or_scale": null,
+   "decision_rules": null,
+   "applies_to": [
+    "survey",
+    "experiment",
+    "content_analysis"
+   ],
+   "source_url": "https://kabs.or.kr/homepage/custom/journal",
+   "accessed": "2026-10-23"
+  },
+  {
+   "id": "RC-KJBTR-04",
+   "journal_id": "kjbtr",
+   "kind": "ethics",
+   "criterion": "공통 연구윤리의 논문심사 조항: 심사 의뢰 시 투고자 소속을 고려해 객관성을 확보하고, 전문성 있는 심사자에게 맡기며, 심사는 비밀·정직 원칙으로 하고 취향이 아닌 논문의 질로 평가한다.",
+   "text": "공통 연구윤리의 논문심사 조항: 심사 의뢰 시 투고자 소속을 고려해 객관성을 확보하고, 전문성 있는 심사자에게 맡기며, 심사는 비밀·정직 원칙으로 하고 취향이 아닌 논문의 질로 평가한다.",
+   "weight_or_scale": null,
+   "decision_rules": null,
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://kabs.or.kr/homepage/custom/journal",
+   "accessed": "2026-10-23"
+  },
+  {
+   "id": "RC-KJAPR-01",
+   "journal_id": "kjapr",
+   "kind": "process",
+   "criterion": "편집위원 1인이 3인의 심사위원을 위촉하고 투고자와 같은 기관 소속은 배제하며, 논문과 심사결과는 서로 무기명으로 공개된다.",
+   "text": "편집위원 1인이 3인의 심사위원을 위촉하고 투고자와 같은 기관 소속은 배제하며, 논문과 심사결과는 서로 무기명으로 공개된다.",
+   "weight_or_scale": null,
+   "decision_rules": null,
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://kadpr.or.kr/homepage/custom/promotion",
+   "accessed": "2026-10-23"
+  },
+  {
+   "id": "RC-KJAPR-02",
+   "journal_id": "kjapr",
+   "kind": "rejection_reason",
+   "criterion": "심사 제외 대상: 기발표 논문, 영리단체 지원 연구, 타 학술지 동시 심사 논문, 비학회원 논문(투고와 동시에 가입하면 가능).",
+   "text": "심사 제외 대상: 기발표 논문, 영리단체 지원 연구, 타 학술지 동시 심사 논문, 비학회원 논문(투고와 동시에 가입하면 가능).",
+   "weight_or_scale": null,
+   "decision_rules": null,
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://kadpr.or.kr/homepage/custom/promotion",
+   "accessed": "2026-10-23"
+  },
+  {
+   "id": "RC-ADVERTISING_RESEARCH-01",
+   "journal_id": "advertising-research",
+   "kind": "process",
+   "criterion": "편집위원 1인이 3인의 심사위원을 위촉하고 투고자와 같은 기관 소속은 배제하며, 논문과 심사결과는 서로 무기명으로 공개된다.",
+   "text": "편집위원 1인이 3인의 심사위원을 위촉하고 투고자와 같은 기관 소속은 배제하며, 논문과 심사결과는 서로 무기명으로 공개된다.",
+   "weight_or_scale": null,
+   "decision_rules": null,
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://kadpr.or.kr/homepage/custom/ad_research",
+   "accessed": "2026-10-23"
+  },
+  {
+   "id": "RC-ADVERTISING_RESEARCH-02",
+   "journal_id": "advertising-research",
+   "kind": "rejection_reason",
+   "criterion": "심사 제외 대상: 기발표 논문, 영리단체 지원 연구, 타 학술지 동시 심사 논문, 비학회원 논문(투고와 동시에 가입하면 가능).",
+   "text": "심사 제외 대상: 기발표 논문, 영리단체 지원 연구, 타 학술지 동시 심사 논문, 비학회원 논문(투고와 동시에 가입하면 가능).",
+   "weight_or_scale": null,
+   "decision_rules": null,
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://kadpr.or.kr/homepage/custom/ad_research",
+   "accessed": "2026-10-23"
+  },
+  {
+   "id": "RC-KJAPR-03",
+   "journal_id": "kjapr",
+   "kind": "decision",
+   "criterion": "심사 결과는 게재가능·수정 후 게재·전면 수정 후 재투고·게재불가로 분류하고 최종 평가 기준표(심사위원 A·B·C 판정 조합)에 따른다.",
+   "text": "심사 결과는 게재가능·수정 후 게재·전면 수정 후 재투고·게재불가로 분류하고 최종 평가 기준표(심사위원 A·B·C 판정 조합)에 따른다.",
+   "weight_or_scale": "4단계 판정(평가 항목·배점은 공개되지 않음)",
+   "decision_rules": "전면 수정 후 재투고 논문이 차기 호에 재투고되면 게재불가 판정 심사위원을 교체해 심사한다.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://kadpr.or.kr/homepage/custom/promotion",
+   "accessed": "2026-10-23"
+  },
+  {
+   "id": "RC-ADVERTISING_RESEARCH-03",
+   "journal_id": "advertising-research",
+   "kind": "decision",
+   "criterion": "심사 결과는 무수정게재·부분수정 후 게재·대폭 수정 후 재심사·게재불가로 분류하고 최종 평가 기준표(심사위원 A·B·C 판정 조합)에 따른다.",
+   "text": "심사 결과는 무수정게재·부분수정 후 게재·대폭 수정 후 재심사·게재불가로 분류하고 최종 평가 기준표(심사위원 A·B·C 판정 조합)에 따른다.",
+   "weight_or_scale": "4단계 판정(평가 항목·배점은 공개되지 않음)",
+   "decision_rules": "대폭 수정 후 재심사 판정 후 12개월 내 수정본을 내지 않으면 게재불가이며, 재심 시 게재불가를 준 심사위원은 교체된다.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://kadpr.or.kr/homepage/custom/ad_research",
+   "accessed": "2026-10-23"
+  },
+  {
+   "id": "RC-ADVERTISING_RESEARCH-04",
+   "journal_id": "advertising-research",
+   "kind": "ethics",
+   "criterion": "표절 여부와 표절 논문의 게재 취소 등 제재는 편집위원회가 심의·결정한다.",
+   "text": "표절 여부와 표절 논문의 게재 취소 등 제재는 편집위원회가 심의·결정한다.",
+   "weight_or_scale": null,
+   "decision_rules": null,
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://kadpr.or.kr/homepage/custom/ad_research",
+   "accessed": "2026-10-23"
+  },
+  {
+   "id": "RC-KJA-01",
+   "journal_id": "kja",
+   "kind": "evaluation_item",
+   "criterion": "실증 연구 심사 기준: 연구주제의 중요성(이론·실무·교육 기여), 가설·연구문제 도출의 논리성, 연구방법의 타당성, 결과 해석과 논의의 적절성, 학문적 공헌도와 시사점, 내용·문장의 명료성.",
+   "text": "실증 연구 심사 기준: 연구주제의 중요성(이론·실무·교육 기여), 가설·연구문제 도출의 논리성, 연구방법의 타당성, 결과 해석과 논의의 적절성, 학문적 공헌도와 시사점, 내용·문장의 명료성.",
+   "weight_or_scale": "항목 6개(배점 미공개)",
+   "decision_rules": null,
+   "applies_to": [
+    "survey",
+    "experiment",
+    "content_analysis",
+    "platform_data",
+    "mixed"
+   ],
+   "source_url": "https://www.koads.or.kr/html/content.html?cID=9",
+   "accessed": "2026-10-23"
+  },
+  {
+   "id": "RC-KJA-02",
+   "journal_id": "kja",
+   "kind": "evaluation_item",
+   "criterion": "기술적 연구 심사 기준: 연구주제의 중요성, 내용 전개의 논리성, 내용 정리·분류의 체계성과 이론의 타당성, 연구방법의 타당성, 학문적 공헌도와 시사점, 명료성.",
+   "text": "기술적 연구 심사 기준: 연구주제의 중요성, 내용 전개의 논리성, 내용 정리·분류의 체계성과 이론의 타당성, 연구방법의 타당성, 학문적 공헌도와 시사점, 명료성.",
+   "weight_or_scale": "항목 6개(배점 미공개)",
+   "decision_rules": null,
+   "applies_to": [
+    "qualitative",
+    "mixed"
+   ],
+   "source_url": "https://www.koads.or.kr/html/content.html?cID=9",
+   "accessed": "2026-10-23"
+  },
+  {
+   "id": "RC-KJA-03",
+   "journal_id": "kja",
+   "kind": "evaluation_item",
+   "criterion": "사례 연구 심사 기준: 사례분석 내용의 중요성, 내용 전개의 논리성, 내용의 참신성, 학문적 공헌도와 시사점, 내용·문장의 명료성.",
+   "text": "사례 연구 심사 기준: 사례분석 내용의 중요성, 내용 전개의 논리성, 내용의 참신성, 학문적 공헌도와 시사점, 내용·문장의 명료성.",
+   "weight_or_scale": "항목 5개(배점 미공개)",
+   "decision_rules": null,
+   "applies_to": [
+    "qualitative"
+   ],
+   "source_url": "https://www.koads.or.kr/html/content.html?cID=9",
+   "accessed": "2026-10-23"
+  },
+  {
+   "id": "RC-KJA-04",
+   "journal_id": "kja",
+   "kind": "decision",
+   "criterion": "심사위원 3인이 무수정게재·부분 수정 후 게재·대폭 수정 후 재심사·게재불가로 판정하고, 세 심사위원의 판정 조합 표에 따라 최종 결과를 정한다.",
+   "text": "심사위원 3인이 무수정게재·부분 수정 후 게재·대폭 수정 후 재심사·게재불가로 판정하고, 세 심사위원의 판정 조합 표에 따라 최종 결과를 정한다.",
+   "weight_or_scale": "심사위원별 게재/수정/재심/게재불가 4단계(점수제 아님)",
+   "decision_rules": "대폭 수정 후 재심사는 통보 후 180일 이내 재심용 논문과 답변서를 내야 하며 초과하면 게재불가이다.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://www.koads.or.kr/html/content.html?cID=9",
+   "accessed": "2026-10-23"
+  },
+  {
+   "id": "RC-KJA-05",
+   "journal_id": "kja",
+   "kind": "process",
+   "criterion": "심사위원은 15일 이내에 결과를 올리고, 심사위원 풀 9인 중 3인을 위원장이 선정하며 편집위원 1인 이상을 포함하고 저자·심사위원은 서로 익명이다.",
+   "text": "심사위원은 15일 이내에 결과를 올리고, 심사위원 풀 9인 중 3인을 위원장이 선정하며 편집위원 1인 이상을 포함하고 저자·심사위원은 서로 익명이다.",
+   "weight_or_scale": null,
+   "decision_rules": null,
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://www.koads.or.kr/html/content.html?cID=9",
+   "accessed": "2026-10-23"
+  },
+  {
+   "id": "RC-KJA-06",
+   "journal_id": "kja",
+   "kind": "ethics",
+   "criterion": "표절 등으로 게재 불가로 판단되면 심사 결과와 별개로 편집위원회가 심의해 결정한다.",
+   "text": "표절 등으로 게재 불가로 판단되면 심사 결과와 별개로 편집위원회가 심의해 결정한다.",
+   "weight_or_scale": null,
+   "decision_rules": null,
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://www.koads.or.kr/html/content.html?cID=9",
+   "accessed": "2026-10-23"
+  },
+  {
+   "id": "RC-KJA-07",
+   "journal_id": "kja",
+   "kind": "ethics",
+   "criterion": "연구윤리: 연구참여자의 자발적 동의(목적·절차·철회권·위험·보상·비밀보장 한계 안내), 기관 승인 후 연구 수행, 자료 조작 금지·식별 정보 익명화, 표절 금지, 이중 출판 시 편집자에게 정보 제공, 재검증을 위한 자료 공유, 심사자의 비밀 유지.",
+   "text": "연구윤리: 연구참여자의 자발적 동의(목적·절차·철회권·위험·보상·비밀보장 한계 안내), 기관 승인 후 연구 수행, 자료 조작 금지·식별 정보 익명화, 표절 금지, 이중 출판 시 편집자에게 정보 제공, 재검증을 위한 자료 공유, 심사자의 비밀 유지.",
+   "weight_or_scale": null,
+   "decision_rules": null,
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://www.koads.or.kr/html/content.html?cID=11",
+   "accessed": "2026-10-23"
+  }
+ ],
+ "common_criteria": [
+  {
+   "id": "CC-01",
+   "text": "결과는 대체로 4단계(게재/수정 후 게재/대폭 수정 후 재심/게재불가)로 판정하며, 재심 판정에는 재투고 기한이 있고 기한을 넘기거나 재심에서도 미달하면 게재불가로 본다.",
+   "applies_to": [
+    "all"
+   ],
+   "source_journals": [
+    "kjjcs",
+    "media-society",
+    "kjapr",
+    "advertising-research",
+    "kja"
+   ],
+   "coverage": "multi_source",
+   "source_url": "https://comm.or.kr/academic/journal/1/5.do",
+   "accessed": "2026-10-23"
+  },
+  {
+   "id": "CC-02",
+   "text": "심사위원 3인이 저자 신원을 모른 채 심사하며, 판정이 엇갈릴 때는 편집위원회가 조정한다.",
+   "applies_to": [
+    "all"
+   ],
+   "source_journals": [
+    "kjjcs",
+    "media-society",
+    "kjapr",
+    "advertising-research",
+    "kja"
+   ],
+   "coverage": "multi_source",
+   "source_url": "https://www.koads.or.kr/html/content.html?cID=9",
+   "accessed": "2026-10-23"
+  },
+  {
+   "id": "CC-03",
+   "text": "기발표·실질 유사 논문과 동시 투고(중복게재)는 심사 제외 또는 반려 사유이며 학위논문 기반이면 고지·출처 표기가 필요하다.",
+   "applies_to": [
+    "all"
+   ],
+   "source_journals": [
+    "kjjcs",
+    "media-society",
+    "kjapr",
+    "advertising-research",
+    "kja",
+    "kjci",
+    "kjbts"
+   ],
+   "coverage": "multi_source",
+   "source_url": "https://mediasociety.or.kr/homepage/custom/judge",
+   "accessed": "2026-10-23"
+  },
+  {
+   "id": "CC-04",
+   "text": "표절은 심사 중단·반려·게재 취소 사유이며 최종 판단은 편집위원회가 한다. 조사한 공개 페이지에는 표절률 수치 기준이 없었다.",
+   "applies_to": [
+    "all"
+   ],
+   "source_journals": [
+    "media-society",
+    "advertising-research",
+    "kja",
+    "kjjcs",
+    "kjbts"
+   ],
+   "coverage": "multi_source",
+   "source_url": "https://mediasociety.or.kr/homepage/custom/judge",
+   "accessed": "2026-10-23"
+  },
+  {
+   "id": "CC-05",
+   "text": "영리단체 지원 연구는 심사 제외 또는 중립성 훼손 시 반려 사유이며, 연구비·이해관계는 밝혀야 한다.",
+   "applies_to": [
+    "all"
+   ],
+   "source_journals": [
+    "kjjcs",
+    "media-society",
+    "kjapr",
+    "advertising-research",
+    "kjbts"
+   ],
+   "coverage": "multi_source",
+   "source_url": "https://comm.or.kr/academic/journal/1/5.do",
+   "accessed": "2026-10-23"
+  },
+  {
+   "id": "CC-06",
+   "text": "연구참여자 보호: 자발적 동의, 개인정보 보호, 필요 시 IRB 등 기관 승인.",
+   "applies_to": [
+    "all"
+   ],
+   "source_journals": [
+    "kjjcs",
+    "kja",
+    "kjbts"
+   ],
+   "coverage": "multi_source",
+   "source_url": "https://www.koads.or.kr/html/content.html?cID=11",
+   "accessed": "2026-10-23"
+  },
+  {
+   "id": "CC-07",
+   "text": "저자 표시는 실제 기여에 한정하고 부당한 저자 포함·배제를 금지한다.",
+   "applies_to": [
+    "all"
+   ],
+   "source_journals": [
+    "kjjcs",
+    "media-society",
+    "kja",
+    "kjci",
+    "kjbts"
+   ],
+   "coverage": "multi_source",
+   "source_url": "https://mediasociety.or.kr/homepage/custom/Ethics",
+   "accessed": "2026-10-23"
+  },
+  {
+   "id": "CC-08",
+   "text": "자료·결과의 정직한 보고: 위조·변조 금지, 불리한 결과 누락·과장 금지, 표본·응답률·신뢰도 등 방법 정보를 정확히 밝힌다.",
+   "applies_to": [
+    "all"
+   ],
+   "source_journals": [
+    "kjjcs",
+    "media-society",
+    "kja",
+    "kjbts"
+   ],
+   "coverage": "multi_source",
+   "source_url": "https://kabs.or.kr/homepage/custom/journal",
+   "accessed": "2026-10-23"
+  },
+  {
+   "id": "CC-09",
+   "text": "인공지능: 저자가 될 수 없고 활용을 밝혀야 하며, 심사자는 비공개 원고를 AI 도구에 입력하지 않는다.",
+   "applies_to": [
+    "all"
+   ],
+   "source_journals": [
+    "media-society",
+    "kjci"
+   ],
+   "coverage": "multi_source",
+   "source_url": "https://mediasociety.or.kr/homepage/custom/Ethics",
+   "accessed": "2026-10-23"
+  },
+  {
+   "id": "CC-10",
+   "text": "평가 차원(단일 출처): 연구주제의 중요성·이론적/실무적 기여, 논리 전개, 연구방법의 타당성, 결과 해석의 적절성, 학문적 공헌과 시사점, 문장의 명료성. 이 목록은 광고학연구만 공개했고 다른 학회의 항목은 비공개이므로 일반화하지 말 것.",
+   "applies_to": [
+    "all"
+   ],
+   "source_journals": [
+    "kja"
+   ],
+   "coverage": "single_source",
+   "source_url": "https://www.koads.or.kr/html/content.html?cID=9",
+   "accessed": "2026-10-23"
+  }
+ ]
+}

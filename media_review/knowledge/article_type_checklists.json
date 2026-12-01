@@ -1,0 +1,410 @@
+{
+ "schema_version": 1,
+ "kind": "article_type_checklists",
+ "license_note": "항목 문구는 각 출처의 핵심을 한국어로 짧게 재서술한 것이며 원문 인용이 아님. 링크 접속 검증은 하지 않아 verification은 paraphrase-of-literature.",
+ "items": [
+  {
+   "id": "AT-PRO-01",
+   "article_type": "protocol",
+   "subtypes": [],
+   "role": "B",
+   "text": "제목에 '프로토콜(protocol)'임이 드러나는가(연구 설계 명시 포함). 결과 보고처럼 쓰지 않았는가.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://doi.org/10.7326/0003-4819-158-3-201302050-00583",
+   "accessed": "2026-10-25",
+   "verification": "paraphrase-of-literature",
+   "category": "SPIRIT 2013"
+  },
+  {
+   "id": "AT-PRO-02",
+   "article_type": "protocol",
+   "subtypes": [],
+   "role": "A",
+   "text": "배경·근거가 서술되고, 비교 대상 선택 이유와 기존 근거 대비 필요성이 있는가.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://doi.org/10.7326/0003-4819-158-3-201302050-00583",
+   "accessed": "2026-10-25",
+   "verification": "paraphrase-of-literature",
+   "category": "SPIRIT 2013"
+  },
+  {
+   "id": "AT-PRO-03",
+   "article_type": "protocol",
+   "subtypes": [],
+   "role": "A",
+   "text": "연구 목적·가설(또는 연구문제)이 구체적으로 진술되었는가.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://doi.org/10.7326/0003-4819-158-3-201302050-00583",
+   "accessed": "2026-10-25",
+   "verification": "paraphrase-of-literature",
+   "category": "SPIRIT 2013"
+  },
+  {
+   "id": "AT-PRO-04",
+   "article_type": "protocol",
+   "subtypes": [],
+   "role": "B",
+   "text": "일차 결과변수의 정의·측정 시점·분석 지표와 함께, 이차 결과변수를 두는 이유와 정의를 밝혔는가.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://doi.org/10.7326/0003-4819-158-3-201302050-00583",
+   "accessed": "2026-10-25",
+   "verification": "paraphrase-of-literature",
+   "category": "SPIRIT 2013"
+  },
+  {
+   "id": "AT-PRO-05",
+   "article_type": "protocol",
+   "subtypes": [],
+   "role": "B",
+   "text": "참여자 선정·제외 기준, 모집 방법, 연구 환경(장소)을 구체적으로 적었는가.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://doi.org/10.7326/0003-4819-158-3-201302050-00583",
+   "accessed": "2026-10-25",
+   "verification": "paraphrase-of-literature",
+   "category": "SPIRIT 2013"
+  },
+  {
+   "id": "AT-PRO-06",
+   "article_type": "protocol",
+   "subtypes": [],
+   "role": "B",
+   "text": "표본 크기 산출 근거(가정한 효과크기·검정력·탈락률)를 제시했는가.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://doi.org/10.7326/0003-4819-158-3-201302050-00583",
+   "accessed": "2026-10-25",
+   "verification": "paraphrase-of-literature",
+   "category": "SPIRIT 2013"
+  },
+  {
+   "id": "AT-PRO-07",
+   "article_type": "protocol",
+   "subtypes": [],
+   "role": "B",
+   "text": "배정·무작위화·눈가림(해당 시)과 중재/절차를 재현 가능할 만큼 서술했는가.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://doi.org/10.7326/0003-4819-158-3-201302050-00583",
+   "accessed": "2026-10-25",
+   "verification": "paraphrase-of-literature",
+   "category": "SPIRIT 2013"
+  },
+  {
+   "id": "AT-PRO-08",
+   "article_type": "protocol",
+   "subtypes": [],
+   "role": "B",
+   "text": "통계 분석 계획(주 분석, 결측·탈락 처리, 하위집단 분석)을 사전에 명시했는가.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://doi.org/10.7326/0003-4819-158-3-201302050-00583",
+   "accessed": "2026-10-25",
+   "verification": "paraphrase-of-literature",
+   "category": "SPIRIT 2013"
+  },
+  {
+   "id": "AT-PRO-09",
+   "article_type": "protocol",
+   "subtypes": [],
+   "role": "B",
+   "text": "자료 수집·관리·모니터링 계획과 이상반응/피해 보고 방안이 있는가.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://doi.org/10.7326/0003-4819-158-3-201302050-00583",
+   "accessed": "2026-10-25",
+   "verification": "paraphrase-of-literature",
+   "category": "SPIRIT 2013"
+  },
+  {
+   "id": "AT-PRO-10",
+   "article_type": "protocol",
+   "subtypes": [],
+   "role": "A",
+   "text": "연구윤리 승인·동의 절차, 이해충돌·재정 지원, 연구 등록 정보가 있는가.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://doi.org/10.7326/0003-4819-158-3-201302050-00583",
+   "accessed": "2026-10-25",
+   "verification": "paraphrase-of-literature",
+   "category": "SPIRIT 2013"
+  },
+  {
+   "id": "AT-PRO-11",
+   "article_type": "protocol",
+   "subtypes": [],
+   "role": "A",
+   "text": "결과 확산 계획과 자료·코드 공개(open science), 환자·대중 참여 여부를 밝혔는가.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://doi.org/10.1136/bmj-2024-081477",
+   "accessed": "2026-10-25",
+   "verification": "paraphrase-of-literature",
+   "category": "SPIRIT 2025"
+  },
+  {
+   "id": "AT-REV-01",
+   "article_type": "review",
+   "subtypes": [],
+   "role": "B",
+   "text": "제목에 체계적 문헌고찰/스코핑 리뷰 등 고찰 유형을 밝혔는가.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://doi.org/10.1136/bmj.n71",
+   "accessed": "2026-10-25",
+   "verification": "paraphrase-of-literature",
+   "category": "PRISMA 2020"
+  },
+  {
+   "id": "AT-REV-02",
+   "article_type": "review",
+   "subtypes": [],
+   "role": "A",
+   "text": "고찰의 범위(대상 개념·집단·맥락)와 목적·연구문제를 명확히 정의했는가.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://doi.org/10.1136/bmj.n71",
+   "accessed": "2026-10-25",
+   "verification": "paraphrase-of-literature",
+   "category": "PRISMA 2020"
+  },
+  {
+   "id": "AT-REV-03",
+   "article_type": "review",
+   "subtypes": [],
+   "role": "B",
+   "text": "검색 데이터베이스·검색일·전체 검색식(검색 전략)을 재현 가능하게 제시했는가.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://doi.org/10.1136/bmj.n71",
+   "accessed": "2026-10-25",
+   "verification": "paraphrase-of-literature",
+   "category": "PRISMA 2020"
+  },
+  {
+   "id": "AT-REV-04",
+   "article_type": "review",
+   "subtypes": [],
+   "role": "B",
+   "text": "포함·배제 기준과 선별 과정(검토자 수, 불일치 해결)을 밝혔는가.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://doi.org/10.1136/bmj.n71",
+   "accessed": "2026-10-25",
+   "verification": "paraphrase-of-literature",
+   "category": "PRISMA 2020"
+  },
+  {
+   "id": "AT-REV-05",
+   "article_type": "review",
+   "subtypes": [],
+   "role": "B",
+   "text": "회색문헌(학위논문·보고서·사전출판 등) 포함 여부와 그 이유를 밝혔는가.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://doi.org/10.7326/M18-0850",
+   "accessed": "2026-10-25",
+   "verification": "paraphrase-of-literature",
+   "category": "PRISMA-ScR"
+  },
+  {
+   "id": "AT-REV-06",
+   "article_type": "review",
+   "subtypes": [
+    "systematic",
+    "meta_analysis"
+   ],
+   "role": "B",
+   "text": "개별 연구의 비뚤림 위험 평가 도구와 결과 합성 방법(이질성 포함)을 밝혔는가.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://doi.org/10.1136/bmj.n71",
+   "accessed": "2026-10-25",
+   "verification": "paraphrase-of-literature",
+   "category": "PRISMA 2020"
+  },
+  {
+   "id": "AT-REV-07",
+   "article_type": "review",
+   "subtypes": [
+    "scoping"
+   ],
+   "role": "B",
+   "text": "자료 추출(charting) 항목·과정과 비판적 평가 생략 여부를 밝혔는가.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://doi.org/10.7326/M18-0850",
+   "accessed": "2026-10-25",
+   "verification": "paraphrase-of-literature",
+   "category": "PRISMA-ScR"
+  },
+  {
+   "id": "AT-REV-08",
+   "article_type": "review",
+   "subtypes": [],
+   "role": "B",
+   "text": "선별 흐름(식별→선별→포함 건수)을 흐름도나 수치로 제시했는가.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://doi.org/10.1136/bmj.n71",
+   "accessed": "2026-10-25",
+   "verification": "paraphrase-of-literature",
+   "category": "PRISMA 2020"
+  },
+  {
+   "id": "AT-REV-09",
+   "article_type": "review",
+   "subtypes": [
+    "systematic",
+    "scoping",
+    "meta_analysis"
+   ],
+   "role": "A",
+   "text": "사전 등록/프로토콜 여부와 변경 사항을 밝혔는가.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://doi.org/10.1136/bmj.n71",
+   "accessed": "2026-10-25",
+   "verification": "paraphrase-of-literature",
+   "category": "PRISMA 2020"
+  },
+  {
+   "id": "AT-REV-10",
+   "article_type": "review",
+   "subtypes": [],
+   "role": "A",
+   "text": "고찰 과정과 포함 근거 자체의 한계, 결론이 근거 범위를 넘지 않는지 논의했는가.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://doi.org/10.1136/bmj.n71",
+   "accessed": "2026-10-25",
+   "verification": "paraphrase-of-literature",
+   "category": "PRISMA 2020"
+  },
+  {
+   "id": "AT-REV-11",
+   "article_type": "review",
+   "subtypes": [
+    "narrative"
+   ],
+   "role": "A",
+   "text": "서술적 고찰이라면 고찰 필요성, 목적, 문헌 탐색 방식, 근거에 기반한 추론이 제시되었는가.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://doi.org/10.1186/s41073-019-0064-8",
+   "accessed": "2026-10-25",
+   "verification": "paraphrase-of-literature",
+   "category": "SANRA"
+  },
+  {
+   "id": "AT-CON-01",
+   "article_type": "conceptual",
+   "subtypes": [],
+   "role": "A",
+   "text": "기존 모형·이론과 비교해 새로 더하는 점(신규성)을 구체적으로 대비했는가.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://doi.org/10.5465/amr.1989.4308371",
+   "accessed": "2026-10-25",
+   "verification": "paraphrase-of-literature",
+   "category": "Whetten 1989"
+  },
+  {
+   "id": "AT-CON-02",
+   "article_type": "conceptual",
+   "subtypes": [],
+   "role": "A",
+   "text": "적용 범위와 경계조건(어떤 맥락·집단·시기에 성립하는지)을 명시했는가.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://doi.org/10.5465/amr.1989.4308371",
+   "accessed": "2026-10-25",
+   "verification": "paraphrase-of-literature",
+   "category": "Whetten 1989"
+  },
+  {
+   "id": "AT-CON-03",
+   "article_type": "conceptual",
+   "subtypes": [],
+   "role": "A",
+   "text": "핵심 개념을 정의하고 개념 간 관계를 논리적으로 도출(명제)했는가.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://doi.org/10.1509/jmkg.75.4.136",
+   "accessed": "2026-10-25",
+   "verification": "paraphrase-of-literature",
+   "category": "MacInnis 2011"
+  },
+  {
+   "id": "AT-CON-04",
+   "article_type": "conceptual",
+   "subtypes": [],
+   "role": "A",
+   "text": "제안 틀의 이론적·실무적 기여와 경험적 검증 가능성(반증 가능한 명제)을 논의했는가.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://doi.org/10.1007/s13162-020-00161-0",
+   "accessed": "2026-10-25",
+   "verification": "paraphrase-of-literature",
+   "category": "Jaakkola 2020"
+  },
+  {
+   "id": "AT-CON-05",
+   "article_type": "conceptual",
+   "subtypes": [],
+   "role": "A",
+   "text": "근거로 쓴 선행연구가 편향 없이 선택되었고 논증이 근거 범위를 넘지 않는가.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://doi.org/10.1007/s13162-020-00161-0",
+   "accessed": "2026-10-25",
+   "verification": "paraphrase-of-literature",
+   "category": "Jaakkola 2020"
+  },
+  {
+   "id": "AT-CON-06",
+   "article_type": "conceptual",
+   "subtypes": [],
+   "role": "B",
+   "text": "실증 자료 없이 결론을 내릴 때 그 한계와 향후 검증 계획을 밝혔는가.",
+   "applies_to": [
+    "all"
+   ],
+   "source_url": "https://doi.org/10.1007/s13162-020-00161-0",
+   "accessed": "2026-10-25",
+   "verification": "paraphrase-of-literature",
+   "category": "Jaakkola 2020"
+  }
+ ]
+}

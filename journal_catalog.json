@@ -1,0 +1,1532 @@
+{
+  "journals": [
+    {
+      "journal_id": "kjjcs",
+      "name": "한국언론학보",
+      "publisher": "한국언론학회",
+      "scope": "미디어와 커뮤니케이션에 관한 모든 범위의 이론과 현실을 다루는 연구자들의 발표의 장",
+      "indexing": [
+        "KCI"
+      ],
+      "metrics": {},
+      "constraints": {
+        "kci_status": "우수등재",
+        "kci_status_since": "2017-01(우수등재)",
+        "kci_recertification_year": 2028,
+        "issn": "2586-7369",
+        "fields": [
+          "media-effects-journalism",
+          "communication-theory"
+        ],
+        "fields_basis": "편집자 배정: KCI 주제분류와 학술지명 기준(학술지 본문 근거 아님)",
+        "homepage_url": "https://www.comm.or.kr",
+        "submission_url": "https://ksjcs.jams.or.kr/",
+        "rules_url": "https://comm.or.kr/academic/journal/1/8.do",
+        "scope_source_url": "https://comm.or.kr/academic/journal/1/8.do",
+        "unverified": [],
+        "source_note": "kci_status/since/recertification/issn/publisher: KCI 학술지 페이지(source_url), 2026-10-20 확인"
+      },
+      "recent_articles": [],
+      "source_url": "https://www.kci.go.kr/kciportal/po/search/poCitaView.kci?sereId=000203",
+      "checked_at": "2026-10-20"
+    },
+    {
+      "journal_id": "kjbts",
+      "name": "한국방송학보",
+      "publisher": "한국방송학회",
+      "scope": "방송에 관한 연구의욕을 고취시키고, 과학적 발전을 위하여 기여할 수 있도록 학회지 발간을 주관한다(편집위원회 규정 제2조 설립목적).",
+      "indexing": [
+        "KCI"
+      ],
+      "metrics": {},
+      "constraints": {
+        "kci_status": "우수등재",
+        "kci_status_since": "2018-01",
+        "kci_recertification_year": 2029,
+        "issn": "1229-0254",
+        "fields": [
+          "media-effects-journalism"
+        ],
+        "fields_basis": "편집자 배정: KCI 주제분류와 학술지명 기준(학술지 본문 근거 아님)",
+        "homepage_url": "https://www.kabs.or.kr",
+        "submission_url": "https://kab.jams.or.kr/",
+        "rules_url": "https://kabs.or.kr/homepage/custom/journal1",
+        "scope_source_url": "https://kabs.or.kr/homepage/custom/journal1",
+        "unverified": [],
+        "source_note": "kci_status/since/recertification/issn/publisher: KCI 학술지 페이지(source_url), 2026-10-20 확인"
+      },
+      "recent_articles": [],
+      "source_url": "https://www.kci.go.kr/kciportal/po/search/poCitaView.kci?sereId=000045",
+      "checked_at": "2026-10-20"
+    },
+    {
+      "journal_id": "media-society",
+      "name": "언론과 사회",
+      "publisher": "사단법인 언론과 사회",
+      "scope": "사회 속의 언론현상에 초점을 두고, 이론적 접근과 무관하게 학문적 엄밀성을 갖춘 연구자에게 열린 새로운 연구와 논쟁의 장을 지향한다(학술지 소개 요약).",
+      "indexing": [
+        "KCI"
+      ],
+      "metrics": {},
+      "constraints": {
+        "kci_status": "등재",
+        "kci_status_since": "2003-01",
+        "kci_recertification_year": 2026,
+        "issn": "1228-954X",
+        "fields": [
+          "media-effects-journalism"
+        ],
+        "fields_basis": "편집자 배정: KCI 주제분류와 학술지명 기준(학술지 본문 근거 아님)",
+        "homepage_url": "https://mediasociety.or.kr/",
+        "submission_url": "https://mediasociety.or.kr/homepage/custom/online",
+        "rules_url": "https://mediasociety.or.kr/homepage/custom/tips",
+        "scope_source_url": "https://mediasociety.or.kr/homepage/custom/introduce",
+        "unverified": [],
+        "source_note": "kci_status/since/recertification/issn/publisher: KCI 학술지 페이지(source_url), 2026-10-20 확인"
+      },
+      "recent_articles": [],
+      "source_url": "https://www.kci.go.kr/kciportal/po/search/poCitaView.kci?sereId=000494",
+      "checked_at": "2026-10-20"
+    },
+    {
+      "journal_id": "kjci",
+      "name": "한국언론정보학보",
+      "publisher": "한국언론정보학회",
+      "scope": "언론 현상에 대해 비판적 관점에서 연구하고 합리적 대안을 제시하려는 학문적 실천을 위한 학술지(학보 소개 인용).",
+      "indexing": [
+        "KCI"
+      ],
+      "metrics": {},
+      "constraints": {
+        "kci_status": "등재",
+        "kci_status_since": "2005-01",
+        "kci_recertification_year": 2026,
+        "issn": "1598-3757",
+        "fields": [
+          "media-effects-journalism"
+        ],
+        "fields_basis": "편집자 배정: KCI 주제분류와 학술지명 기준(학술지 본문 근거 아님)",
+        "homepage_url": "https://www.kacis.or.kr",
+        "submission_url": "https://kacis.jams.or.kr/",
+        "rules_url": "https://kacis.or.kr/homepage/custom/ThesisSubmission",
+        "scope_source_url": "https://kacis.or.kr/homepage/custom/newspaper",
+        "unverified": [],
+        "source_note": "kci_status/since/recertification/issn/publisher: KCI 학술지 페이지(source_url), 2026-10-20 확인"
+      },
+      "recent_articles": [],
+      "source_url": "https://www.kci.go.kr/kciportal/po/search/poCitaView.kci?sereId=000837",
+      "checked_at": "2026-10-20"
+    },
+    {
+      "journal_id": "comm-theories",
+      "name": "커뮤니케이션 이론",
+      "publisher": "한국언론학회",
+      "scope": "커뮤니케이션 현상을 설명하는 개념을 탐구하고 기존 이론을 비판·확장하며 이론과 경험 연구를 연결하는 논문을 다룬다.",
+      "indexing": [
+        "KCI"
+      ],
+      "metrics": {},
+      "constraints": {
+        "kci_status": "등재",
+        "kci_status_since": "2019-01",
+        "kci_recertification_year": 2028,
+        "issn": "1738-7221",
+        "fields": [
+          "communication-theory"
+        ],
+        "fields_basis": "편집자 배정: KCI 주제분류와 학술지명 기준(학술지 본문 근거 아님)",
+        "homepage_url": "https://www.comm.or.kr",
+        "submission_url": "https://ksjcs.jams.or.kr/co/main/jmMain.kci",
+        "rules_url": "https://comm.or.kr/academic/journal/2/3.do",
+        "scope_source_url": "https://comm.or.kr/academic/journal/2/2.do",
+        "unverified": [],
+        "source_note": "kci_status/since/recertification/issn/publisher: KCI 학술지 페이지(source_url), 2026-10-20 확인; scope, rules and submission checked against publisher and JAMS on 2026-11-27."
+      },
+      "recent_articles": [],
+      "source_url": "https://www.kci.go.kr/kciportal/po/search/poCitaView.kci?sereId=SER000009172",
+      "checked_at": "2026-11-27"
+    },
+    {
+      "journal_id": "kja",
+      "name": "광고학연구",
+      "publisher": "한국광고학회",
+      "scope": "광고, 홍보와 마케팅을 포함한 전략 커뮤니케이션의 이론 및 실무 문제를 다룬다.",
+      "indexing": [
+        "KCI"
+      ],
+      "metrics": {},
+      "constraints": {
+        "kci_status": "등재",
+        "kci_status_since": "2003-01",
+        "kci_recertification_year": 2026,
+        "issn": "1225-0554",
+        "fields": [
+          "advertising-marketing"
+        ],
+        "fields_basis": "편집자 배정: KCI 주제분류와 확인한 학술지 소개 및 투고 범위 기준.",
+        "homepage_url": "https://www.koads.or.kr",
+        "submission_url": null,
+        "rules_url": "https://www.koads.or.kr/html/content.html?cID=8",
+        "scope_source_url": "https://www.koads.or.kr/html/content.html?cID=14",
+        "unverified": [
+          "submission_url"
+        ],
+        "source_note": "kci_status/since/recertification/issn/publisher: KCI 학술지 페이지(source_url), 2026-10-20 확인 Publisher link review: 2026-11-27. Legacy bibliographic evidence keeps its original source date."
+      },
+      "recent_articles": [],
+      "source_url": "https://www.kci.go.kr/kciportal/po/search/poCitaView.kci?sereId=000514",
+      "checked_at": "2026-11-27"
+    },
+    {
+      "journal_id": "kjapr",
+      "name": "한국광고홍보학보",
+      "publisher": "한국광고홍보학회",
+      "scope": "투고 안내에 적힌 연구 분야: 광고, PR, 미디어, 소비자심리, 마케팅 일반.",
+      "indexing": [
+        "KCI"
+      ],
+      "metrics": {},
+      "constraints": {
+        "kci_status": "등재",
+        "kci_status_since": "2006-01",
+        "kci_recertification_year": 2027,
+        "issn": "1738-2475",
+        "fields": [
+          "advertising-marketing"
+        ],
+        "fields_basis": "편집자 배정: KCI 주제분류와 학술지명 기준(학술지 본문 근거 아님)",
+        "homepage_url": "https://kadpr.or.kr/",
+        "submission_url": "https://kadpr.jams.or.kr/co/main/jmMain.kci",
+        "rules_url": "https://kadpr.or.kr/homepage/custom/promotion",
+        "scope_source_url": "https://kadpr.or.kr/homepage/custom/promotion",
+        "unverified": [],
+        "source_note": "kci_status/since/recertification/issn/publisher: KCI 학술지 페이지(source_url), 2026-10-20 확인 Publisher link review: 2026-11-27. Legacy bibliographic evidence keeps its original source date."
+      },
+      "recent_articles": [],
+      "source_url": "https://www.kci.go.kr/kciportal/po/search/poCitaView.kci?sereId=001035",
+      "checked_at": "2026-11-27"
+    },
+    {
+      "journal_id": "advertising-research",
+      "name": "광고연구",
+      "publisher": "한국광고홍보학회",
+      "scope": "광고, PR, 미디어, 소비자심리, 마케팅 일반 분야의 연구를 게재한다(광고연구 논문투고 안내의 연구분야).",
+      "indexing": [
+        "KCI"
+      ],
+      "metrics": {},
+      "constraints": {
+        "kci_status": "등재",
+        "kci_status_since": "2001-07",
+        "kci_recertification_year": 2026,
+        "issn": "1227-8181",
+        "fields": [
+          "advertising-marketing"
+        ],
+        "fields_basis": "편집자 배정: KCI 주제분류와 학술지명 기준(학술지 본문 근거 아님)",
+        "homepage_url": "https://kadpr.or.kr/",
+        "submission_url": "https://kadpr.jams.or.kr/co/main/jmMain.kci",
+        "rules_url": "https://kadpr.or.kr/homepage/custom/ad_research",
+        "scope_source_url": "https://kadpr.or.kr/homepage/custom/ad_research",
+        "unverified": [],
+        "source_note": "kci_status/since/recertification/issn/publisher: KCI 학술지 페이지(source_url), 2026-10-20 확인 Publisher link review: 2026-11-27. Legacy bibliographic evidence keeps its original source date. 2026-11-30 브라우저로 공식 페이지에서 확인한 필드: scope. 투고 시스템 kadpr.jams.or.kr는 광고연구 안내 페이지의 '논문투고 바로가기'가 가리키는 학회 공통 JAMS 포털."
+      },
+      "recent_articles": [],
+      "source_url": "https://www.kci.go.kr/kciportal/po/search/poCitaView.kci?sereId=SER000001717",
+      "checked_at": "2026-11-30"
+    },
+    {
+      "journal_id": "pr-research",
+      "name": "PR연구 (구 홍보학연구)",
+      "publisher": "한국PR학회",
+      "scope": "",
+      "indexing": [
+        "KCI"
+      ],
+      "metrics": {},
+      "constraints": {
+        "kci_status": "등재",
+        "kci_status_since": "2006-01",
+        "kci_recertification_year": 2027,
+        "issn": "2982-8066",
+        "fields": [
+          "advertising-marketing"
+        ],
+        "fields_basis": "편집자 배정: KCI 주제분류와 학술지명 기준(학술지 본문 근거 아님)",
+        "homepage_url": null,
+        "submission_url": null,
+        "rules_url": null,
+        "scope_source_url": null,
+        "unverified": [
+          "scope",
+          "homepage_url",
+          "submission_url",
+          "rules_url"
+        ],
+        "source_note": "kci_status/since/recertification/issn/publisher: KCI 학술지 페이지(source_url), 2026-10-20 확인 Publisher link review: 2026-11-27. Legacy bibliographic evidence keeps its original source date."
+      },
+      "recent_articles": [],
+      "source_url": "https://www.kci.go.kr/kciportal/po/search/poCitaView.kci?sereId=001026",
+      "checked_at": "2026-11-27"
+    },
+    {
+      "journal_id": "jcr-snu",
+      "name": "언론정보연구",
+      "publisher": "서울대학교 언론정보연구소",
+      "scope": "한국 사회의 광범한 커뮤니케이션 현상을 다양한 이론적 전통에서 분석하고 설명하는 학술 논문을 출판하는 학술지.",
+      "indexing": [
+        "KCI"
+      ],
+      "metrics": {},
+      "constraints": {
+        "kci_status": "등재",
+        "kci_status_since": "2010-01",
+        "kci_recertification_year": 2026,
+        "issn": "1738-6195",
+        "fields": [
+          "media-effects-journalism",
+          "communication-theory"
+        ],
+        "fields_basis": "편집자 배정: KCI 주제분류와 학술지명 기준(학술지 본문 근거 아님)",
+        "homepage_url": "https://icr.snu.ac.kr/",
+        "submission_url": "https://snujcr.jams.or.kr/",
+        "rules_url": "https://icr.snu.ac.kr/%ec%84%9c%ec%9a%b8%eb%8c%80-%ec%97%b0%ea%b5%ac%ec%9c%a4%eb%a6%ac-%ec%a7%80%ec%b9%a8-2/",
+        "scope_source_url": "https://icr.snu.ac.kr/%ec%84%9c%ec%9a%b8%eb%8c%80-%ec%97%b0%ea%b5%ac%ec%9c%a4%eb%a6%ac-%ec%a7%80%ec%b9%a8-2/",
+        "unverified": [],
+        "source_note": "kci_status/since/recertification/issn/publisher: KCI 학술지 페이지(source_url), 2026-10-20 확인 Publisher link review: 2026-11-27. Legacy bibliographic evidence keeps its original source date. 2026-11-30 공식 페이지에서 확인한 필드: scope, rules_url(근거는 각 URL 필드)."
+      },
+      "recent_articles": [],
+      "source_url": "https://www.kci.go.kr/kciportal/po/search/poCitaView.kci?sereId=002108",
+      "checked_at": "2026-11-30"
+    },
+    {
+      "journal_id": "jcas",
+      "name": "사이버커뮤니케이션학보",
+      "publisher": "사이버커뮤니케이션학회",
+      "scope": "",
+      "indexing": [
+        "KCI"
+      ],
+      "metrics": {},
+      "constraints": {
+        "kci_status": "등재",
+        "kci_status_since": "2008-01",
+        "kci_recertification_year": 2027,
+        "issn": "1598-5733",
+        "fields": [
+          "platform-algorithm"
+        ],
+        "fields_basis": "편집자 배정: KCI 주제분류와 학술지명 기준(학술지 본문 근거 아님)",
+        "homepage_url": "https://www.cybercom.or.kr",
+        "submission_url": "https://cybercommo.jams.or.kr/",
+        "rules_url": "https://www.cybercom.or.kr/cas/journal/rule",
+        "scope_source_url": null,
+        "unverified": [
+          "scope"
+        ],
+        "source_note": "kci_status/since/recertification/issn/publisher: KCI 학술지 페이지(source_url), 2026-10-20 확인 Publisher link review: 2026-11-27. Legacy bibliographic evidence keeps its original source date. 2026-11-30 공식 페이지에서 확인한 필드: rules_url(근거는 각 URL 필드)."
+      },
+      "recent_articles": [],
+      "source_url": "https://www.kci.go.kr/kciportal/po/search/poCitaView.kci?sereId=001789",
+      "checked_at": "2026-11-30"
+    },
+    {
+      "journal_id": "kjbtr",
+      "name": "방송통신연구",
+      "publisher": "한국방송학회",
+      "scope": "",
+      "indexing": [
+        "KCI"
+      ],
+      "metrics": {},
+      "constraints": {
+        "kci_status": "등재",
+        "kci_status_since": "2004-01",
+        "kci_recertification_year": 2027,
+        "issn": "2288-3134",
+        "fields": [
+          "media-effects-journalism"
+        ],
+        "fields_basis": "편집자 배정: KCI 주제분류와 학술지명 기준(학술지 본문 근거 아님)",
+        "homepage_url": "https://www.kabs.or.kr",
+        "submission_url": "https://kab.jams.or.kr/",
+        "rules_url": "https://kabs.or.kr/homepage/custom/journal",
+        "scope_source_url": null,
+        "unverified": [
+          "scope"
+        ],
+        "source_note": "kci_status/since/recertification/issn/publisher: KCI 학술지 페이지(source_url), 2026-10-20 확인 2026-11-30 브라우저로 공식 페이지에서 확인한 필드: submission_url. 한국방송학회 공식 사이트의 방송통신연구 '논문투고' 메뉴가 가리키는 학회 공통 JAMS 포털(여러 학술지 공용)."
+      },
+      "recent_articles": [],
+      "source_url": "https://www.kci.go.kr/kciportal/po/search/poCitaView.kci?sereId=SER000000521",
+      "checked_at": "2026-11-30"
+    },
+    {
+      "journal_id": "locality-comm",
+      "name": "지역과 커뮤니케이션",
+      "publisher": "부산울산경남언론학회",
+      "scope": "",
+      "indexing": [
+        "KCI"
+      ],
+      "metrics": {},
+      "constraints": {
+        "kci_status": "등재",
+        "kci_status_since": "2018-01",
+        "kci_recertification_year": 2027,
+        "issn": "2586-6346",
+        "fields": [
+          "media-effects-journalism"
+        ],
+        "fields_basis": "편집자 배정: KCI 주제분류와 학술지명 기준(학술지 본문 근거 아님)",
+        "homepage_url": null,
+        "submission_url": null,
+        "rules_url": null,
+        "scope_source_url": null,
+        "unverified": [
+          "scope",
+          "homepage_url",
+          "submission_url",
+          "rules_url"
+        ],
+        "source_note": "kci_status/since/recertification/issn/publisher: KCI 학술지 페이지(source_url), 2026-10-20 확인 Publisher link review: 2026-11-27. Legacy bibliographic evidence keeps its original source date."
+      },
+      "recent_articles": [],
+      "source_url": "https://www.kci.go.kr/kciportal/po/search/poCitaView.kci?sereId=SER000001556",
+      "checked_at": "2026-11-27"
+    },
+    {
+      "journal_id": "communication-science",
+      "name": "언론과학연구",
+      "publisher": "한국지역언론학회",
+      "scope": "언론과 광고·홍보, 영화·사진, 커뮤니케이션 기술의 산업·정책·문화 현상 및 분야 간 연구를 다룬다.",
+      "indexing": [
+        "KCI"
+      ],
+      "metrics": {},
+      "constraints": {
+        "kci_status": "등재",
+        "kci_status_since": "2007-01",
+        "issn": "1598-2653",
+        "fields": [
+          "media-effects-journalism",
+          "communication-theory"
+        ],
+        "fields_basis": "편집자 배정: KCI 학술지명·주제분류와 확인된 범위를 기준으로 서비스 분야에 대응.",
+        "homepage_url": "https://krcra.jams.or.kr/co/main/jmMain.kci",
+        "submission_url": "https://krcra.jams.or.kr/co/main/jmMain.kci",
+        "rules_url": "https://krcra.jams.or.kr/co/com/EgovMenu.kci?s_url=/sj/config/soceHomePgConf/guide/sjGuidEssiontialView.kci?guidDivCd=02&s_MenuId=MENU-000000000011000&s_tabId=1",
+        "scope_source_url": "https://krcra.jams.or.kr/co/main/jmMain.kci",
+        "source_note": "등재 이력·ISSN·발행기관은 KCI 상세 페이지에서 확인.",
+        "unverified": []
+      },
+      "recent_articles": [],
+      "source_url": "https://www.kci.go.kr/kciportal/po/search/poCitaView.kci?sereId=001590",
+      "checked_at": "2026-11-27"
+    },
+    {
+      "journal_id": "speech-media",
+      "name": "한국소통학보",
+      "publisher": "한국소통학회",
+      "scope": "소통과 커뮤니케이션 현상에 대한 학자들의 연구 성과를 발간하는 미디어·커뮤니케이션 분야 학술지.",
+      "indexing": [
+        "KCI"
+      ],
+      "metrics": {},
+      "constraints": {
+        "kci_status": "등재",
+        "kci_status_since": "2013-01",
+        "issn": "2635-6309",
+        "fields": [
+          "communication-theory",
+          "media-effects-journalism"
+        ],
+        "fields_basis": "편집자 배정: KCI 학술지명·주제분류를 기준으로 서비스 분야에 대응.",
+        "homepage_url": "https://ksmca.or.kr/",
+        "submission_url": "https://speechcom.jams.or.kr/",
+        "rules_url": "https://ksmca.or.kr/homepage/custom/rules3",
+        "scope_source_url": "https://ksmca.or.kr/homepage/custom/rules2",
+        "source_note": "등재 이력·ISSN·발행기관은 KCI 상세 페이지에서 확인. KCI 이력에 2017-08-31 스피치와 커뮤니케이션에서 한국소통학보로 변경 기록. 2026-11-30 브라우저로 공식 페이지에서 확인한 필드: submission_url, scope. submission_url은 한국소통학보 논문투고안내 페이지에 명시.",
+        "unverified": []
+      },
+      "recent_articles": [],
+      "source_url": "https://www.kci.go.kr/kciportal/po/search/poCitaView.kci?sereId=001779",
+      "checked_at": "2026-11-30"
+    },
+    {
+      "journal_id": "telecom-policy",
+      "name": "정보통신정책연구",
+      "publisher": "정보통신정책학회",
+      "scope": "방송·통신·ICT에 대해 경제, 경영, 언론, 행정, 법의 관점에서 이론·실증·정책 연구를 받는다.",
+      "indexing": [
+        "KCI"
+      ],
+      "metrics": {},
+      "constraints": {
+        "kci_status": "등재",
+        "kci_status_since": "2004-01",
+        "issn": "1229-5981",
+        "fields": [
+          "platform-algorithm"
+        ],
+        "fields_basis": "편집자 배정: KCI 주제분류와 학회 소개의 방송·통신·ICT 범위에 근거.",
+        "homepage_url": "https://itpr.jams.or.kr/co/main/jmMain.kci",
+        "submission_url": "https://itpr.jams.or.kr/co/main/jmMain.kci",
+        "rules_url": "https://itpr.jams.or.kr/co/com/EgovMenu.kci?s_url=/sj/config/soceHomePgConf/guide/sjGuidEssiontialView.kci?guidDivCd=02&s_MenuId=MENU-000000000011000&s_tabId=1",
+        "scope_source_url": "https://katp.or.kr/sub04/sub01.php",
+        "source_note": "등재 이력·ISSN·발행기관은 KCI 상세 페이지에서 확인.",
+        "unverified": []
+      },
+      "recent_articles": [],
+      "source_url": "https://www.kci.go.kr/kciportal/po/search/poCitaView.kci?sereId=000415",
+      "checked_at": "2026-11-27"
+    },
+    {
+      "journal_id": "culture-contents",
+      "name": "문화콘텐츠연구",
+      "publisher": "건국대학교 글로컬문화전략연구소",
+      "scope": "인문학에 기반을 두고 문화콘텐츠학 전 분야의 학술 논문을 받는다.",
+      "indexing": [
+        "KCI"
+      ],
+      "metrics": {},
+      "constraints": {
+        "kci_status": "등재",
+        "kci_status_since": "2019-01",
+        "issn": "2287-2256",
+        "fields": [
+          "communication-theory",
+          "platform-algorithm"
+        ],
+        "fields_basis": "편집자 배정: KCI 주제분류와 확인한 학술지 소개 및 투고 범위 기준.",
+        "homepage_url": "https://www.journalricc.org/",
+        "submission_url": "https://submission.journalricc.org/",
+        "rules_url": "https://www.journalricc.org/journal-information/instructions-for-authors/",
+        "scope_source_url": "https://www.journalricc.org/journal-information/instructions-for-authors/",
+        "source_note": "등재 이력·ISSN·발행기관은 KCI 상세 페이지에서 확인. Publisher link review: 2026-11-27. Legacy bibliographic evidence keeps its original source date. 2026-11-30 공식 페이지에서 확인한 필드: submission_url(근거는 각 URL 필드).",
+        "unverified": []
+      },
+      "recent_articles": [],
+      "source_url": "https://www.kci.go.kr/kciportal/po/search/poCitaView.kci?sereId=SER000003759",
+      "checked_at": "2026-11-30"
+    },
+    {
+      "journal_id": "global-cultural-contents",
+      "name": "글로벌문화콘텐츠",
+      "publisher": "글로벌 문화콘텐츠학회",
+      "scope": "글로벌 문화콘텐츠의 이론과 실제 사례를 분석하는 연구를 다룬다.",
+      "indexing": [
+        "KCI"
+      ],
+      "metrics": {},
+      "constraints": {
+        "kci_status": "등재",
+        "kci_status_since": "2015-01",
+        "issn": "2005-6176",
+        "fields": [
+          "communication-theory"
+        ],
+        "fields_basis": "편집자 배정: KCI 주제분류와 확인한 학술지 소개 및 투고 범위 기준.",
+        "homepage_url": "https://www.aagcc.or.kr/index.ink",
+        "submission_url": null,
+        "rules_url": "https://www.aagcc.or.kr/subList/32000000658",
+        "scope_source_url": "https://www.aagcc.or.kr/subList/32000000658",
+        "source_note": "등재 이력·ISSN·발행기관은 KCI 상세 페이지에서 확인. Publisher link review: 2026-11-27. Legacy bibliographic evidence keeps its original source date.",
+        "unverified": [
+          "submission_url"
+        ]
+      },
+      "recent_articles": [],
+      "source_url": "https://www.kci.go.kr/kciportal/po/search/poCitaView.kci?sereId=SER000003070",
+      "checked_at": "2026-11-27"
+    },
+    {
+      "journal_id": "media-economics",
+      "name": "미디어 경제와 문화",
+      "publisher": "(주)에스비에스",
+      "scope": "방송과 통신을 비롯해 뉴미디어 등 여러 미디어 영역의 연구를 받는다.",
+      "indexing": [
+        "KCI"
+      ],
+      "metrics": {},
+      "constraints": {
+        "kci_status": "등재",
+        "kci_status_since": "2009-01",
+        "issn": "1599-8258",
+        "fields": [
+          "media-effects-journalism",
+          "platform-algorithm"
+        ],
+        "fields_basis": "편집자 배정: KCI 주제분류와 확인한 학술지 소개 및 투고 범위 기준.",
+        "homepage_url": "https://programs.sbs.co.kr/special/jomec/main",
+        "submission_url": "https://programs.sbs.co.kr/special/jomec/basicinfo/66897",
+        "rules_url": "https://programs.sbs.co.kr/special/jomec/basicinfo/66897",
+        "scope_source_url": "https://programs.sbs.co.kr/special/jomec/basicinfo/66897",
+        "source_note": "등재 이력·ISSN·발행기관은 KCI 상세 페이지에서 확인. Publisher link review: 2026-11-27. Legacy bibliographic evidence keeps its original source date.",
+        "unverified": []
+      },
+      "recent_articles": [],
+      "source_url": "https://www.kci.go.kr/kciportal/po/search/poCitaView.kci?sereId=001893",
+      "checked_at": "2026-11-27"
+    },
+    {
+      "journal_id": "media-gender-culture",
+      "name": "미디어, 젠더 & 문화",
+      "publisher": "한국여성커뮤니케이션학회",
+      "scope": "젠더, 성, 섹슈얼리티의 문제뿐만 아니라 미디어와 문화의 영역에서 발생하는 다양한 문제들을 다룬다.",
+      "indexing": [
+        "KCI"
+      ],
+      "metrics": {},
+      "constraints": {
+        "kci_status": "등재",
+        "kci_status_since": "2010-01",
+        "issn": "1738-2483",
+        "fields": [
+          "communication-theory",
+          "media-effects-journalism"
+        ],
+        "fields_basis": "편집자 배정: KCI 학술지명·주제분류를 기준으로 서비스 분야에 대응.",
+        "homepage_url": "https://kwacs.jams.or.kr/co/main/jmMain.kci",
+        "submission_url": "https://kwacs.jams.or.kr/co/main/jmMain.kci",
+        "rules_url": "https://kwacs.jams.or.kr/co/com/EgovMenu.kci?s_url=/sj/config/soceHomePgConf/guide/sjGuidEssiontialView.kci?guidDivCd=02&s_MenuId=MENU-000000000011000&s_tabId=1",
+        "scope_source_url": "https://kwacs.jams.or.kr/co/main/jmMain.kci",
+        "source_note": "등재 이력·ISSN·발행기관은 KCI 상세 페이지에서 확인. 2026-11-30 공식 페이지에서 확인한 필드: scope(근거는 각 URL 필드).",
+        "unverified": []
+      },
+      "recent_articles": [],
+      "source_url": "https://www.kci.go.kr/kciportal/po/search/poCitaView.kci?sereId=002077",
+      "checked_at": "2026-11-30"
+    },
+    {
+      "journal_id": "political-communication",
+      "name": "정치커뮤니케이션연구",
+      "publisher": "한국정치커뮤니케이션학회",
+      "scope": "",
+      "indexing": [
+        "KCI"
+      ],
+      "metrics": {},
+      "constraints": {
+        "kci_status": "등재",
+        "kci_status_since": "2016-01",
+        "issn": "1738-5407",
+        "fields": [
+          "media-effects-journalism",
+          "communication-theory"
+        ],
+        "fields_basis": "편집자 배정: KCI 학술지명·주제분류를 기준으로 서비스 분야에 대응.",
+        "homepage_url": "https://kpca.jams.or.kr/co/main/jmMain.kci",
+        "submission_url": "https://kpca.jams.or.kr/co/main/jmMain.kci",
+        "rules_url": null,
+        "scope_source_url": null,
+        "source_note": "등재 이력·ISSN·발행기관은 KCI 상세 페이지에서 확인. Publisher link review: 2026-11-27. Legacy bibliographic evidence keeps its original source date.",
+        "unverified": [
+          "scope",
+          "rules_url"
+        ]
+      },
+      "recent_articles": [],
+      "source_url": "https://www.kci.go.kr/kciportal/po/search/poCitaView.kci?sereId=002092",
+      "checked_at": "2026-11-27"
+    },
+    {
+      "journal_id": "media-law",
+      "name": "언론과 법",
+      "publisher": "(사)한국언론법학회",
+      "scope": "언론, 언론윤리와 언론법 기타 언론과 법에 관계된 연구 주제를 다룬 원고를 게재한다(학회논문투고 규정의 원고 요건 조항).",
+      "indexing": [
+        "KCI"
+      ],
+      "metrics": {},
+      "constraints": {
+        "kci_status": "등재",
+        "kci_status_since": "2010-01",
+        "issn": "1976-1996",
+        "fields": [
+          "media-effects-journalism",
+          "communication-theory"
+        ],
+        "fields_basis": "편집자 배정: KCI 학술지명·주제분류를 기준으로 서비스 분야에 대응.",
+        "homepage_url": "https://klep.or.kr/",
+        "submission_url": "https://klep.jams.or.kr/co/main/jmMain.kci",
+        "rules_url": "https://klep.jams.or.kr/co/com/EgovMenu.kci?s_url=/sj/config/soceHomePgConf/guide/sjGuidEssiontialView.kci?guidDivCd=02&s_MenuId=MENU-000000000011000&s_tabId=1",
+        "scope_source_url": "https://klep.jams.or.kr/co/com/EgovMenu.kci?s_url=/sj/config/soceHomePgConf/guide/sjGuidEssiontialView.kci?guidDivCd=02&s_MenuId=MENU-000000000011000&s_tabId=1",
+        "source_note": "등재 이력·ISSN·발행기관은 KCI 상세 페이지에서 확인. 2026-11-30 공식 페이지에서 확인한 필드: scope, rules_url(근거는 각 URL 필드).",
+        "unverified": []
+      },
+      "recent_articles": [],
+      "source_url": "https://www.kci.go.kr/kciportal/po/search/poCitaView.kci?sereId=001997",
+      "checked_at": "2026-11-30"
+    },
+    {
+      "journal_id": "health-communication",
+      "name": "헬스커뮤니케이션연구",
+      "publisher": "한국헬스커뮤니케이션학회",
+      "scope": "커뮤니케이션 연구에 초점을 둔 학제간 학술지로, 공중보건·보건의료 체계·보건과학 맥락의 커뮤니케이션 연구와 커뮤니케이션 맥락의 공중보건 연구를 다룬다.",
+      "indexing": [
+        "KCI"
+      ],
+      "metrics": {},
+      "constraints": {
+        "kci_status": "등재",
+        "kci_status_since": "2021-01",
+        "issn": "2093-2707",
+        "fields": [
+          "communication-theory",
+          "media-effects-journalism"
+        ],
+        "fields_basis": "편집자 배정: KCI 학술지명·주제분류를 기준으로 서비스 분야에 대응.",
+        "homepage_url": "https://journal.kci.go.kr/hcr",
+        "submission_url": "https://hcr.jams.or.kr/",
+        "rules_url": "https://journal.kci.go.kr/hcr/author/instruction",
+        "scope_source_url": "https://journal.kci.go.kr/hcr",
+        "source_note": "등재 이력·ISSN·발행기관은 KCI 상세 페이지에서 확인. Publisher link review: 2026-11-27. Legacy bibliographic evidence keeps its original source date. 2026-11-30 공식 페이지에서 확인한 필드: scope, rules_url(근거는 각 URL 필드).",
+        "unverified": []
+      },
+      "recent_articles": [],
+      "source_url": "https://www.kci.go.kr/kciportal/po/search/poCitaView.kci?sereId=SER000004238",
+      "checked_at": "2026-11-30"
+    },
+    {
+      "journal_id": "information-society-media",
+      "name": "정보사회와 미디어",
+      "publisher": "한국정보사회학회",
+      "scope": "사회학, 정치학, 경제학, 커뮤니케이션학, 심리학 등 모든 분야의 정보화 관련 연구자에게 문호가 개방된 학회지.",
+      "indexing": [
+        "KCI"
+      ],
+      "metrics": {},
+      "constraints": {
+        "kci_status": "등재",
+        "kci_status_since": "2015-01",
+        "issn": "2508-7800",
+        "fields": [
+          "platform-algorithm",
+          "communication-theory"
+        ],
+        "fields_basis": "편집자 배정: KCI 학술지명·주제분류를 기준으로 서비스 분야에 대응.",
+        "homepage_url": "https://infoso.org/homepage/custom/rules1",
+        "submission_url": null,
+        "rules_url": "https://infoso.org/homepage/custom/rules2",
+        "scope_source_url": "https://infoso.org/homepage/custom/rules1",
+        "source_note": "등재 이력·ISSN·발행기관은 KCI 상세 페이지에서 확인. Publisher link review: 2026-11-27. Legacy bibliographic evidence keeps its original source date. KCI records a Korean title change from 정보와 사회 to 정보사회와 미디어 on 2015-08-19. 2026-11-30 공식 페이지에서 확인한 필드: scope(근거는 각 URL 필드).",
+        "unverified": [
+          "submission_url"
+        ]
+      },
+      "recent_articles": [],
+      "source_url": "https://www.kci.go.kr/kciportal/po/search/poCitaView.kci?sereId=SER000008957",
+      "checked_at": "2026-11-30"
+    },
+    {
+      "journal_id": "korea-contents",
+      "name": "한국콘텐츠학회 논문지",
+      "publisher": "한국콘텐츠학회",
+      "scope": "",
+      "indexing": [
+        "KCI"
+      ],
+      "metrics": {},
+      "constraints": {
+        "kci_status": "등재",
+        "kci_status_since": "2008-01",
+        "issn": "1598-4877",
+        "fields": [
+          "platform-algorithm"
+        ],
+        "fields_basis": "편집자 배정: KCI 학술지명·주제분류를 기준으로 서비스 분야에 대응.",
+        "homepage_url": "https://kocona.or.kr/pages/journal",
+        "submission_url": null,
+        "rules_url": "https://kocona.or.kr/pages/journal-rule",
+        "scope_source_url": null,
+        "source_note": "등재 이력·ISSN·발행기관은 KCI 상세 페이지에서 확인. Publisher link review: 2026-11-27. Legacy bibliographic evidence keeps its original source date.",
+        "unverified": [
+          "scope",
+          "submission_url"
+        ]
+      },
+      "recent_articles": [],
+      "source_url": "https://www.kci.go.kr/kciportal/po/search/poCitaView.kci?sereId=001475",
+      "checked_at": "2026-11-27"
+    },
+    {
+      "journal_id": "digital-contents",
+      "name": "디지털콘텐츠학회논문지",
+      "publisher": "한국디지털콘텐츠학회",
+      "scope": "디지털 콘텐츠의 이론적 연구, 연구 결과 및 그 응용과 관련 산업을 다룬다.",
+      "indexing": [
+        "KCI"
+      ],
+      "metrics": {},
+      "constraints": {
+        "kci_status": "등재",
+        "kci_status_since": "2016-01",
+        "issn": "1598-2009",
+        "fields": [
+          "platform-algorithm"
+        ],
+        "fields_basis": "편집자 배정: KCI 주제분류와 확인한 학술지 소개 및 투고 범위 기준.",
+        "homepage_url": "https://dcs.or.kr/",
+        "submission_url": null,
+        "rules_url": "https://dcs.or.kr/homepage/custom/rule",
+        "scope_source_url": "https://dcs.or.kr/homepage/custom/rule",
+        "source_note": "등재 이력·ISSN·발행기관은 KCI 상세 페이지에서 확인. Publisher link review: 2026-11-27. Legacy bibliographic evidence keeps its original source date.",
+        "unverified": [
+          "submission_url"
+        ]
+      },
+      "recent_articles": [],
+      "source_url": "https://www.kci.go.kr/kciportal/po/search/poCitaView.kci?sereId=001943",
+      "checked_at": "2026-11-27"
+    },
+    {
+      "journal_id": "visual-culture",
+      "name": "영상문화",
+      "publisher": "한국영상문화학회",
+      "scope": "",
+      "indexing": [
+        "KCI"
+      ],
+      "metrics": {},
+      "constraints": {
+        "kci_status": "등재",
+        "kci_status_since": "2023-01",
+        "issn": "1598-1088",
+        "fields": [
+          "communication-theory"
+        ],
+        "fields_basis": "편집자 배정: KCI 학술지명·주제분류를 기준으로 서비스 분야에 대응.",
+        "homepage_url": null,
+        "submission_url": null,
+        "rules_url": null,
+        "scope_source_url": null,
+        "source_note": "등재 이력·ISSN·발행기관은 KCI 상세 페이지에서 확인.",
+        "unverified": [
+          "scope",
+          "homepage_url",
+          "submission_url",
+          "rules_url"
+        ]
+      },
+      "recent_articles": [],
+      "source_url": "https://www.kci.go.kr/kciportal/po/search/poCitaView.kci?sereId=SER000010067",
+      "checked_at": "2026-11-27"
+    },
+    {
+      "journal_id": "practical-ad-pr",
+      "name": "광고PR실학연구",
+      "publisher": "한국광고PR실학회",
+      "scope": "광고와 홍보 실무에서 나타나는 현상을 사례, 조사 및 커뮤니케이션 관점으로 연구한다.",
+      "indexing": [
+        "KCI"
+      ],
+      "metrics": {},
+      "constraints": {
+        "kci_status": "등재",
+        "kci_status_since": "2014-01",
+        "issn": "2005-2618",
+        "fields": [
+          "advertising-marketing"
+        ],
+        "fields_basis": "편집자 배정: KCI 학술지명·주제분류와 확인된 범위를 기준으로 서비스 분야에 대응.",
+        "homepage_url": "https://adpr.jams.or.kr/co/main/jmMain.kci",
+        "submission_url": "https://adpr.jams.or.kr/co/main/jmMain.kci",
+        "rules_url": "https://adpr.jams.or.kr/co/com/EgovMenu.kci?s_url=/sj/config/soceHomePgConf/guide/sjGuidEssiontialView.kci?guidDivCd=02&s_MenuId=MENU-000000000011000&s_tabId=1",
+        "scope_source_url": "https://adpr.jams.or.kr/co/com/EgovMenu.kci?s_url=/sj/config/soceHomePgConf/guide/sjGuidEssiontialView.kci?guidDivCd=02&s_MenuId=MENU-000000000011000&s_tabId=1",
+        "source_note": "등재 이력·ISSN·발행기관은 KCI 상세 페이지에서 확인.",
+        "unverified": []
+      },
+      "recent_articles": [],
+      "source_url": "https://www.kci.go.kr/kciportal/po/search/poCitaView.kci?sereId=SER000003129",
+      "checked_at": "2026-11-27"
+    },
+    {
+      "journal_id": "culture-industry",
+      "name": "문화산업연구",
+      "publisher": "한국문화산업학회",
+      "scope": "",
+      "indexing": [
+        "KCI"
+      ],
+      "metrics": {},
+      "constraints": {
+        "kci_status": "등재",
+        "kci_status_since": "2016-01",
+        "issn": "1598-0936",
+        "fields": [
+          "platform-algorithm"
+        ],
+        "fields_basis": "편집자 배정: KCI 학술지명·주제분류를 기준으로 서비스 분야에 대응.",
+        "homepage_url": null,
+        "submission_url": null,
+        "rules_url": null,
+        "scope_source_url": null,
+        "source_note": "등재 이력·ISSN·발행기관은 KCI 상세 페이지에서 확인.",
+        "unverified": [
+          "scope",
+          "homepage_url",
+          "submission_url",
+          "rules_url"
+        ]
+      },
+      "recent_articles": [],
+      "source_url": "https://www.kci.go.kr/kciportal/po/search/poCitaView.kci?sereId=SER000010126",
+      "checked_at": "2026-11-27"
+    },
+    {
+      "journal_id": "moving-image-technology",
+      "name": "영상기술연구",
+      "publisher": "한국영상제작기술학회",
+      "scope": "영화, 방송, 애니메이션 등 영상 관련 연구논문과 제작기술논문(새로운 영상기술·제작 프로세스 연구 중심)으로 구성된다.",
+      "indexing": [
+        "KCI"
+      ],
+      "metrics": {},
+      "constraints": {
+        "kci_status": "등재",
+        "kci_status_since": "2016-01",
+        "issn": "2734-0252",
+        "fields": [
+          "platform-algorithm"
+        ],
+        "fields_basis": "편집자 배정: KCI 학술지명·주제분류를 기준으로 서비스 분야에 대응.",
+        "homepage_url": "https://www.mitak.or.kr",
+        "submission_url": "https://mitak.jams.or.kr/",
+        "rules_url": "https://www.mitak.or.kr/journal/136/139",
+        "scope_source_url": "https://www.mitak.or.kr/journal/135",
+        "source_note": "등재 이력·ISSN·발행기관은 KCI 상세 페이지에서 확인. KCI 인쇄 ISSN 공란으로 eISSN 사용. 2026-11-30 공식 페이지에서 확인한 필드: homepage_url, submission_url, rules_url, scope(근거는 각 URL 필드).",
+        "unverified": []
+      },
+      "recent_articles": [],
+      "source_url": "https://www.kci.go.kr/kciportal/po/search/poCitaView.kci?sereId=SER000010267",
+      "checked_at": "2026-11-30"
+    },
+    {
+      "journal_id": "animation-studies",
+      "name": "애니메이션연구",
+      "publisher": "한국애니메이션학회",
+      "scope": "애니메이션에 관한 독창적인 이론 연구와 실증 연구를 다룬다.",
+      "indexing": [
+        "KCI"
+      ],
+      "metrics": {},
+      "constraints": {
+        "kci_status": "등재",
+        "kci_status_since": "2022-01",
+        "issn": "1738-8627",
+        "fields": [
+          "communication-theory"
+        ],
+        "fields_basis": "편집자 배정: KCI 주제분류와 확인한 학술지 소개 및 투고 범위 기준.",
+        "homepage_url": "https://koreananimation.org/",
+        "submission_url": null,
+        "rules_url": "https://koreananimation.org/homepage/custom/paperPolicy",
+        "scope_source_url": "https://koreananimation.org/homepage/custom/paperPolicy",
+        "source_note": "등재 이력·ISSN·발행기관은 KCI 상세 페이지에서 확인. Publisher link review: 2026-11-27. Legacy bibliographic evidence keeps its original source date.",
+        "unverified": [
+          "submission_url"
+        ]
+      },
+      "recent_articles": [],
+      "source_url": "https://www.kci.go.kr/kciportal/po/search/poCitaView.kci?sereId=SER000010318",
+      "checked_at": "2026-11-27"
+    },
+    {
+      "journal_id": "cultural-economics",
+      "name": "문화경제연구",
+      "publisher": "한국문화경제학회",
+      "scope": "문화와 경제의 상호관련성에 대한 연구 등 학회 설립목적에 부합하고 학문적 기여도가 높은 연구논문을 게재한다(투고요령 제1항).",
+      "indexing": [
+        "KCI"
+      ],
+      "metrics": {},
+      "constraints": {
+        "kci_status": "등재",
+        "kci_status_since": "2015-01",
+        "issn": "1598-6713",
+        "fields": [
+          "platform-algorithm"
+        ],
+        "fields_basis": "편집자 배정: KCI 학술지명·주제분류를 기준으로 서비스 분야에 대응.",
+        "homepage_url": "https://www.kace.kr/",
+        "submission_url": null,
+        "rules_url": "https://www.kace.kr/html/?pmode=submission",
+        "scope_source_url": "https://www.kace.kr/html/?pmode=submission",
+        "source_note": "등재 이력·ISSN·발행기관은 KCI 상세 페이지에서 확인. KCI records an English title change from Review of Cultural Economics to Review of Culture and Economy on 2014-01-01. 2026-11-30 브라우저로 공식 페이지에서 확인한 필드: homepage_url, rules_url, scope. 온라인논문투고는 https 연결이 http://submission.kace.kr/로 넘어가 submission_url은 미확인.",
+        "unverified": [
+          "submission_url"
+        ]
+      },
+      "recent_articles": [],
+      "source_url": "https://www.kci.go.kr/kciportal/po/search/poCitaView.kci?sereId=SER000009837",
+      "checked_at": "2026-11-30"
+    },
+    {
+      "journal_id": "communication-studies",
+      "name": "커뮤니케이션학 연구",
+      "publisher": "한국커뮤니케이션학회",
+      "scope": "",
+      "indexing": [
+        "KCI"
+      ],
+      "metrics": {},
+      "constraints": {
+        "kci_status": "등재",
+        "kci_status_since": "2007-01",
+        "issn": "1598-4494",
+        "fields": [
+          "communication-theory",
+          "media-effects-journalism"
+        ],
+        "fields_basis": "편집자 배정: KCI 학술지명·주제분류를 기준으로 서비스 분야에 대응.",
+        "homepage_url": null,
+        "submission_url": null,
+        "rules_url": null,
+        "scope_source_url": null,
+        "source_note": "등재 이력·ISSN·발행기관은 KCI 상세 페이지에서 확인.",
+        "unverified": [
+          "scope",
+          "homepage_url",
+          "submission_url",
+          "rules_url"
+        ]
+      },
+      "recent_articles": [],
+      "source_url": "https://www.kci.go.kr/kciportal/po/search/poCitaView.kci?sereId=001501",
+      "checked_at": "2026-11-27"
+    },
+    {
+      "journal_id": "korea-game",
+      "name": "한국게임학회 논문지",
+      "publisher": "한국게임학회",
+      "scope": "컴퓨터 게임 및 그 응용에 관련되거나 학술·산업 발전에 기여하거나 독창성이 인정되는 연구논문을 출판한다(논문투고규정 제1조).",
+      "indexing": [
+        "KCI"
+      ],
+      "metrics": {},
+      "constraints": {
+        "kci_status": "등재",
+        "kci_status_since": "2008-01",
+        "issn": "1598-4540",
+        "fields": [
+          "platform-algorithm"
+        ],
+        "fields_basis": "편집자 배정: KCI 학술지명·주제분류를 기준으로 서비스 분야에 대응.",
+        "homepage_url": "https://kcgs.or.kr/",
+        "submission_url": null,
+        "rules_url": "https://kcgs.or.kr/homepage/custom/rules3",
+        "scope_source_url": "https://kcgs.or.kr/homepage/custom/rules3",
+        "source_note": "등재 이력·ISSN·발행기관은 KCI 상세 페이지에서 확인. 2026-11-30 브라우저로 공식 페이지에서 확인한 필드: homepage_url, rules_url, scope. 온라인 투고 링크는 스크립트 연결이라 submission_url은 미확인.",
+        "unverified": [
+          "submission_url"
+        ]
+      },
+      "recent_articles": [],
+      "source_url": "https://www.kci.go.kr/kciportal/po/search/poCitaView.kci?sereId=001683",
+      "checked_at": "2026-11-30"
+    },
+    {
+      "journal_id": "culture-policy",
+      "name": "문화정책논총",
+      "publisher": "한국문화관광연구원",
+      "scope": "다양한 학문 분야의 학제간 연구를 통해 문화정책의 현장과 학문세계 사이의 가교 역할을 도모하는 문화정책 분야 정책연구 전문 학술지.",
+      "indexing": [
+        "KCI"
+      ],
+      "metrics": {},
+      "constraints": {
+        "kci_status": "등재",
+        "kci_status_since": "2010-01",
+        "issn": "1738-1258",
+        "fields": [
+          "communication-theory"
+        ],
+        "fields_basis": "편집자 배정: KCI 학술지명·주제분류를 기준으로 서비스 분야에 대응.",
+        "homepage_url": "https://jcp.kcti.re.kr",
+        "submission_url": "https://kcti.jams.or.kr",
+        "rules_url": "https://jcp.kcti.re.kr/author/guideline",
+        "scope_source_url": "https://jcp.kcti.re.kr",
+        "source_note": "등재 이력·ISSN·발행기관은 KCI 상세 페이지에서 확인. 2026-11-30 공식 페이지에서 확인한 필드: homepage_url, submission_url, rules_url, scope(근거는 각 URL 필드).",
+        "unverified": []
+      },
+      "recent_articles": [],
+      "source_url": "https://www.kci.go.kr/kciportal/po/search/poCitaView.kci?sereId=002099",
+      "checked_at": "2026-11-30"
+    },
+    {
+      "journal_id": "broadcasting-communication",
+      "name": "방송과 커뮤니케이션",
+      "publisher": "한국방송학회",
+      "scope": "",
+      "indexing": [
+        "KCI"
+      ],
+      "metrics": {},
+      "constraints": {
+        "issn": "1599-953X",
+        "fields": [
+          "media-effects-journalism",
+          "communication-theory"
+        ],
+        "fields_basis": "편집자 배정: KCI 학술지명·주제분류를 기준으로 서비스 분야에 대응.",
+        "kci_status": "등재",
+        "homepage_url": "https://kabs.or.kr/",
+        "submission_url": null,
+        "rules_url": null,
+        "scope_source_url": null,
+        "source_note": "등재 상태·ISSN·발행기관은 KCI 상세 페이지에서 확인. homepage_url은 발행기관 사이트(https 접속 확인).",
+        "unverified": [
+          "submission_url",
+          "rules_url",
+          "scope"
+        ]
+      },
+      "recent_articles": [],
+      "source_url": "https://www.kci.go.kr/kciportal/po/search/poCitaView.kci?sereId=001742",
+      "checked_at": "2026-11-30"
+    },
+    {
+      "journal_id": "broadcasting-culture",
+      "name": "방송문화연구",
+      "publisher": "한국방송공사",
+      "scope": "",
+      "indexing": [
+        "KCI"
+      ],
+      "metrics": {},
+      "constraints": {
+        "issn": "1739-1830",
+        "fields": [
+          "media-effects-journalism"
+        ],
+        "fields_basis": "편집자 배정: KCI 학술지명·주제분류를 기준으로 서비스 분야에 대응.",
+        "kci_status": "등재",
+        "homepage_url": null,
+        "submission_url": null,
+        "rules_url": null,
+        "scope_source_url": null,
+        "source_note": "등재 이력·ISSN·발행기관은 KCI 상세 페이지에서 확인.",
+        "unverified": [
+          "homepage_url",
+          "submission_url",
+          "rules_url",
+          "scope"
+        ]
+      },
+      "recent_articles": [],
+      "source_url": "https://www.kci.go.kr/kciportal/po/search/poCitaView.kci?sereId=001525",
+      "checked_at": "2026-11-30"
+    },
+    {
+      "journal_id": "media-convergence",
+      "name": "미디어융합연구",
+      "publisher": "서강대학교 미디어융합연구소",
+      "scope": "",
+      "indexing": [
+        "KCI"
+      ],
+      "metrics": {},
+      "constraints": {
+        "issn": "2950-9513",
+        "fields": [
+          "communication-theory",
+          "platform-algorithm"
+        ],
+        "fields_basis": "편집자 배정: KCI 학술지명·주제분류를 기준으로 서비스 분야에 대응.",
+        "kci_status": "등재",
+        "homepage_url": null,
+        "submission_url": null,
+        "rules_url": null,
+        "scope_source_url": null,
+        "source_note": "등재 이력·ISSN·발행기관은 KCI 상세 페이지에서 확인.",
+        "unverified": [
+          "homepage_url",
+          "submission_url",
+          "rules_url",
+          "scope"
+        ]
+      },
+      "recent_articles": [],
+      "source_url": "https://www.kci.go.kr/kciportal/po/search/poCitaView.kci?sereId=SER000014137",
+      "checked_at": "2026-11-30"
+    },
+    {
+      "journal_id": "media-personality-rights",
+      "name": "미디어와 인격권",
+      "publisher": "언론중재위원회",
+      "scope": "",
+      "indexing": [
+        "KCI"
+      ],
+      "metrics": {},
+      "constraints": {
+        "issn": "2465-9207",
+        "fields": [
+          "media-effects-journalism"
+        ],
+        "fields_basis": "편집자 배정: KCI 학술지명·주제분류를 기준으로 서비스 분야에 대응.",
+        "kci_status": "등재",
+        "homepage_url": null,
+        "submission_url": null,
+        "rules_url": null,
+        "scope_source_url": null,
+        "source_note": "등재 상태·발행기관은 KCI 상세 페이지에서 확인. KCI에 인쇄 ISSN 없이 eISSN만 표기돼 eISSN을 사용.",
+        "unverified": [
+          "homepage_url",
+          "submission_url",
+          "rules_url",
+          "scope"
+        ]
+      },
+      "recent_articles": [],
+      "source_url": "https://www.kci.go.kr/kciportal/po/search/poCitaView.kci?sereId=SER000004505",
+      "checked_at": "2026-11-30"
+    },
+    {
+      "journal_id": "asian-communication-research",
+      "name": "Asian Communication Research",
+      "publisher": "한국언론학회",
+      "scope": "",
+      "indexing": [
+        "KCI"
+      ],
+      "metrics": {},
+      "constraints": {
+        "issn": "1738-2084",
+        "fields": [
+          "communication-theory",
+          "media-effects-journalism"
+        ],
+        "fields_basis": "편집자 배정: KCI 학술지명·주제분류를 기준으로 서비스 분야에 대응.",
+        "kci_status": "등재",
+        "homepage_url": "https://acr.comm.or.kr",
+        "submission_url": null,
+        "rules_url": null,
+        "scope_source_url": null,
+        "source_note": "등재 상태·ISSN·발행기관은 KCI 상세 페이지에서 확인. homepage_url은 KCI에 http로 적힌 주소가 https로 열리는 것을 확인.",
+        "unverified": [
+          "submission_url",
+          "rules_url",
+          "scope"
+        ]
+      },
+      "recent_articles": [],
+      "source_url": "https://www.kci.go.kr/kciportal/po/search/poCitaView.kci?sereId=SER000003827",
+      "checked_at": "2026-11-30"
+    },
+    {
+      "journal_id": "media-policy",
+      "name": "미디어와 정책",
+      "publisher": "한국미디어정책학회",
+      "scope": "",
+      "indexing": [
+        "KCI"
+      ],
+      "metrics": {},
+      "constraints": {
+        "issn": "2983-0249",
+        "fields": [
+          "platform-algorithm",
+          "media-effects-journalism"
+        ],
+        "fields_basis": "편집자 배정: KCI 학술지명·주제분류를 기준으로 서비스 분야에 대응.",
+        "kci_status": "등재후보",
+        "homepage_url": "https://www.ksmps.or.kr/",
+        "submission_url": null,
+        "rules_url": null,
+        "scope_source_url": null,
+        "source_note": "KCI 등재후보 상태(정식 등재 아님). 상태·ISSN·발행기관은 KCI 상세 페이지에서 확인.",
+        "unverified": [
+          "submission_url",
+          "rules_url",
+          "scope"
+        ]
+      },
+      "recent_articles": [],
+      "source_url": "https://www.kci.go.kr/kciportal/po/search/poCitaView.kci?sereId=SER000006313",
+      "checked_at": "2026-11-30"
+    },
+    {
+      "journal_id": "trans",
+      "name": "트랜스-",
+      "publisher": "성균관대학교 트랜스미디어연구소",
+      "scope": "",
+      "indexing": [
+        "KCI"
+      ],
+      "metrics": {},
+      "constraints": {
+        "issn": "2508-3309",
+        "fields": [
+          "platform-algorithm"
+        ],
+        "fields_basis": "편집자 배정: KCI 학술지명·주제분류를 기준으로 서비스 분야에 대응.",
+        "kci_status": "등재",
+        "homepage_url": "https://accesson.kr/trans/",
+        "submission_url": null,
+        "rules_url": null,
+        "scope_source_url": null,
+        "source_note": "등재 상태·ISSN·발행기관은 KCI 상세 페이지에서 확인. homepage_url은 https 접속 확인.",
+        "unverified": [
+          "submission_url",
+          "rules_url",
+          "scope"
+        ]
+      },
+      "recent_articles": [],
+      "source_url": "https://www.kci.go.kr/kciportal/po/search/poCitaView.kci?sereId=SER000004731",
+      "checked_at": "2026-11-30"
+    },
+    {
+      "journal_id": "contents-industry",
+      "name": "콘텐츠와산업",
+      "publisher": "한국콘텐츠산업학회",
+      "scope": "",
+      "indexing": [
+        "KCI"
+      ],
+      "metrics": {},
+      "constraints": {
+        "issn": "2765-317X",
+        "fields": [
+          "platform-algorithm"
+        ],
+        "fields_basis": "편집자 배정: KCI 학술지명·주제분류를 기준으로 서비스 분야에 대응.",
+        "kci_status": "등재",
+        "homepage_url": "https://www.contentsworld.or.kr",
+        "submission_url": null,
+        "rules_url": null,
+        "scope_source_url": null,
+        "source_note": "등재 상태·ISSN·발행기관은 KCI 상세 페이지에서 확인. homepage_url은 발행기관 사이트(https 접속 확인).",
+        "unverified": [
+          "submission_url",
+          "rules_url",
+          "scope"
+        ]
+      },
+      "recent_articles": [],
+      "source_url": "https://www.kci.go.kr/kciportal/po/search/poCitaView.kci?sereId=SER000006122",
+      "checked_at": "2026-11-30"
+    },
+    {
+      "journal_id": "informatization-policy",
+      "name": "정보화정책",
+      "publisher": "한국지능정보사회진흥원",
+      "scope": "",
+      "indexing": [
+        "KCI"
+      ],
+      "metrics": {},
+      "constraints": {
+        "issn": "1598-3498",
+        "fields": [
+          "platform-algorithm"
+        ],
+        "fields_basis": "편집자 배정: KCI 학술지명·주제분류를 기준으로 서비스 분야에 대응.",
+        "kci_status": "등재",
+        "homepage_url": "https://www.nia.or.kr/site/nia_kor/main.do",
+        "submission_url": null,
+        "rules_url": null,
+        "scope_source_url": null,
+        "source_note": "등재 상태·ISSN·발행기관은 KCI 상세 페이지에서 확인. homepage_url은 발행기관 사이트(https 접속 확인).",
+        "unverified": [
+          "submission_url",
+          "rules_url",
+          "scope"
+        ]
+      },
+      "recent_articles": [],
+      "source_url": "https://www.kci.go.kr/kciportal/po/search/poCitaView.kci?sereId=000552",
+      "checked_at": "2026-11-30"
+    },
+    {
+      "journal_id": "entertainment-industry",
+      "name": "한국엔터테인먼트산업학회논문지",
+      "publisher": "한국엔터테인먼트산업학회",
+      "scope": "",
+      "indexing": [
+        "KCI"
+      ],
+      "metrics": {},
+      "constraints": {
+        "issn": "1976-6211",
+        "fields": [
+          "platform-algorithm"
+        ],
+        "fields_basis": "편집자 배정: KCI 학술지명·주제분류를 기준으로 서비스 분야에 대응.",
+        "kci_status": "등재",
+        "homepage_url": "https://koen.or.kr/",
+        "submission_url": null,
+        "rules_url": null,
+        "scope_source_url": null,
+        "source_note": "등재 상태·ISSN·발행기관은 KCI 상세 페이지에서 확인. homepage_url은 발행기관 사이트(https 접속 확인).",
+        "unverified": [
+          "submission_url",
+          "rules_url",
+          "scope"
+        ]
+      },
+      "recent_articles": [],
+      "source_url": "https://www.kci.go.kr/kciportal/po/search/poCitaView.kci?sereId=SER000010539",
+      "checked_at": "2026-11-30"
+    },
+    {
+      "journal_id": "cartoon-animation",
+      "name": "만화애니메이션연구",
+      "publisher": "한국만화애니메이션학회",
+      "scope": "",
+      "indexing": [
+        "KCI"
+      ],
+      "metrics": {},
+      "constraints": {
+        "issn": "1738-009X",
+        "fields": [
+          "platform-algorithm"
+        ],
+        "fields_basis": "편집자 배정: KCI 학술지명·주제분류를 기준으로 서비스 분야에 대응.",
+        "kci_status": "등재",
+        "homepage_url": "https://koscas.or.kr/",
+        "submission_url": null,
+        "rules_url": null,
+        "scope_source_url": null,
+        "source_note": "등재 상태·ISSN·발행기관은 KCI 상세 페이지에서 확인. homepage_url은 발행기관 사이트(https 접속 확인).",
+        "unverified": [
+          "submission_url",
+          "rules_url",
+          "scope"
+        ]
+      },
+      "recent_articles": [],
+      "source_url": "https://www.kci.go.kr/kciportal/po/search/poCitaView.kci?sereId=001980",
+      "checked_at": "2026-11-30"
+    },
+    {
+      "journal_id": "webtoon-studies",
+      "name": "만화웹툰연구",
+      "publisher": "(사)한국만화웹툰학회",
+      "scope": "",
+      "indexing": [
+        "KCI"
+      ],
+      "metrics": {},
+      "constraints": {
+        "issn": "2799-340X",
+        "fields": [
+          "platform-algorithm"
+        ],
+        "fields_basis": "편집자 배정: KCI 학술지명·주제분류를 기준으로 서비스 분야에 대응.",
+        "kci_status": "등재",
+        "homepage_url": null,
+        "submission_url": null,
+        "rules_url": null,
+        "scope_source_url": null,
+        "source_note": "등재 상태·발행기관은 KCI 상세 페이지에서 확인. KCI에 인쇄 ISSN 없이 eISSN만 표기돼 eISSN을 사용. 학회 사이트는 https 연결 오류로 미확인.",
+        "unverified": [
+          "homepage_url",
+          "submission_url",
+          "rules_url",
+          "scope"
+        ]
+      },
+      "recent_articles": [],
+      "source_url": "https://www.kci.go.kr/kciportal/po/search/poCitaView.kci?sereId=SER000006027",
+      "checked_at": "2026-11-30"
+    },
+    {
+      "journal_id": "ooh-advertising",
+      "name": "OOH광고학연구",
+      "publisher": "한국OOH광고학회",
+      "scope": "",
+      "indexing": [
+        "KCI"
+      ],
+      "metrics": {},
+      "constraints": {
+        "issn": "1975-9053",
+        "fields": [
+          "advertising-marketing"
+        ],
+        "fields_basis": "편집자 배정: KCI 학술지명·주제분류를 기준으로 서비스 분야에 대응.",
+        "kci_status": "등재",
+        "homepage_url": "https://www.ksoas.com/",
+        "submission_url": null,
+        "rules_url": null,
+        "scope_source_url": null,
+        "source_note": "등재 상태·ISSN·발행기관은 KCI 상세 페이지에서 확인. homepage_url은 KCI에 http로 적힌 발행기관 주소가 https로 열리는 것을 확인.",
+        "unverified": [
+          "submission_url",
+          "rules_url",
+          "scope"
+        ]
+      },
+      "recent_articles": [],
+      "source_url": "https://www.kci.go.kr/kciportal/po/search/poCitaView.kci?sereId=002211",
+      "checked_at": "2026-11-30"
+    },
+    {
+      "journal_id": "publishing-studies",
+      "name": "한국출판학연구",
+      "publisher": "한국출판학회",
+      "scope": "",
+      "indexing": [
+        "KCI"
+      ],
+      "metrics": {},
+      "constraints": {
+        "issn": "1738-0421",
+        "fields": [
+          "media-effects-journalism"
+        ],
+        "fields_basis": "편집자 배정: KCI 학술지명·주제분류를 기준으로 서비스 분야에 대응.",
+        "kci_status": "등재",
+        "homepage_url": "https://www.kpss.or.kr",
+        "submission_url": null,
+        "rules_url": null,
+        "scope_source_url": null,
+        "source_note": "등재 상태·ISSN·발행기관은 KCI 상세 페이지에서 확인. homepage_url은 KCI에 http로 적힌 발행기관 주소가 https로 열리는 것을 확인.",
+        "unverified": [
+          "submission_url",
+          "rules_url",
+          "scope"
+        ]
+      },
+      "recent_articles": [],
+      "source_url": "https://www.kci.go.kr/kciportal/po/search/poCitaView.kci?sereId=001633",
+      "checked_at": "2026-11-30"
+    },
+    {
+      "journal_id": "asian-public-opinion-research",
+      "name": "The Asian Journal for Public Opinion Research",
+      "publisher": "충남대학교 아시아여론연구소",
+      "scope": "",
+      "indexing": [
+        "KCI"
+      ],
+      "metrics": {},
+      "constraints": {
+        "issn": "2288-6168",
+        "fields": [
+          "communication-theory"
+        ],
+        "fields_basis": "편집자 배정: KCI 학술지명·주제분류를 기준으로 서비스 분야에 대응.",
+        "kci_status": "등재",
+        "homepage_url": null,
+        "submission_url": null,
+        "rules_url": null,
+        "scope_source_url": null,
+        "source_note": "등재 상태·발행기관은 KCI 상세 페이지에서 확인. KCI에 인쇄 ISSN 없이 eISSN만 표기돼 eISSN을 사용.",
+        "unverified": [
+          "homepage_url",
+          "submission_url",
+          "rules_url",
+          "scope"
+        ]
+      },
+      "recent_articles": [],
+      "source_url": "https://www.kci.go.kr/kciportal/po/search/poCitaView.kci?sereId=SER000004821",
+      "checked_at": "2026-11-30"
+    }
+  ]
+}
